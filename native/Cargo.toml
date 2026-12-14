@@ -1,18 +1,18 @@
-[package]
-name = "dopgeo-native"
-version = "0.1.0"
+[workspace]
+resolver = "3"
+members = ["core", "cli", "python"]
+default-members = ["core", "cli"]
+
+[workspace.package]
 edition = "2021"
 rust-version = "1.85"
 publish = false
-description = "Optional CPU kernels for dopgeo"
 
-[lib]
-name = "dopgeo_native"
-crate-type = ["cdylib", "rlib"]
+[workspace.dependencies]
+doparc-core = { path = "core" }
+ndarray = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
 
-[dependencies]
-numpy = "0.30"
-pyo3 = { version = "0.30", features = ["abi3-py310"] }
-
-[lints.rust]
+[workspace.lints.rust]
 unsafe_code = "forbid"

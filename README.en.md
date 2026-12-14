@@ -7,24 +7,24 @@
   <a href="README.md">中文</a> ·
   <a href="https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb">Try in Colab</a> ·
   <a href="https://github.com/Xbang0222/doparc/releases/latest">Downloads</a> ·
-  <a href="native/README.md">Rust kernels</a> ·
+  <a href="native/README.md">Rust CLI</a> ·
   <a href="results/README.md">Field results</a> ·
   <a href="docs/README.md">Documentation</a>
 </p>
 
-Doparc finds possible flyovers in untrimmed recordings, predicts the Doppler shift from historical aircraft tracks and checks the fit on held-out audio. Multiple passes at the same site can share a clock offset. The `dopgeo` Python interface uses [Rust](native/src/ridge.rs) for optional pitch tracking and spectral lookup, and [CUDA](src/dopgeo/retrieval/cuda.py) for parallel search.
+Doparc finds possible flyovers in untrimmed recordings, predicts the Doppler shift from historical aircraft tracks and checks the fit on held-out audio. Multiple passes at the same site can share a clock offset. The [Rust CLI](native/README.md) screens audio independently. The [Python research suite](src/dopgeo/api.py) matches tracks, estimates clock offsets and runs evaluations with optional [CUDA search](src/dopgeo/retrieval/cuda.py).
 
 ![Two views of a synthetic flyover. The right panel adds the predicted frequency to the same spectrogram.](docs/assets/flyover.png)
 
-*The bright band comes from a 32-second synthetic recording. The orange dashed line comes from the candidate flight track. Toggle the overlay in the [offline demo](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/doparc-0.4.0-handoff.zip).*
+*The bright band comes from a 32-second synthetic recording. The orange dashed line comes from the candidate flight track. Toggle the overlay in the [offline demo](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/doparc-0.5.0-handoff.zip).*
 
 > **Research limits.** The top-ranked position can be wrong even when the audio contains a clear aircraft tone. Nationwide retrieval on everyday recordings remains unreliable. Use only authorized recordings. Do not use a match to track people or to decide whether a video is authentic.
 
 ## Start with a control
 
 - [Open in Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb) and run all cells on a standard CPU runtime. The first run uses synthetic audio. Private media is optional.
-- [Download the offline kit](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/doparc-0.4.0-handoff.zip), extract the whole folder and open `index.html`. Interactive charts, CSV and JSON work without a server. The kit includes a notebook and its matching wheel.
-- [Get the source archive](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/dopgeo-0.4.0-source.zip). On a Linux server, run `make setup-locked` and `make check-tree` from its root to verify the source against the included manifest.
+- [Download the offline kit](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/doparc-0.5.0-handoff.zip), extract the whole folder and open `index.html`. Interactive charts, CSV and JSON work without a server. The kit includes a notebook and its matching wheel.
+- [Get the source archive](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/dopgeo-0.5.0-source.zip). On a Linux server, run `make setup-locked` and `make check-tree` from its root to verify the source against the included manifest.
 
 ## Field results
 
@@ -32,7 +32,19 @@ A first-ranked candidate is a hypothesis. On 19 same-site pairs of purpose-recor
 
 [Study CSV](results/overview/field.csv) · [Aggregate JSON](results/overview/summary.json) · [Matched evaluation](experiments/paired/PROTOCOL.md) · [Timing data](results/performance/cluster/runtime-20261214.json)
 
-## Run on a server
+## Screen recordings with Rust
+
+Download the [Linux x86-64 executable](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/doparc-0.5.0-linux-x86_64), save it as `doparc` and check it against [SHA256SUMS](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/SHA256SUMS). The demo runs on its own. Install FFmpeg to analyze local audio and video. Build from the repository root with `make rust` for other platforms.
+
+```bash
+chmod +x doparc
+./doparc demo --html --out demo.html
+./doparc scan recording.mp4 --recover-short --html --out review.html
+```
+
+Open the HTML report in a browser. Use `--json` to export a structured summary. On the same 40 public recordings, median elapsed time with four workers was 17.21 s for the Python reference and 5.98 s for the Rust program. Both flagged 39 clips and passed over one. This [screening comparison](results/performance/native/scan-0.5.0.json) excludes trajectory search and localization.
+
+## Match flight tracks with Python and optional CUDA
 
 Use Python 3.10–3.13, uv, FFmpeg and ffprobe. The following runs from the repository root. CPU is sufficient for the synthetic example.
 
@@ -45,10 +57,10 @@ dopgeo doctor --require web
 dopgeo demo --out artifacts/demo
 ```
 
-On compatible Linux x86-64 hosts, download the [Rust wheel](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/dopgeo_native-0.1.0-cp310-abi3-manylinux_2_34_x86_64.whl) into the project directory and run the following commands in the same environment. Colab checks compatibility and enables it by default. For other platforms see the [build guide](native/README.md).
+On compatible Linux x86-64 hosts, download the [Rust wheel](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/dopgeo_native-0.2.0-cp310-abi3-manylinux_2_34_x86_64.whl) into the project directory and run the following commands in the same environment. Colab checks compatibility and enables it by default. For other platforms see the [build guide](native/README.md).
 
 ```bash
-uv pip install ./dopgeo_native-0.1.0-cp310-abi3-manylinux_2_34_x86_64.whl
+uv pip install ./dopgeo_native-0.2.0-cp310-abi3-manylinux_2_34_x86_64.whl
 dopgeo doctor --require native
 ```
 

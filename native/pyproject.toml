@@ -11,3 +11,4 @@ description = "Optional CPU kernels for dopgeo"
 
 [tool.maturin]
 bindings = "pyo3"
+manifest-path = "python/Cargo.toml"

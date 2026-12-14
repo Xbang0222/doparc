@@ -1,0 +1,55 @@
+{
+  "comparison": {
+    "both_positive_max_endpoint_delta_hz": 0.0,
+    "candidates": {
+      "both": 39,
+      "neither": 1,
+      "python_only": 0,
+      "rust_only": 0
+    },
+    "local_window_changed": 0,
+    "max_abs_score_delta": 0.00044590469681793365,
+    "median_abs_score_delta": 1.2374025262218424e-06,
+    "windows": 40
+  },
+  "dataset": "Pathak v2 • untrimmed WAV",
+  "files": 40,
+  "interpreter": "3.12.3",
+  "median_s": {
+    "numpy_1": 46.199172543000714,
+    "numpy_4": 17.20690902699971,
+    "rust_1": 16.488378630499028,
+    "rust_4": 5.980386299499514
+  },
+  "native": "doparc scan --recover-short, FFmpeg only, no metadata probe",
+  "parallel_reports_identical": true,
+  "recorded_s": {
+    "numpy_1": [
+      46.53960292999909,
+      46.52635932399971,
+      45.871985762001714,
+      44.87464325900146
+    ],
+    "numpy_4": [
+      16.885989951000738,
+      18.365723384999,
+      17.527828102998683,
+      16.212730490000467
+    ],
+    "rust_1": [
+      16.718232485000044,
+      16.68890870099858,
+      16.287848559999475,
+      15.50181032799992
+    ],
+    "rust_4": [
+      6.180432004999602,
+      6.108843934000106,
+      5.851928664998923,
+      5.694470234000619
+    ]
+  },
+  "reference": "NumPy screen_file, recover_short, 1 or 4 processes and ffprobe metadata",
+  "schema": "doparc.scan-comparison/1",
+  "scope": "one invocation per batch, includes startup and decode, no HTML, flights or location"
+}

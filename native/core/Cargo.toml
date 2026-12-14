@@ -1,0 +1,15 @@
+[package]
+name = "doparc-core"
+version = "0.2.0"
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+description = "CPU acoustic analysis and numerical kernels for Doparc"
+
+[dependencies]
+ndarray.workspace = true
+rustfft = "6.4"
+serde.workspace = true
+
+[lints]
+workspace = true

@@ -11,7 +11,7 @@ HANDOFF ?= dist/handoff
 NICE  ?= nice -n 10
 
 .DEFAULT_GOAL := help
-.PHONY: setup-locked check-tree check cpu-test native-check gpu-check wheel handoff source ci
+.PHONY: setup-locked check-tree check cpu-test rust rust-check native-check gpu-check wheel handoff source ci
 .PHONY: help setup lint fmt test cov demo studio browser-check experiments overview check-overview reproduce-quick clean
 
 help: ## 列出所有命令
@@ -40,12 +40,25 @@ ci: lint check-tree check-overview ## 在服务器上隔离跑四个 Python 版�
 cpu-test: ## 离线回归，仅运行 CPU 用例
 	DOPGEO_BACKEND=cpu $(NICE) $(BIN)/python -m pytest -q -m 'not gpu and not network'
 
-native-check: ## 检查 Rust 源码、构建可选扩展并与 NumPy 对照。需要 cargo、clippy、rustfmt 和 maturin
-	cd native && cargo fmt --check && cargo clippy --locked --all-targets -- -D warnings && cargo test --locked
-	cd native && maturin build --release --locked --interpreter ../$(BIN)/python --out ../dist/native
-	$(UV) pip install --python $(BIN)/python --no-deps --reinstall dist/native/dopgeo_native-*.whl
+rust: ## 只用 Rust 工具链构建独立录音初筛程序
+	cd native && cargo build --locked --release -p doparc
+
+rust-check: rust ## 在无 Python 的环境验证核心与命令行，需要 FFmpeg、Clippy 和 rustfmt
+	cd native && cargo fmt --all -- --check
+	cd native && cargo clippy --locked --all-targets -p doparc -p doparc-core -- -D warnings
+	cd native && cargo test --locked --release -p doparc-core -p doparc -- --include-ignored
+	native/target/release/doparc demo
+
+native-check: rust-check ## 加测 Python 绑定和 NumPy 对照，另需 maturin 和项目虚拟环境
+	cd native && cargo clippy --locked --all-targets -p dopgeo-native -- -D warnings
+	@set -eu; d=$$(mktemp -d); trap 'rm -rf "$$d"' EXIT; \
+	  maturin build --release --locked --manifest-path native/python/Cargo.toml \
+	    --interpreter $(BIN)/python --out "$$d"; \
+	  set -- "$$d"/dopgeo_native-*.whl; test "$$#" -eq 1; \
+	  $(UV) pip install --python $(BIN)/python --no-deps --reinstall "$$1"; \
+	  mkdir -p dist/native; cp "$$1" dist/native/
 	DOPGEO_NATIVE=on $(BIN)/dopgeo doctor --require native
-	DOPGEO_NATIVE=on $(BIN)/python -m pytest -q tests/test_native.py tests/test_clocks_tones.py
+	DOPGEO_NATIVE=on $(BIN)/python -m pytest -q tests/test_native.py tests/test_clocks_tones.py tests/test_scan_pcm.py tests/test_native_benchmark.py
 
 gpu-check: ## 仅在装有匹配 CuPy 的 NVIDIA 节点运行，缺少 GPU 即失败
 	DOPGEO_BACKEND=gpu $(BIN)/dopgeo doctor --require gpu

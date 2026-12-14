@@ -7,7 +7,10 @@ from .catalog import PROFILES
 from .retrieval.clock import ClockPlan
 from .retrieval.regional import Area
 
-__all__ = ["Area", "ClockPlan", "analyze", "default_archive", "prepare_days", "options", "recording_schema", "PROFILES"]
+__all__ = [
+    "Area", "ClockPlan", "analyze", "default_archive", "prepare_days", "options",
+    "recording_schema", "scan_pcm", "PROFILES",
+]
 
 
 if TYPE_CHECKING:
@@ -21,6 +24,38 @@ def __getattr__(name):
 
         return getattr(preparation, name)
     raise AttributeError(name)
+
+
+def scan_pcm(samples, *, sample_rate: int, recover_short: bool = False, curves: bool = False) -> dict:
+    """Run the standalone Rust screen on one 10–210 s mono floating-point window.
+
+    The result corresponds to one native CLI window without its file index
+    or offset. A candidate still requires independent flight-track evidence.
+    """
+    import json
+
+    import numpy as np
+
+    from .acceleration import native
+
+    if type(sample_rate) is not int or sample_rate != 8000:
+        raise ValueError("请先将音频转换成 8000 Hz 单声道")
+    if type(curves) is not bool or type(recover_short) is not bool:
+        raise TypeError("curves 和 recover_short 应为布尔值")
+    data = np.asarray(samples)
+    if data.ndim != 1 or data.dtype.kind != "f" or not 10 * sample_rate <= data.size <= 210 * sample_rate:
+        raise ValueError("需要 10–210 秒的一维浮点音频")
+    if not np.isfinite(data).all() or np.max(np.abs(data)) > 1e6:
+        raise ValueError("音频含无效样本")
+    module = native()
+    if not hasattr(module, "scan_json"):
+        raise RuntimeError("scan_pcm 需要启用 dopgeo-native 0.2.0 或更新版。通用录音分析可用 analyze()。")
+    result = json.loads(module.scan_json(data.astype(np.float32, copy=False), recover_short))
+    if not curves:
+        for item in result["tracks"]:
+            item.pop("frequency_hz")
+            item.pop("observed")
+    return result
 
 
 def recording_schema() -> dict:

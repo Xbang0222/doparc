@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Doparc · 声音初筛</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#102b41;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1024px;margin:auto;padding:0 40px}
+header,.row,.tools,.pair,.metrics{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{height:76px;border-bottom:1px solid #c6d5da}header strong{letter-spacing:-1px;font-size:24px}header span,small,footer,.note{color:#496278;font-size:13px}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.025em;line-height:1.35;margin:12px 0}h2{font-size:19px;letter-spacing:-.01em}
+.intro{padding:30px 0 24px}.kicker,.ok{color:#006a62;font-weight:650}.kicker{font-size:13px;letter-spacing:.12em}
+.intro p{max-width:50em;color:#476075}section{padding:25px 0 30px;border-top:1px solid #bfced5}
+.tools{justify-content:flex-start;gap:10px 24px;margin-top:20px;font-size:14px}
+label,summary{cursor:pointer}input{width:16px;height:16px;accent-color:#006a62;margin:0 7px 0 0;vertical-align:-3px}
+input:focus-visible,summary:focus-visible{outline:2px solid #087971;outline-offset:4px}
+body:has(#review:checked) .skip,body:has(#fit:not(:checked)) .model{display:none}
+section .plot,section .metrics,section h2{color:#102b41}section{font-weight:400!important}.plot{margin-top:18px}svg{display:block;overflow:visible;width:100%;height:214px}figure{margin:0;padding:18px 2px 0}
+.grid{stroke:#d6e1e5;stroke-width:1;vector-effect:non-scaling-stroke}
+.model{fill:none;stroke:#c26613;stroke-width:2;stroke-dasharray:7 5;vector-effect:non-scaling-stroke}
+.axes{display:grid;grid-template-columns:62px 1fr;gap:0 12px;font-size:12px;color:#496278}.ys{display:flex;flex-direction:column;justify-content:space-between;text-align:right;height:232px;margin-top:-9px}
+.xs{display:flex;justify-content:space-between;grid-column:2;gap:4px}
+.tick{display:flex;align-items:center;gap:6px}.tick:before{content:"";background:#007b74;height:8px;width:8px;border-radius:50%}
+.key{display:flex;align-items:center;gap:22px;color:#415e70;font-size:13px;flex-wrap:wrap}.dashed:before{display:inline-block;content:"";width:22px;border-top:2px dashed #c26613;vertical-align:4px;margin-right:6px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0 8px;padding:15px 18px;background:#f2f7f8}
+.metrics span{display:block;font-size:13px;color:#466375}.metrics strong{font-size:18px;font-weight:600;white-space:nowrap}
+.mute{color:#536d7d}.empty{background:#f4f7f7;padding:16px;margin:14px 0 6px;color:#486376}
+summary{color:#00665f;font-weight:600}details{margin-top:18px}footer{padding:18px 0 32px;border-top:1px solid #c6d5da}
+@media(max-width:570px){main{padding:0 18px}header{height:58px}.intro{padding:22px 0}section{padding:18px 0}header span{font-size:12px}
+h2{font-size:17px}.tools,.key{gap:9px 16px}.axes{grid-template-columns:50px 1fr;gap:0 6px}.metrics{gap:10px;padding:12px}
+.metrics strong{font-size:14px}.metrics span{font-size:12px}svg{height:166px}.ys{height:184px}.xs span:nth-child(even){display:none}}
+@media print{.tools{display:none}section{break-inside:avoid}main{padding:0}.skip{display:block!important}}
+</style></head><body><main>
