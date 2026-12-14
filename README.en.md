@@ -7,11 +7,12 @@
   <a href="README.md">中文</a> ·
   <a href="https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb">Try in Colab</a> ·
   <a href="https://github.com/Xbang0222/doparc/releases/latest">Downloads</a> ·
+  <a href="native/README.md">Rust kernels</a> ·
   <a href="results/README.md">Field results</a> ·
   <a href="docs/README.md">Documentation</a>
 </p>
 
-Doparc finds possible flyovers in untrimmed recordings, predicts the Doppler shift from historical aircraft tracks and checks the fit on held-out audio. Multiple passes at the same site can share a clock offset. The Python package and CLI are named `dopgeo`.
+Doparc finds possible flyovers in untrimmed recordings, predicts the Doppler shift from historical aircraft tracks and checks the fit on held-out audio. Multiple passes at the same site can share a clock offset. The `dopgeo` Python interface uses [Rust](native/src/ridge.rs) for optional pitch tracking and spectral lookup, and [CUDA](src/dopgeo/retrieval/cuda.py) for parallel search.
 
 ![Two views of a synthetic flyover. The right panel adds the predicted frequency to the same spectrogram.](docs/assets/flyover.png)
 
@@ -42,6 +43,13 @@ uv sync --locked --python 3.12 --extra fast --extra web
 . .venv/bin/activate
 dopgeo doctor --require web
 dopgeo demo --out artifacts/demo
+```
+
+On compatible Linux x86-64 hosts, download the [Rust wheel](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/dopgeo_native-0.1.0-cp310-abi3-manylinux_2_34_x86_64.whl) into the project directory and run the following commands in the same environment. Colab checks compatibility and enables it by default. For other platforms see the [build guide](native/README.md).
+
+```bash
+uv pip install ./dopgeo_native-0.1.0-cp310-abi3-manylinux_2_34_x86_64.whl
+dopgeo doctor --require native
 ```
 
 Read `artifacts/demo/index.html` to compare synthetic overflights against paired background noise. For the browser interface use `dopgeo serve --open` on a machine with a desktop. Its server binds to loopback. For a headless server use the command line or Python.

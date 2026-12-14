@@ -7,12 +7,13 @@
   <a href="README.en.md">English</a> ·
   <a href="https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb">在 Colab 试用</a> ·
   <a href="https://github.com/Xbang0222/doparc/releases/latest">下载</a> ·
+  <a href="native/README.md">Rust 加速</a> ·
   <a href="results/README.md">实录评测</a> ·
   <a href="docs/README.md">文档</a> ·
   <a href="docs/12-维护与交接.md">接手开发</a>
 </p>
 
-Doparc（声弧）从手机录音、视频或直播回放中找出疑似过飞声，用历史航迹计算对应时刻应当听到的音调，再用没参与拟合的部分复核。Python 包和命令行工具都叫 `dopgeo`。
+Doparc（声弧）从手机录音、视频或直播回放中找出疑似过飞声，用历史航迹计算对应时刻应当听到的音调，再用没参与拟合的部分复核。[Python](src/dopgeo/api.py) 提供 `dopgeo` 命令和接口，[Rust](native/src/ridge.rs) 跟踪随时间变化的音调、提取频谱亮度，[CUDA](src/dopgeo/retrieval/cuda.py) 批量核对候选航迹。
 
 <p align="center"><img src="docs/assets/flyover.png" width="100%" alt="同一段合成过飞声，左图是音频频谱，右图叠加由航迹预测的下降音调"></p>
 
@@ -25,7 +26,7 @@ Doparc（声弧）从手机录音、视频或直播回放中找出疑似过飞�
 | 你想做什么 | 从哪里开始 |
 |---|---|
 | 想看结果，不想装软件 | [下载离线包](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/doparc-0.4.0-handoff.zip)，解压打开 `index.html`，里面有合成对照和 27 项实录对照 |
-| 在云端试试 | [打开 Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb)，连接标准 CPU 运行时，点「全部运行」。第一次只处理合成音频 |
+| 在云端试试 | [打开 Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb)，连接标准 CPU 运行时，点「全部运行」。兼容的运行时会启用 Rust。首次只处理合成音频 |
 | 检查一段录音或视频 | [录音指南](docs/02-录音指南.md)介绍只检查声音、已知区域核对和多次过飞联合分析 |
 | 复现或改代码 | [源码包](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/dopgeo-0.4.0-source.zip) · [接手步骤](docs/12-维护与交接.md) · [架构](docs/06-架构.md) · [贡献指南](CONTRIBUTING.md) |
 
@@ -43,6 +44,13 @@ dopgeo demo --out artifacts/demo
 ```
 
 打开 `artifacts/demo/index.html`，对照两次合成过飞和纯背景。合成演示不下载真实录音或航迹。没有 uv 时，可在新的 Python 虚拟环境里使用 `python -m pip install ".[fast,web]"`。安装包和开发依赖见[交接说明](docs/12-维护与交接.md)。
+
+**启用 Rust**　[下载 Linux x86-64 扩展](https://github.com/Xbang0222/doparc/releases/download/v0.4.0/dopgeo_native-0.1.0-cp310-abi3-manylinux_2_34_x86_64.whl)，在上面的虚拟环境执行以下命令。其他平台见[源码构建](native/README.md)。可用 NumPy 直接运行。两条计算路径的对照结果见[实测记录](docs/13-性能复测.md#单独测量-rust)。
+
+```bash
+uv pip install ./dopgeo_native-0.1.0-cp310-abi3-manylinux_2_34_x86_64.whl
+dopgeo doctor --require native
+```
 
 ### 分析自己的文件
 

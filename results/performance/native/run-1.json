@@ -1,0 +1,80 @@
+{
+  "files": 40,
+  "identical_reports": 10,
+  "median": {
+    "baseline": 5.062170104500183,
+    "candidate": 5.111207210499742
+  },
+  "native": "on",
+  "python": "3.12.3",
+  "rows": [
+    {
+      "baseline": 4.282567792999544,
+      "candidate": 3.9317953050012875,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 5.339288236000357,
+      "candidate": 5.537957929998811,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 4.584079659000054,
+      "candidate": 4.582793469000535,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 4.784004463999736,
+      "candidate": 4.684456491000674,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 4.785051973000009,
+      "candidate": 4.483402466999905,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 9.70353090000026,
+      "candidate": 9.308100940999793,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 7.195412785998997,
+      "candidate": 6.541666691999126,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 4.03041015800045,
+      "candidate": 3.82974200299941,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 6.543652211001245,
+      "candidate": 6.0375915999993595,
+      "files": 4,
+      "windows": 4
+    },
+    {
+      "baseline": 6.338945466999576,
+      "candidate": 5.88829560799968,
+      "files": 4,
+      "windows": 4
+    }
+  ],
+  "schema": "dopgeo.runtime/1",
+  "source": "Pathak v2 WAV, chronological, no clock or trajectories",
+  "total": {
+    "baseline": 57.586943647000226,
+    "candidate": 54.82580250599858
+  },
+  "unit": "seconds",
+  "workers": 4
+}
