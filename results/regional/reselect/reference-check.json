@@ -1,0 +1,1590 @@
+{
+  "minimum": "Minimum slant range among 1 Hz samples arriving inside clip at exact reference.",
+  "posthoc": true,
+  "reference": "Only V1-eligible tracks. Best pair by training power. No location change or clock fitting.",
+  "seal_sha256": "a9976ca0e9dcc53a08fbc423b58c2e4e65450e1c1f946bf5d6b59dd76b239931",
+  "subsets": {
+    "A": {
+      "control": {
+        "rows": [
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 17,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 18,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 19,
+            "reference_minus_winner": -0.2896805020528659
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 20,
+            "reference_minus_winner": -0.4041412432142466
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 21,
+            "reference_minus_winner": -0.6725179481374881
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 22,
+            "reference_minus_winner": -0.7100060684580878
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 23,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 24,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 25,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 26,
+            "reference_minus_winner": -0.16031765131315412
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 27,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 28,
+            "reference_minus_winner": -0.6597516787109912
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 29,
+            "reference_minus_winner": -0.3671643178871806
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 30,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 31,
+            "reference_minus_winner": -0.7139529886910978
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 32,
+            "reference_minus_winner": null
+          }
+        ],
+        "summary": {
+          "any_supported": 0,
+          "best_supported": 0,
+          "geometric": 8,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 1,
+          "near_6km": 4
+        }
+      },
+      "utc": {
+        "rows": [
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 17,
+            "reference_minus_winner": -0.1394648485312464
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 18,
+            "reference_minus_winner": -0.633821189505372
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 19,
+            "reference_minus_winner": -0.1172871341788646
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 20,
+            "reference_minus_winner": -0.37587070901433695
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 21,
+            "reference_minus_winner": -0.3943166288760782
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 22,
+            "reference_minus_winner": -0.5242148023084074
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 23,
+            "reference_minus_winner": -0.08912617883037299
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 24,
+            "reference_minus_winner": -0.35333241219156397
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 25,
+            "reference_minus_winner": -0.2922563195697574
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 26,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 27,
+            "reference_minus_winner": -0.16241747949659247
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 28,
+            "reference_minus_winner": -0.19934774125710275
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 29,
+            "reference_minus_winner": -0.33792134863320555
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 30,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 31,
+            "reference_minus_winner": -0.6436855134203068
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 32,
+            "reference_minus_winner": -0.3155286698393509
+          }
+        ],
+        "summary": {
+          "any_supported": 1,
+          "best_supported": 0,
+          "geometric": 14,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 12,
+          "near_6km": 12
+        }
+      }
+    },
+    "B": {
+      "control": {
+        "rows": [
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 33,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 34,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 35,
+            "reference_minus_winner": -0.36863076751324186
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 36,
+            "reference_minus_winner": -0.4041412432142466
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 37,
+            "reference_minus_winner": -0.6725179481374881
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 38,
+            "reference_minus_winner": -0.7100060684580878
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 39,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 40,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 41,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 42,
+            "reference_minus_winner": -0.1745528780635741
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 43,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 44,
+            "reference_minus_winner": -0.6597516787109912
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 45,
+            "reference_minus_winner": -0.2674206930108278
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 46,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 47,
+            "reference_minus_winner": -0.9023691766517812
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 48,
+            "reference_minus_winner": null
+          }
+        ],
+        "summary": {
+          "any_supported": 0,
+          "best_supported": 0,
+          "geometric": 8,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 1,
+          "near_6km": 4
+        }
+      },
+      "utc": {
+        "rows": [
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 33,
+            "reference_minus_winner": -0.1394648485312464
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 34,
+            "reference_minus_winner": -0.633821189505372
+          },
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 35,
+            "reference_minus_winner": -0.08203883681599633
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 36,
+            "reference_minus_winner": -0.37587070901433695
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 37,
+            "reference_minus_winner": -0.3943166288760782
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 38,
+            "reference_minus_winner": -0.5242148023084074
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 39,
+            "reference_minus_winner": -0.08912617883037299
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 40,
+            "reference_minus_winner": -0.35333241219156397
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 41,
+            "reference_minus_winner": -0.2922563195697574
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 42,
+            "reference_minus_winner": -0.2837798276436374
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 43,
+            "reference_minus_winner": -0.2123093408817509
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 44,
+            "reference_minus_winner": -0.19934774125710275
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 45,
+            "reference_minus_winner": -0.3686934686283352
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 46,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 47,
+            "reference_minus_winner": -0.7984686227754025
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 48,
+            "reference_minus_winner": -0.3155286698393509
+          }
+        ],
+        "summary": {
+          "any_supported": 2,
+          "best_supported": 0,
+          "geometric": 15,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 12,
+          "near_6km": 12
+        }
+      }
+    },
+    "C": {
+      "control": {
+        "rows": [
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 49,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 50,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 51,
+            "reference_minus_winner": -0.36863076751324186
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 52,
+            "reference_minus_winner": -0.4041412432142466
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 53,
+            "reference_minus_winner": -0.47254084959113607
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 54,
+            "reference_minus_winner": -0.7100060684580878
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 55,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 56,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 57,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 58,
+            "reference_minus_winner": -0.16031765131315412
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 59,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 60,
+            "reference_minus_winner": -0.720535258810548
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 61,
+            "reference_minus_winner": -0.39265807429588895
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 62,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 63,
+            "reference_minus_winner": -0.9023691766517812
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 64,
+            "reference_minus_winner": -0.21331705731007888
+          }
+        ],
+        "summary": {
+          "any_supported": 0,
+          "best_supported": 0,
+          "geometric": 9,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 2,
+          "near_6km": 4
+        }
+      },
+      "utc": {
+        "rows": [
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 49,
+            "reference_minus_winner": -0.29267925616883383
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 50,
+            "reference_minus_winner": -0.3574089279540904
+          },
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 51,
+            "reference_minus_winner": -0.08203883681599633
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 52,
+            "reference_minus_winner": -0.37587070901433695
+          },
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 53,
+            "reference_minus_winner": -0.4252818698655294
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 54,
+            "reference_minus_winner": -0.5242148023084074
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 55,
+            "reference_minus_winner": -0.08912617883037299
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 56,
+            "reference_minus_winner": -0.6129335816007837
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 57,
+            "reference_minus_winner": -0.3829700408432344
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 58,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 59,
+            "reference_minus_winner": -0.25346236227044305
+          },
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 60,
+            "reference_minus_winner": -0.2209405133568323
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 61,
+            "reference_minus_winner": -0.34202379016029294
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 62,
+            "reference_minus_winner": -0.4608908601955164
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 63,
+            "reference_minus_winner": -0.7984686227754025
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 64,
+            "reference_minus_winner": -0.11935808421218042
+          }
+        ],
+        "summary": {
+          "any_supported": 3,
+          "best_supported": 0,
+          "geometric": 15,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 14,
+          "near_6km": 14
+        }
+      }
+    },
+    "D": {
+      "control": {
+        "rows": [
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 65,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 66,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 67,
+            "reference_minus_winner": -0.36863076751324186
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 68,
+            "reference_minus_winner": -0.4041412432142466
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 69,
+            "reference_minus_winner": -0.6725179481374881
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 70,
+            "reference_minus_winner": -0.7100060684580878
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 71,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 72,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 73,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 74,
+            "reference_minus_winner": -0.26038879581923635
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 75,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 76,
+            "reference_minus_winner": -0.6597516787109912
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 77,
+            "reference_minus_winner": -0.28333458861089444
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 78,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 79,
+            "reference_minus_winner": -0.9023691766517812
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 80,
+            "reference_minus_winner": -0.2607816094789146
+          }
+        ],
+        "summary": {
+          "any_supported": 0,
+          "best_supported": 0,
+          "geometric": 9,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 1,
+          "near_6km": 4
+        }
+      },
+      "utc": {
+        "rows": [
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 65,
+            "reference_minus_winner": -0.1394648485312464
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 66,
+            "reference_minus_winner": -0.636636917125343
+          },
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 67,
+            "reference_minus_winner": -0.08203883681599633
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 68,
+            "reference_minus_winner": -0.37587070901433695
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 69,
+            "reference_minus_winner": -0.3943166288760782
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 70,
+            "reference_minus_winner": -0.5242148023084074
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 71,
+            "reference_minus_winner": -0.08912617883037299
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 72,
+            "reference_minus_winner": -0.35333241219156397
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 73,
+            "reference_minus_winner": -0.3829700408432344
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 74,
+            "reference_minus_winner": -0.4405347387371643
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 75,
+            "reference_minus_winner": -0.28681547202949575
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 76,
+            "reference_minus_winner": -0.19934774125710275
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 77,
+            "reference_minus_winner": -0.4063650501720515
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 78,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 79,
+            "reference_minus_winner": -0.7984686227754025
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 80,
+            "reference_minus_winner": -0.17648581489889814
+          }
+        ],
+        "summary": {
+          "any_supported": 2,
+          "best_supported": 0,
+          "geometric": 15,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 13,
+          "near_6km": 13
+        }
+      }
+    },
+    "seven": {
+      "control": {
+        "rows": [
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 1,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 2,
+            "reference_minus_winner": -0.6147370098354288
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 3,
+            "reference_minus_winner": -0.36863076751324186
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 4,
+            "reference_minus_winner": -0.5273858935000582
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 5,
+            "reference_minus_winner": -0.5730696896588112
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": true,
+            "pair": 6,
+            "reference_minus_winner": -0.20165336478537021
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 7,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 8,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 9,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 10,
+            "reference_minus_winner": -0.2635467817225383
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 11,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 12,
+            "reference_minus_winner": -0.6940337720282694
+          },
+          {
+            "any_supported": true,
+            "best_supported": true,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 13,
+            "reference_minus_winner": -0.36913488697341146
+          },
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 14,
+            "reference_minus_winner": -0.3356191884820423
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 15,
+            "reference_minus_winner": -0.9023691766517812
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 16,
+            "reference_minus_winner": -0.20730529792729357
+          }
+        ],
+        "summary": {
+          "any_supported": 2,
+          "best_supported": 1,
+          "geometric": 11,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 1,
+          "near_6km": 4
+        }
+      },
+      "utc": {
+        "rows": [
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 1,
+            "reference_minus_winner": -0.3065537949317636
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 2,
+            "reference_minus_winner": -0.534443763886868
+          },
+          {
+            "any_supported": true,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 3,
+            "reference_minus_winner": -0.08203883681599633
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 4,
+            "reference_minus_winner": -0.5530759497358013
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 5,
+            "reference_minus_winner": -0.43223619503592814
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 6,
+            "reference_minus_winner": -0.20331360564290923
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 7,
+            "reference_minus_winner": -0.30182359383234303
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 8,
+            "reference_minus_winner": -0.15217166339597465
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 9,
+            "reference_minus_winner": -0.11859827035177628
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 10,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 11,
+            "reference_minus_winner": -0.2432950089522894
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 12,
+            "reference_minus_winner": -0.1867614633465675
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 13,
+            "reference_minus_winner": -0.38924711022531966
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": false,
+            "near_3km": false,
+            "near_6km": false,
+            "pair": 14,
+            "reference_minus_winner": null
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 15,
+            "reference_minus_winner": -0.7984686227754025
+          },
+          {
+            "any_supported": false,
+            "best_supported": false,
+            "geometric": true,
+            "near_3km": true,
+            "near_6km": true,
+            "pair": 16,
+            "reference_minus_winner": -0.15503352594022957
+          }
+        ],
+        "summary": {
+          "any_supported": 1,
+          "best_supported": 0,
+          "geometric": 14,
+          "higher_at_reference": 0,
+          "n": 16,
+          "near_3km": 12,
+          "near_6km": 12
+        }
+      }
+    }
+  },
+  "tracks_labelled": false,
+  "uses_reference": true
+}

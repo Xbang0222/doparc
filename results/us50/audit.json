@@ -1,0 +1,250 @@
+[
+  {
+    "mode": "utc",
+    "case": 1,
+    "in_bank": 1,
+    "usable": false,
+    "advantage": null,
+    "displacement_m": null
+  },
+  {
+    "mode": "utc",
+    "case": 3,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.04084522525292611,
+    "displacement_m": 50.0
+  },
+  {
+    "mode": "utc",
+    "case": 4,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.05838465727914244,
+    "displacement_m": 141.4213562373095
+  },
+  {
+    "mode": "utc",
+    "case": 5,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.004975075669604756,
+    "displacement_m": 180.27756377319946
+  },
+  {
+    "mode": "utc",
+    "case": 6,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": 0.003731832901247678,
+    "displacement_m": 206.15528128088303
+  },
+  {
+    "mode": "utc",
+    "case": 7,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.001172795438080243,
+    "displacement_m": 70.71067811865476
+  },
+  {
+    "mode": "utc",
+    "case": 8,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0014145511047511938,
+    "displacement_m": 70.71067811865476
+  },
+  {
+    "mode": "utc",
+    "case": 9,
+    "in_bank": 1,
+    "usable": false,
+    "advantage": null,
+    "displacement_m": null
+  },
+  {
+    "mode": "utc",
+    "case": 10,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.005566981968954998,
+    "displacement_m": 50.0
+  },
+  {
+    "mode": "utc",
+    "case": 11,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0001415842391518929,
+    "displacement_m": 50.0
+  },
+  {
+    "mode": "utc",
+    "case": 12,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0011669263730196278,
+    "displacement_m": 50.0
+  },
+  {
+    "mode": "utc",
+    "case": 13,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.01587185387536172,
+    "displacement_m": 206.15528128088303
+  },
+  {
+    "mode": "utc",
+    "case": 14,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": 0.00014088837518944075,
+    "displacement_m": 50.0
+  },
+  {
+    "mode": "utc",
+    "case": 15,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.1681564995494238,
+    "displacement_m": 180.27756377319946
+  },
+  {
+    "mode": "utc",
+    "case": 16,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0004203382445466808,
+    "displacement_m": 70.71067811865476
+  },
+  {
+    "mode": "utc",
+    "case": 17,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": 0.0001860235543595934,
+    "displacement_m": 360.5551275463989
+  },
+  {
+    "mode": "utc",
+    "case": 18,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0007453342644168082,
+    "displacement_m": 100.0
+  },
+  {
+    "mode": "utc",
+    "case": 19,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0005191430208055792,
+    "displacement_m": 111.80339887498948
+  },
+  {
+    "mode": "utc",
+    "case": 20,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0011355590327002396,
+    "displacement_m": 100.0
+  },
+  {
+    "mode": "tone",
+    "case": 1,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": 0.023602011861517447,
+    "displacement_m": 50.0
+  },
+  {
+    "mode": "tone",
+    "case": 2,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": 0.18008029492233213,
+    "displacement_m": 100.0
+  },
+  {
+    "mode": "tone",
+    "case": 3,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.09057115005913552,
+    "displacement_m": 1308.62523283024
+  },
+  {
+    "mode": "tone",
+    "case": 4,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0047681657641351904,
+    "displacement_m": 0.0
+  },
+  {
+    "mode": "tone",
+    "case": 5,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": 8.153061023641328e-05,
+    "displacement_m": 50.0
+  },
+  {
+    "mode": "tone",
+    "case": 6,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.15753143209187215,
+    "displacement_m": 715.8910531638177
+  },
+  {
+    "mode": "tone",
+    "case": 7,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0615721857672229,
+    "displacement_m": 180.27756377319946
+  },
+  {
+    "mode": "tone",
+    "case": 8,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.08455293608569625,
+    "displacement_m": 206.15528128088303
+  },
+  {
+    "mode": "tone",
+    "case": 9,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": 0.014847836395669223,
+    "displacement_m": 70.71067811865476
+  },
+  {
+    "mode": "tone",
+    "case": 10,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.18460684520601767,
+    "displacement_m": 1216.552506059644
+  },
+  {
+    "mode": "tone",
+    "case": 11,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.007681884024863805,
+    "displacement_m": 0.0
+  },
+  {
+    "mode": "tone",
+    "case": 12,
+    "in_bank": 2,
+    "usable": true,
+    "advantage": -0.0023033091901538683,
+    "displacement_m": 494.9747468305833
+  }
+]

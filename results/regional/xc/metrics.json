@@ -1,0 +1,225 @@
+{
+  "dataset": "xc",
+  "seal_sha256": "acea90dd1313355574cf08dd28de50b77bcb5d7a51ff223032476978cc7ea26a",
+  "subsets": {
+    "additional": {
+      "control": {
+        "rows": [
+          {
+            "accepted": false,
+            "best_20_m": 746339.697415017,
+            "detected": 0,
+            "error_m": 996100.1953763674,
+            "geometric_distinct": false,
+            "geometric_windows": 0,
+            "pair": 5,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          }
+        ],
+        "summary": {
+          "accepted": 0,
+          "accepted_far": 0,
+          "detected_both": 0,
+          "geometric_distinct": 0,
+          "median_m": 996100.1953763674,
+          "planned": 1,
+          "supported_both": 0,
+          "top20_within_1km": 0,
+          "valid": 1,
+          "within_1km": 0
+        }
+      },
+      "utc": {
+        "rows": [
+          {
+            "accepted": false,
+            "best_20_m": 1442314.6630668887,
+            "detected": 0,
+            "error_m": 1647873.2628535102,
+            "geometric_distinct": false,
+            "geometric_windows": 0,
+            "pair": 5,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          }
+        ],
+        "summary": {
+          "accepted": 0,
+          "accepted_far": 0,
+          "detected_both": 0,
+          "geometric_distinct": 0,
+          "median_m": 1647873.2628535102,
+          "planned": 1,
+          "supported_both": 0,
+          "top20_within_1km": 0,
+          "valid": 1,
+          "within_1km": 0
+        }
+      }
+    },
+    "conditional": {
+      "control": {
+        "rows": [
+          {
+            "accepted": false,
+            "best_20_m": 2299898.828646881,
+            "detected": 0,
+            "error_m": 3359677.1544908504,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 1,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          },
+          {
+            "accepted": false,
+            "best_20_m": 376285.1239045545,
+            "detected": 1,
+            "error_m": 3075829.387144542,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 2,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          },
+          {
+            "accepted": false,
+            "best_20_m": 424968.7982427013,
+            "detected": 1,
+            "error_m": 1710705.5087291135,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 3,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          },
+          {
+            "accepted": false,
+            "best_20_m": 833858.208670609,
+            "detected": 2,
+            "error_m": 834162.845090251,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 4,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          }
+        ],
+        "summary": {
+          "accepted": 0,
+          "accepted_far": 0,
+          "detected_both": 1,
+          "geometric_distinct": 4,
+          "median_m": 2393267.447936828,
+          "planned": 4,
+          "supported_both": 0,
+          "top20_within_1km": 0,
+          "valid": 4,
+          "within_1km": 0
+        }
+      },
+      "utc": {
+        "rows": [
+          {
+            "accepted": false,
+            "best_20_m": 3106021.1019983166,
+            "detected": 0,
+            "error_m": 3385958.018022865,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 1,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          },
+          {
+            "accepted": false,
+            "best_20_m": 3574217.746717089,
+            "detected": 1,
+            "error_m": 3574217.746717089,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 2,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          },
+          {
+            "accepted": false,
+            "best_20_m": 380208.50790576974,
+            "detected": 1,
+            "error_m": 3213054.0213651597,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 3,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          },
+          {
+            "accepted": false,
+            "best_20_m": 890222.6734465751,
+            "detected": 2,
+            "error_m": 890267.843287585,
+            "geometric_distinct": true,
+            "geometric_windows": 2,
+            "pair": 4,
+            "reasons": [
+              "insufficient_distinct_tracks",
+              "spatially_ambiguous"
+            ],
+            "same_site": true,
+            "supported": 0
+          }
+        ],
+        "summary": {
+          "accepted": 0,
+          "accepted_far": 0,
+          "detected_both": 1,
+          "geometric_distinct": 4,
+          "median_m": 3299506.0196940126,
+          "planned": 4,
+          "supported_both": 0,
+          "top20_within_1km": 0,
+          "valid": 4,
+          "within_1km": 0
+        }
+      }
+    }
+  },
+  "tracks_labeled": false
+}

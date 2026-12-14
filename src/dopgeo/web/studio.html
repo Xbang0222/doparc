@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="dopgeo" content="__TOKEN__">
+<title>录音分析 · Doparc</title>
+<link rel="icon" href="/doparc.png">
+<link rel="stylesheet" href="/studio.css">
+<script defer src="/studio.js"></script>
+</head>
+<body>
+<header class="nav"><div class="wrap navrow">
+  <div class="brand"><img width="42" height="42" alt="" src="/doparc.png"><strong>Doparc</strong><span>录音分析</span></div>
+  <div class="device"><span></span>本机运行 <small>v__VERSION__</small></div>
+</div></header>
+<main class="wrap">
+ <noscript>请启用浏览器的 JavaScript 以选择文件和查看进度。</noscript>
+ <form id="form">
+  <fieldset id="controls">
+   <legend class="reader">输入文件和分析设置</legend>
+   <div class="desk">
+    <section class="input">
+     <h1>检查录音里的过飞声</h1>
+     <p class="intro">直接使用原始音频或手机视频。保留环境声和飞机接近、远离的过程。</p>
+     <input id="pick" type="file" multiple hidden accept="audio/*,video/*,.wav,.mp3,.m4a,.flac,.aac,.mov,.mp4,.webm,.mkv,.opus,.aiff,.ogg,.caf">
+     <button id="drop" type="button">
+       <svg viewBox="0 0 380 108" aria-hidden="true" fill="none">
+        <path class="guide" d="M0 28H380 M0 54H380 M0 80H380"/>
+        <path class="bars" d="M8 51v6m8-7v8m8-10v12m8-10v8m8-13v18m8-26v34m8-24v14m8-18v22m8-29v36m8-43v50m8-40v30m8-23v16m8-27v38m8-47v56m8-63v70m8-52v34m8-28v22m8-40v58m8-36v14m8-23v32m8-39v46m8-54v62m8-71v80m8-85v90m8-81v72m8-61v50m8-56v62m8-53v44m8-37v30m8-23v16m8-33v50m8-55v60m8-47v34m8-40v46m8-37v28m8-22v16m8-23v30m8-36v42m8-47v52m8-41v30m8-24v18m8-19v20m8-23v26m8-20v14m8-12v10m8-13v16m8-13v10m8-8v6"/>
+        <path class="pitch" d="M22 19C120 19 132 23 161 43S211 89 354 89"/>
+       </svg>
+       <span class="choose"><b aria-hidden="true">＋</b><span id="pickText">选择录音或视频</span></span>
+       <span class="hint">也可以拖到这里，最多 6 个文件、合计 2 GiB</span>
+     </button>
+     <div id="filesHeader" hidden><strong id="amount"></strong><button id="clear" type="button" class="link">全部移除</button></div>
+     <ol id="files"></ol>
+     <p id="mediaNote" class="hint">支持 WAV、MP3、M4A、FLAC、MOV、MP4 等格式。每段至少 10 秒。</p>
+    </section>
+    <section class="settings">
+     <h2>分析方式</h2>
+     <label class="mode"><input type="radio" name="mode" value="sound" checked><span><b>只检查声音</b><small>自动找出可追踪的音调，无需时间或地点。</small></span></label>
+     <label class="mode"><input type="radio" name="mode" value="near"><span><b>核对一次过飞</b><small>提供时间和大致区域，检查一份录音。</small></span></label>
+     <label class="mode"><input type="radio" name="mode" value="joint"><span><b>联合检查多次过飞</b><small>提供时间，检查同一固定地点的不同过飞。</small></span></label>
+     <div id="area" hidden>
+      <div class="inline">
+       <label>中心纬度<input id="lat" type="number" step="any" min="-83.999999" max="83.999999" placeholder="−84 到 84"></label>
+       <label>中心经度<input id="lon" type="number" step="any" min="-180" max="180" placeholder="−180 到 180"></label>
+      </div>
+      <label>半径（公里）<input id="radius" type="number" min="0.01" max="25" step="any" value="4"></label>
+     </div>
+     <div id="timing" hidden>
+      <label>时间来源<select id="clock"><option value="manual">为每个文件填写开始时间</option><option value="metadata">使用文件创建时间</option></select></label>
+      <p id="clockHint" class="hint"></p>
+      <label>时间误差<select id="delay"><option value="auto" id="defaultDelay">按提供的时间核对</option><option value="live">直播画面延后 0–60 秒</option><option value="custom">自定共同延迟范围</option></select></label>
+      <div id="bounds" class="inline" hidden>
+       <label>最小延迟（秒）<input id="low" type="number" min="-600" max="600" value="-30"></label>
+       <label>最大延迟（秒）<input id="high" type="number" min="-600" max="600" value="30"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="fetch"><span>缺少航迹时，下载美国 50 州索引所需的公开日包</span></label>
+      <p class="hint">日包每个数 GB。核对时可能联网读取地形瓦片，音频不会发送给数据源。</p>
+     </div>
+     <label class="check" id="recovery"><input type="checkbox" id="recover"><span>补查较弱的音调<small>在低分片段内再查 30 秒，可能多选背景声。</small></span></label>
+     <button id="submit" class="action" type="submit">开始检查</button>
+     <p class="hint privacy">任务结束后清除临时音频。报告不含文件名、精确坐标或飞机编号。</p>
+    </section>
+   </div>
+  </fieldset>
+ </form>
+ <section id="feedback" tabindex="-1" hidden>
+  <div class="progress"><div><h2 id="heading">正在检查</h2><p role="status" id="status"></p></div><a class="link" hidden id="open" target="_blank" rel="noopener">单独打开报告 ↗</a></div>
+  <progress id="activity" aria-label="任务进行中"></progress>
+  <p id="error" role="alert" hidden></p>
+  <iframe id="report" title="匿名录音分析报告" hidden></iframe>
+ </section>
+ <details><summary>怎样理解检查结果？</summary>
+  <p>声音里持续下降的音调可能来自飞机，也可能来自其他移动声源。先看频谱上的线是否连续，再看用中间部分推算的曲线能否解释开头和结尾。</p>
+  <p>单段会使用你给出的区域。多段会在已有的航迹库中搜索，范围取决于库的覆盖。即使某一候选通过了内部检查，仍需其他证据来确认地点。报告无法单独判断视频真伪。</p>
+ </details>
+</main>
+</body></html>

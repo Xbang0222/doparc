@@ -1,0 +1,5060 @@
+{
+  "exploratory": true,
+  "packet": "72102644970e708eab963a4037bec205e28ee1b9cd451520444011820833e83f",
+  "results": {
+    "arrival": {
+      "control": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1706397.8510438332,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.1821760829262025,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1728450.1951868823,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1923939.0897151907,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1202783.8903349803,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                2.107048269512744,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1192008.9304319094,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.247224832418498
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3055545.2925241347,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                0.0,
+                3.401510341309311
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3309959.245427124,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.06949735484202915,
+                5.8327286799618605
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 151716.42967744372,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.23608161137858805
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3471799.282383067,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0368031365028878,
+                0.6327283339272214
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2268149.468979458,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4022775.339235507,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1463437590459327,
+                0.7417657261408958
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3789585.939194818,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.7237036804831166
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1629540.2254847027,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2259130.1083419584,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1760250.338374154,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3920110.381715863,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1010036.7274629736,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 774554.4865055151,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854595981060115,
+                7.121548820488643
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3459559.4156177556,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.6
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1344399.8034415261,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 419149.1137440018,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2914961.897921645,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2382291.4540955788,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1804324.5500568007,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.866666666666667,
+                2.656386500481462
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1166589.1486453204,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.899286504174404,
+                5.09362174049248
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 660456.5653097872,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                4.742264161976239,
+                4.396939047848025
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1680408.8897319257,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.872230374416086,
+                5.105492469282753
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3919990.0639302665,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.6352942280377905,
+                5.220200415476669
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3069765.615126141,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                3.7800984780820013,
+                5.338026206502863
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 774554.4865055151,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548343170702446,
+                7.12585958653932
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1407326.360493887,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                3.726641599166754,
+                9.333333333333334
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 981108.0828564804,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396806562656158,
+                9.6
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 429367.15766662767,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373628845487178,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3584355.1828177543,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.335246827998683,
+                6.112180399139265
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2215410.496752539,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                6.505866259166635,
+                5.807902857238929
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1622648.7369548206,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793393798027535,
+                2.5817245931971233
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 133955.94062425446,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.205093789934276,
+                5.676971172689376
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1585644.1247736982,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                5.010129817111311,
+                5.108072385302403
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2683360.592887242,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.964458402260025,
+                4.851673227637872
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 236517.66775514433,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                5.873518675952256,
+                1.4241476895707867
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 149656.79208559767,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                4.300727590039982,
+                4.28049394551729
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 917524.9239778749,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                1.5602170640759458,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 36826.46446589317,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.05376581936305778,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3176329.778330805,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                5.188943141898243
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1149235.9409199913,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.25908425585175,
+                2.656823106198487
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4119225.081575578,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.668180459036355,
+                5.463695423817324
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2536951.2759873597,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                2.836683399663035,
+                5.74167993855648
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 980774.0586592708,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                2.969582977978521,
+                3.0180096650783934
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1706494.20761185,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.225519496657481,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2494397.0942002586,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 530944.142353058,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4033335.5495744837,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.8151263250260159,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 144714.93388616963,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.324232380509533
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 774554.4865055151,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548063753313637,
+                7.095975551128817
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1461797.2989657016,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                3.9518031129112705e-05,
+                6.131879145409735
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 599651.3494065995,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396933137892632,
+                0.16610019871336612
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1273992.823571048,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0007835215144890432,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1648175.3239204094,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4022775.339235507,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1454417904674283,
+                0.9533927353153935
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1095111.4708381784,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.6,
+                2.3903445005734003
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus30": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1706464.9309205378,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                2.439634201323233,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3107503.404599831,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                6.387407564432087
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 548690.9497577795,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                5.105494296272289
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3848668.119829618,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.635291024120533,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 676393.7859582017,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.4922412652053342
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 774554.4865055151,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548543494249228,
+                7.107479197214939
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1407307.151573955,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.466666666666667
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 981098.1046651636,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396677245482892,
+                9.466666666666667
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 429367.15766662767,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373634663966701,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2786946.393546853,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.337040566713309,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4022795.46075339,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                0.9275049988068507,
+                0.40350692090912815
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1622648.7369548206,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793639281022749,
+                2.5817611480699254
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1706494.20761185,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.2252862578599832,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2494386.061746643,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 530942.9454626001,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4033337.114932721,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.6023316701478336,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 813181.1500861489,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.3142284217946147
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1529214.8999108868,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854729373555583,
+                3.3726584571933182
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1461797.2989657016,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                6.12178875751066
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 151842.45271991362,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.1687787907343389
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1000543.3479930598,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.002214117899035918,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1648182.847073244,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4022775.339235507,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1689568732053077,
+                0.929345595772083
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3789577.779690634,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.46794373488958474
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        }
+      },
+      "utc": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 15.400007278545363,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "quality": [
+                3.1821760829262025,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 25.001213092652748,
+              "joint": true,
+              "near": true,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3996603.5487430636,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 11.208002957390736,
+              "joint": true,
+              "near": true,
+              "pair": 16,
+              "quality": [
+                2.107048269512744,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 27.030107137149614,
+              "joint": true,
+              "near": true,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.247224832418498
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 5.862275072409674,
+              "joint": true,
+              "near": true,
+              "pair": 18,
+              "quality": [
+                0.0,
+                3.401510341309311
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2272747.1797232954,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.06949735484202915,
+                5.8327286799618605
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 3.238782569892797,
+              "joint": true,
+              "near": true,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.23608161137858805
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 18.263776123061486,
+              "joint": true,
+              "near": true,
+              "pair": 21,
+              "quality": [
+                0.0368031365028878,
+                0.6327283339272214
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 34.37585781534764,
+              "joint": true,
+              "near": true,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 7.069069878932672,
+              "joint": true,
+              "near": true,
+              "pair": 23,
+              "quality": [
+                1.1463437590459327,
+                0.7417657261408958
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 31.171930509293258,
+              "joint": true,
+              "near": true,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.7237036804831166
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 10,
+            "joint": 10,
+            "n": 12,
+            "near": 10,
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1153546.998822762,
+              "joint": false,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 84795.11379419986,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3691988.500282145,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3454730.2030170998,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2305644.2836596332,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2360752.6736335875,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854595981060115,
+                7.121548820488643
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3323003.1752304616,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.6
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1368170.8815812021,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 436423.5415269589,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3778301.9846867737,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2293237.4957180135,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3180403.748178967,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.866666666666667,
+                2.656386500481462
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 0,
+            "joint": 0,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2764868.0558126834,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.899286504174404,
+                5.09362174049248
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4473863.634356834,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                4.742264161976239,
+                4.396939047848025
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 173670.39308904085,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.872230374416086,
+                5.105492469282753
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3469761.0489539085,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.6352942280377905,
+                5.220200415476669
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3698182.8912885566,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                3.7800984780820013,
+                5.338026206502863
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2360752.6736335875,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548343170702446,
+                7.12585958653932
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4032309.448128946,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                3.726641599166754,
+                9.333333333333334
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2109251.6170884324,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396806562656158,
+                9.6
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 389472.24174883903,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373628845487178,
+                10.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3101879.5718811234,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.335246827998683,
+                6.112180399139265
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1859275.077799645,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                6.505866259166635,
+                5.807902857238929
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2741159.1876725196,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793393798027535,
+                2.5817245931971233
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1220617.9731873178,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.205093789934276,
+                5.676971172689376
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4288773.095373452,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                5.010129817111311,
+                5.108072385302403
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2679172.1637397036,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.964458402260025,
+                4.851673227637872
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3946731.135370388,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                5.873518675952256,
+                1.4241476895707867
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 181010.51280069767,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                4.300727590039982,
+                4.28049394551729
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1023685.0151472884,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                1.5602170640759458,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3774939.8595756385,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.05376581936305778,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 144672.50859784562,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                5.188943141898243
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3645628.2161587784,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.25908425585175,
+                2.656823106198487
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2764590.9895932004,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.668180459036355,
+                5.463695423817324
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1666955.6395283064,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                2.836683399663035,
+                5.74167993855648
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2673178.7632933375,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                2.969582977978521,
+                3.0180096650783934
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 8.106616298120532,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "quality": [
+                3.225519496657481,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 27.750375416015228,
+              "joint": true,
+              "near": true,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 30.435080383166497,
+              "joint": true,
+              "near": true,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 5.0969188352054475,
+              "joint": true,
+              "near": true,
+              "pair": 16,
+              "quality": [
+                0.8151263250260159,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 4.689453974077474,
+              "joint": true,
+              "near": true,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.324232380509533
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2360752.6736335875,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548063753313637,
+                7.095975551128817
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 120.07646089484827,
+              "joint": true,
+              "near": true,
+              "pair": 19,
+              "quality": [
+                3.9518031129112705e-05,
+                6.131879145409735
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 950683.6385899906,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396933137892632,
+                0.16610019871336612
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2880956.5656640455,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0007835215144890432,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4047223.7876878125,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 7.069069878932672,
+              "joint": true,
+              "near": true,
+              "pair": 23,
+              "quality": [
+                1.1454417904674283,
+                0.9533927353153935
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4369751.445888128,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.6,
+                2.3903445005734003
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 7,
+            "joint": 7,
+            "n": 12,
+            "near": 7,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus30": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 8.106616298120532,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "quality": [
+                2.439634201323233,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2787788.180472239,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                6.387407564432087
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4068129.650660321,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                5.105494296272289
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1757031.7952554,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.635291024120533,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 25.29850216780808,
+              "joint": true,
+              "near": true,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.4922412652053342
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2360752.6736335875,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548543494249228,
+                7.107479197214939
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2041240.4978315711,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.466666666666667
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2109252.908822796,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396677245482892,
+                9.466666666666667
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 389472.24174883903,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373634663966701,
+                10.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1876659.8077881571,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.337040566713309,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 7.069069878932672,
+              "joint": true,
+              "near": true,
+              "pair": 23,
+              "quality": [
+                0.9275049988068507,
+                0.40350692090912815
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2741159.1876725196,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793639281022749,
+                2.5817611480699254
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 3,
+            "joint": 3,
+            "n": 12,
+            "near": 3,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 8.106616298120532,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "quality": [
+                3.2252862578599832,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 8.953978860198944,
+              "joint": true,
+              "near": true,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 56.164402247245484,
+              "joint": true,
+              "near": true,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 5.096884463836123,
+              "joint": true,
+              "near": true,
+              "pair": 16,
+              "quality": [
+                0.6023316701478336,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 4.689453974077474,
+              "joint": true,
+              "near": true,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.3142284217946147
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 794205.541163875,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854729373555583,
+                3.3726584571933182
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 120.07646089484827,
+              "joint": true,
+              "near": true,
+              "pair": 19,
+              "quality": [
+                0.0,
+                6.12178875751066
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1980263.4106228426,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.1687787907343389
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2881563.3586886846,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.002214117899035918,
+                10.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4047223.7876878125,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 7.069069878932672,
+              "joint": true,
+              "near": true,
+              "pair": 23,
+              "quality": [
+                1.1689568732053077,
+                0.929345595772083
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 53.06075601706854,
+              "joint": true,
+              "near": true,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.46794373488958474
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 8,
+            "joint": 8,
+            "n": 12,
+            "near": 8,
+            "wrong_pass": 0
+          }
+        }
+      }
+    },
+    "reported": {
+      "control": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2788361.1210547965,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.1821760829262025,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2798142.2726064497,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4022480.288314242,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1521693.683399089,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                2.107048269512744,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 816195.1453126392,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.247224832418498
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3253697.9935369734,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                0.0,
+                3.401510341309311
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1374284.523846025,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.06949735484202915,
+                5.8327286799618605
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 129839.63396143787,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.23608161137858805
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 230622.0872392697,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0368031365028878,
+                0.6327283339272214
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1797719.8263698302,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2418913.3533718027,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1463437590459327,
+                0.7417657261408958
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1603510.983693634,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.7237036804831166
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1629860.6864270458,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3281302.576709303,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1758148.564458977,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1520989.8276570654,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3053949.7014999366,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 913129.3412751231,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854595981060115,
+                7.121548820488643
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1439046.46711196,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.6
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 616779.7516634053,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 419173.83644652663,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3567231.0240563764,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1709157.0303859862,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2206728.362992135,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.866666666666667,
+                2.656386500481462
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2746176.958851287,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.899286504174404,
+                5.09362174049248
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1627139.6244423124,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                4.742264161976239,
+                4.396939047848025
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1304751.1880246026,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.872230374416086,
+                5.105492469282753
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4103825.3102111286,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.6352942280377905,
+                5.220200415476669
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1339252.2642257477,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                3.7800984780820013,
+                5.338026206502863
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 913129.3412751231,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548343170702446,
+                7.12585958653932
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 180481.1036790679,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                3.726641599166754,
+                9.333333333333334
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 632936.8762185428,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396806562656158,
+                9.6
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1376584.3325323847,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373628845487178,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3584916.8854123,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.335246827998683,
+                6.112180399139265
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2215422.849128231,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                6.505866259166635,
+                5.807902857238929
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1622592.6067905012,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793393798027535,
+                2.5817245931971233
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2747972.9733247426,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.205093789934276,
+                5.676971172689376
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4175462.643180128,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                5.010129817111311,
+                5.108072385302403
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4097811.3273359844,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.964458402260025,
+                4.851673227637872
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 571820.9745881383,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                5.873518675952256,
+                1.4241476895707867
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2920711.599370486,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                4.300727590039982,
+                4.28049394551729
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 920685.9091865568,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                1.5602170640759458,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2111485.287116457,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.05376581936305778,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1638663.621957675,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                5.188943141898243
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3650388.130112018,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.25908425585175,
+                2.656823106198487
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4431584.6959143365,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.668180459036355,
+                5.463695423817324
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1659429.613804191,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                2.836683399663035,
+                5.74167993855648
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1110214.5466164884,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                2.969582977978521,
+                3.0180096650783934
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1666108.545884644,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.225519496657481,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1656801.433711763,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2402065.788165398,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2232815.217361096,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.8151263250260159,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3076365.2227708627,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.324232380509533
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 913129.3412751231,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548063753313637,
+                7.095975551128817
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3409487.2043426926,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                3.9518031129112705e-05,
+                6.131879145409735
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 175484.9493996912,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396933137892632,
+                0.16610019871336612
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 435817.9549223417,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0007835215144890432,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1797804.3765378834,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2418935.3179403488,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1454417904674283,
+                0.9533927353153935
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2206888.609758047,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.6,
+                2.3903445005734003
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus30": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1666112.6191137633,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                2.439634201323233,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1891226.1361805012,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                6.387407564432087
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1786601.613907915,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                5.105494296272289
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2211778.4636712447,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.635291024120533,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3422383.830811117,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.4922412652053342
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 913129.3412751231,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548543494249228,
+                7.107479197214939
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1439046.99433059,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.466666666666667
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 884525.4737800923,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396677245482892,
+                9.466666666666667
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1376584.3325323847,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373634663966701,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1786276.4919683286,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.337040566713309,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2418899.3459970634,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                0.9275049988068507,
+                0.40350692090912815
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1622592.6067905012,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793639281022749,
+                2.5817611480699254
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1666108.545884644,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.2252862578599832,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1656799.3499333288,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2402035.9070066996,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2232815.217361096,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.6023316701478336,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3074976.1851597284,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.3142284217946147
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1690987.9744488127,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854729373555583,
+                3.3726584571933182
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3409484.2195325876,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                6.12178875751066
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2424311.6263643564,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.1687787907343389
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3250681.814195038,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.002214117899035918,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1798021.8057023303,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2418913.3533718027,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1689568732053077,
+                0.929345595772083
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1603512.78829927,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.46794373488958474
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        }
+      },
+      "utc": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 65998.02190349973,
+              "joint": false,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.1821760829262025,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4145591.084590255,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 198281.67290903965,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 43589.03645882411,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                2.107048269512744,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2835103.3573639146,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.247224832418498
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 238627.3237459636,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                0.0,
+                3.401510341309311
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3945309.0422136793,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.06949735484202915,
+                5.8327286799618605
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 156461.14498236266,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.23608161137858805
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1232030.7143630711,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0368031365028878,
+                0.6327283339272214
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3620066.865945946,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1124042.9292386733,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1463437590459327,
+                0.7417657261408958
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4370023.847760403,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.7237036804831166
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 0,
+            "joint": 0,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2784463.7838941547,
+              "joint": false,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2794705.794767555,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1872778.5240167622,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1205205.5376961962,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 703371.5704595762,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2860110.714522853,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854595981060115,
+                7.121548820488643
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1072486.1849562717,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.6
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2758232.789279142,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2879631.4313044366,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1862790.9169158167,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1836695.1243900615,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2993129.774989886,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.866666666666667,
+                2.656386500481462
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 0,
+            "joint": 0,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4449739.834732549,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.899286504174404,
+                5.09362174049248
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4474427.368135558,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                4.742264161976239,
+                4.396939047848025
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4184641.7734342376,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.872230374416086,
+                5.105492469282753
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3966415.303589189,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.6352942280377905,
+                5.220200415476669
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3528124.161537251,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                3.7800984780820013,
+                5.338026206502863
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2860110.714522853,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548343170702446,
+                7.12585958653932
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1072722.6458484558,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                3.726641599166754,
+                9.333333333333334
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2809626.1295117177,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396806562656158,
+                9.6
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3246242.4499665555,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373628845487178,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2745606.66768325,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.335246827998683,
+                6.112180399139265
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2426878.3201816715,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                6.505866259166635,
+                5.807902857238929
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1557354.7883810506,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793393798027535,
+                2.5817245931971233
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1220586.3875407823,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                4.205093789934276,
+                5.676971172689376
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3237494.976502533,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                5.010129817111311,
+                5.108072385302403
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1426291.2053197292,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                5.964458402260025,
+                4.851673227637872
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 25915.558827204895,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                5.873518675952256,
+                1.4241476895707867
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 676338.0608451088,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                4.300727590039982,
+                4.28049394551729
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1692160.2759608289,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                1.5602170640759458,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2282647.765456078,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.05376581936305778,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 105016.64133194496,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                5.188943141898243
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3259791.3271968565,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.25908425585175,
+                2.656823106198487
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3118603.4592686608,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.668180459036355,
+                5.463695423817324
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1361020.7682615393,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                2.836683399663035,
+                5.74167993855648
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1005649.1784991049,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                2.969582977978521,
+                3.0180096650783934
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 65962.64391779617,
+              "joint": false,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.225519496657481,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2830163.1302855387,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2392121.817944325,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 43599.3670757332,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.8151263250260159,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 935175.0525514018,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.324232380509533
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2860110.714522853,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548063753313637,
+                7.095975551128817
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 607794.6820197668,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                3.9518031129112705e-05,
+                6.131879145409735
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2937272.3375514634,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396933137892632,
+                0.16610019871336612
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3251455.402714007,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.0007835215144890432,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2814370.991948812,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1124023.4730324973,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1454417904674283,
+                0.9533927353153935
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2208248.610299606,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                9.6,
+                2.3903445005734003
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 0,
+            "joint": 0,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus30": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 65962.64391779617,
+              "joint": false,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                2.439634201323233,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4397281.442355375,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                6.387407564432087
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4068136.0458595604,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                5.105494296272289
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3858967.220807886,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                4.635291024120533,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 935186.8219651666,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                0.4922412652053342
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2860110.714522853,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.8548543494249228,
+                7.107479197214939
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3710589.489659185,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                9.466666666666667
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2109481.969619043,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.005396677245482892,
+                9.466666666666667
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3246242.4499665555,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                5.373634663966701,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1722392.7399391462,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                5.337040566713309,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1124035.5785911235,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                0.9275049988068507,
+                0.40350692090912815
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1557354.7883810506,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                4.793639281022749,
+                2.5817611480699254
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 0,
+            "joint": 0,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 65962.64391779617,
+              "joint": false,
+              "near": false,
+              "pair": 13,
+              "quality": [
+                3.2252862578599832,
+                0.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2830172.0988152637,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1384515.2824665476,
+              "joint": false,
+              "near": false,
+              "pair": 15,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 43604.03562881172,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "quality": [
+                0.6023316701478336,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3457490.650642712,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "quality": [
+                0.0,
+                2.3142284217946147
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3904496.8026013337,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "quality": [
+                3.854729373555583,
+                3.3726584571933182
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 607794.6820197668,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "quality": [
+                0.0,
+                6.12178875751066
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3118042.2626531683,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "quality": [
+                0.0,
+                0.1687787907343389
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3251198.811777115,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "quality": [
+                0.002214117899035918,
+                10.0
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4274740.837279291,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "quality": [
+                0.0,
+                0.0
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1124023.4730324973,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "quality": [
+                1.1689568732053077,
+                0.929345595772083
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 4370002.681103892,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "quality": [
+                10.0,
+                0.46794373488958474
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 0,
+            "joint": 0,
+            "n": 12,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        }
+      }
+    }
+  },
+  "schema": "dopgeo.park-trace/1",
+  "sealed": "fa3a0092ade5a51071228ffcca2c087af913fd3777452c200ce98dc5e234ae3a"
+}

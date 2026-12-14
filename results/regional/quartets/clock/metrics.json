@@ -1,0 +1,346 @@
+{
+  "clock": {
+    "fine": 1.0,
+    "high": 30,
+    "low": -30,
+    "peaks": 2,
+    "step": 5.0
+  },
+  "exploratory": true,
+  "ground_truth_lag": false,
+  "parent": "c30d21db7669bfda34ad9a2c7a31930ea0edbd40de1f9a789a1f3fded3c1289d",
+  "results": {
+    "control": {
+      "change": {
+        "gained": 0,
+        "lost": 0,
+        "retained": 0
+      },
+      "rows": [
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 4103841.8481558403,
+          "group": 1,
+          "lag_s": null,
+          "ranked_lag_s": 0.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 1308728.223623001,
+          "group": 2,
+          "lag_s": null,
+          "ranked_lag_s": 13.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 25
+        },
+        {
+          "accepted": false,
+          "distinct_support": 3,
+          "error_m": 1625896.7151598101,
+          "group": 3,
+          "lag_s": null,
+          "ranked_lag_s": -14.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 1742275.1545681094,
+          "group": 4,
+          "lag_s": null,
+          "ranked_lag_s": -10.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 1,
+          "error_m": 1506250.4593686345,
+          "group": 5,
+          "lag_s": null,
+          "ranked_lag_s": -27.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 25
+        },
+        {
+          "accepted": false,
+          "distinct_support": 0,
+          "error_m": 2487547.255263215,
+          "group": 6,
+          "lag_s": null,
+          "ranked_lag_s": 17.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 1,
+          "error_m": 215120.62615434366,
+          "group": 7,
+          "lag_s": null,
+          "ranked_lag_s": 30.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 25
+        },
+        {
+          "accepted": false,
+          "distinct_support": 1,
+          "error_m": 3023637.0134574925,
+          "group": 8,
+          "lag_s": null,
+          "ranked_lag_s": -11.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 25
+        },
+        {
+          "accepted": false,
+          "distinct_support": 1,
+          "error_m": 1121655.363099122,
+          "group": 9,
+          "lag_s": null,
+          "ranked_lag_s": 20.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 1560215.4764266913,
+          "group": 10,
+          "lag_s": null,
+          "ranked_lag_s": 4.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 25
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 1751888.5830412847,
+          "group": 11,
+          "lag_s": null,
+          "ranked_lag_s": -30.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 21
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 1372106.353905718,
+          "group": 12,
+          "lag_s": null,
+          "ranked_lag_s": -5.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        }
+      ],
+      "summary": {
+        "accepted": 0,
+        "ambiguous": 12,
+        "n": 12,
+        "searched": 12,
+        "selected": 48,
+        "top20": 0,
+        "trials": 320,
+        "within_1km": 0,
+        "within_250m": 0,
+        "wrong_pass": 0
+      }
+    },
+    "utc": {
+      "change": {
+        "gained": 0,
+        "lost": 1,
+        "retained": 3
+      },
+      "rows": [
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 2285674.8941030656,
+          "group": 1,
+          "lag_s": null,
+          "ranked_lag_s": -30.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 25
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 529.730723093757,
+          "group": 2,
+          "lag_s": null,
+          "ranked_lag_s": 0.0,
+          "searched": true,
+          "selected": 4,
+          "top20": true,
+          "trials": 25
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 1244441.813349665,
+          "group": 3,
+          "lag_s": null,
+          "ranked_lag_s": -25.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 2,
+          "error_m": 962729.5449848623,
+          "group": 4,
+          "lag_s": null,
+          "ranked_lag_s": -11.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 0,
+          "error_m": 1376794.0307846484,
+          "group": 5,
+          "lag_s": null,
+          "ranked_lag_s": 1.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 0,
+          "error_m": 1946364.3539671393,
+          "group": 6,
+          "lag_s": null,
+          "ranked_lag_s": -15.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 0,
+          "error_m": 3155060.778675547,
+          "group": 7,
+          "lag_s": null,
+          "ranked_lag_s": 9.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 1,
+          "error_m": 1571427.559179263,
+          "group": 8,
+          "lag_s": null,
+          "ranked_lag_s": 24.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 4,
+          "error_m": 102.18371329179146,
+          "group": 9,
+          "lag_s": null,
+          "ranked_lag_s": -1.0,
+          "searched": true,
+          "selected": 4,
+          "top20": true,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 1,
+          "error_m": 1365983.9330133097,
+          "group": 10,
+          "lag_s": null,
+          "ranked_lag_s": -5.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 3,
+          "error_m": 140.4983834522047,
+          "group": 11,
+          "lag_s": null,
+          "ranked_lag_s": 2.0,
+          "searched": true,
+          "selected": 4,
+          "top20": true,
+          "trials": 29
+        },
+        {
+          "accepted": false,
+          "distinct_support": 3,
+          "error_m": 1950748.690437368,
+          "group": 12,
+          "lag_s": null,
+          "ranked_lag_s": 21.0,
+          "searched": true,
+          "selected": 4,
+          "top20": false,
+          "trials": 25
+        }
+      ],
+      "summary": {
+        "accepted": 0,
+        "ambiguous": 12,
+        "n": 12,
+        "searched": 12,
+        "selected": 48,
+        "top20": 3,
+        "trials": 336,
+        "within_1km": 3,
+        "within_250m": 2,
+        "wrong_pass": 0
+      }
+    }
+  },
+  "schema": "dopgeo.quartet-clock/1",
+  "seal_sha256": "16b37ba02458ca072ca79bcaee23d2d9dd37b375a859825f914e573996739897"
+}

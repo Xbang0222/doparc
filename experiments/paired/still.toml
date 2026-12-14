@@ -1,0 +1,11 @@
+# The input includes UTC ±2 s but no event time, band, registration or weather.
+[search]
+mic_height_m = 2.0
+backend = "cuda"
+[search.atmosphere]
+c = 340.0
+[search.score]
+clock_sweep_s = 2.0
+[global]
+mic_height_m = 2.0
+c = 340.0

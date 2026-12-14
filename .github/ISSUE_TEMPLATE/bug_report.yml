@@ -1,0 +1,38 @@
+name: 运行或安装问题
+description: 用最小合成示例记录可以复现的错误
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如涉及密钥、隐私或安全问题，请按仓库根目录的 SECURITY.md 私下报告。
+        请勿附上真实录音、坐标、完整日志、令牌、签名链接或原始报告。
+  - type: input
+    id: version
+    attributes:
+      label: 版本或提交号
+      description: 运行 dopgeo --version，或填写使用的 Git 提交号。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境
+      description: 操作系统、Python、安装方式、CPU 或 GPU 型号及相关组件版本。可摘录已脱敏的 dopgeo doctor 输出。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 最小复现步骤
+      description: 从新目录开始，优先使用 dopgeo demo 或 tests 中的合成夹具。
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际行为
+      description: 描述出错的阶段和最短报错信息。涉及数值时说明比较方式和误差。
+    validations:
+      required: true

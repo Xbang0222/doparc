@@ -1,0 +1,13 @@
+[build-system]
+requires = ["maturin>=1.9,<2"]
+build-backend = "maturin"
+
+[project]
+name = "dopgeo-native"
+dynamic = ["version"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+description = "Optional CPU kernels for dopgeo"
+
+[tool.maturin]
+bindings = "pyo3"

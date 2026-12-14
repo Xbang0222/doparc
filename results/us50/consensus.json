@@ -1,0 +1,244 @@
+{
+  "utc": {
+    "summary": {
+      "total": 10,
+      "same": 9,
+      "consistent": 4,
+      "mixed_consistent": 0,
+      "within_1km": 4
+    },
+    "rows": [
+      {
+        "pairs": [
+          1,
+          2
+        ],
+        "same_site": false,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 2870732.257048049,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          3,
+          4
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 1397561.1007634564,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          5,
+          6
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 4111021.4884181023,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          7,
+          8
+        ],
+        "same_site": true,
+        "error_m": 87.04745598061253,
+        "agreed": true,
+        "distance_m": 26.133901008691392,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          9,
+          10
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 1284468.4518895436,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          11,
+          12
+        ],
+        "same_site": true,
+        "error_m": 27.23968231395621,
+        "agreed": true,
+        "distance_m": 63.24562216507436,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          13,
+          14
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 4107554.2024170915,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          15,
+          16
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 997432.8229947244,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          17,
+          18
+        ],
+        "same_site": true,
+        "error_m": 186.50921975223378,
+        "agreed": true,
+        "distance_m": 284.43791297078326,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          19,
+          20
+        ],
+        "same_site": true,
+        "error_m": 77.37969628711922,
+        "agreed": true,
+        "distance_m": 45.65376685490523,
+        "distinct": true
+      }
+    ]
+  },
+  "control": {
+    "summary": {
+      "total": 10,
+      "same": 9,
+      "consistent": 0,
+      "mixed_consistent": 0,
+      "within_1km": 0
+    },
+    "rows": [
+      {
+        "pairs": [
+          1,
+          2
+        ],
+        "same_site": false,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 2813852.517202803,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          3,
+          4
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 3585399.867233636,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          5,
+          6
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 4022179.4116734443,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          7,
+          8
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 1360034.7849977764,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          9,
+          10
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 1854769.155487896,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          11,
+          12
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 1429130.0794644712,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          13,
+          14
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 223405.9932102339,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          15,
+          16
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 2289310.052657052,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          17,
+          18
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 1062983.2832592449,
+        "distinct": true
+      },
+      {
+        "pairs": [
+          19,
+          20
+        ],
+        "same_site": true,
+        "error_m": null,
+        "agreed": false,
+        "distance_m": 1182573.3902667284,
+        "distinct": true
+      }
+    ]
+  }
+}

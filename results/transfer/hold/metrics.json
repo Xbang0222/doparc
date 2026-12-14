@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "n": 12,
+    "valid": 12,
+    "within_1km": 5,
+    "within_250m": 5,
+    "median_m": 184125.49993111874,
+    "accepted": 2,
+    "noise_accepted": 0,
+    "tracks_correct": 5,
+    "prediction_sha256": "6e9ad63d6c87e1b10954de79308b3f2e6071993390e65694f0e944a59384bdb3"
+  },
+  "rows": [
+    {
+      "index": 0,
+      "error_m": 4025508.1435253336,
+      "tracks_correct": false,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 1,
+      "error_m": 366725.837341862,
+      "tracks_correct": false,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 2,
+      "error_m": 3859395.779274463,
+      "tracks_correct": false,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 3,
+      "error_m": 174.78687005988112,
+      "tracks_correct": true,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 4,
+      "error_m": 2523514.368501826,
+      "tracks_correct": false,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 5,
+      "error_m": 41.37858541526905,
+      "tracks_correct": true,
+      "accepted": true,
+      "noise_accepted": false
+    },
+    {
+      "index": 6,
+      "error_m": 976165.503316734,
+      "tracks_correct": false,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 7,
+      "error_m": 26.4950447030831,
+      "tracks_correct": true,
+      "accepted": true,
+      "noise_accepted": false
+    },
+    {
+      "index": 8,
+      "error_m": 1525.1625203755248,
+      "tracks_correct": false,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 9,
+      "error_m": 27.415341694111394,
+      "tracks_correct": true,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 10,
+      "error_m": 4.5447957435116875,
+      "tracks_correct": true,
+      "accepted": false,
+      "noise_accepted": false
+    },
+    {
+      "index": 11,
+      "error_m": 1106127.0399521799,
+      "tracks_correct": false,
+      "accepted": false,
+      "noise_accepted": false
+    }
+  ]
+}

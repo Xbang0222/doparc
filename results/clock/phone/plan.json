@@ -1,0 +1,51 @@
+{
+  "clock": {
+    "fine": 1,
+    "high": 45,
+    "low": 0,
+    "peaks": 2,
+    "step": 5
+  },
+  "count": 20,
+  "dataset": "phone",
+  "inputs": {
+    "jump": "b54d9606f5b68b4e2df07a16d5e3240c6b99d2dd3a1937a0f21b739dba595517",
+    "shared": "a9ce8ed2401b2e9982f94e42ab44f7dfa20fc0cc98371a6bc6c7bfa692816ae0",
+    "wrong": "368b83a942663042b5669c2aafce09fe14bcd95ea1a88cf3c6e0e1688da02fbf"
+  },
+  "modes": [
+    "shared",
+    "wrong",
+    "jump"
+  ],
+  "plan": {
+    "batch": 131072,
+    "boundary_retries": 0,
+    "grid": {
+      "radius": 15000,
+      "spacing": 1000
+    },
+    "harmonic_weight": 0.0,
+    "high_hz": 1250,
+    "low_hz": 80,
+    "motion": "reported",
+    "observer_height": 2.0,
+    "stages": [
+      [
+        384,
+        1000,
+        200
+      ],
+      [
+        96,
+        240,
+        40
+      ],
+      [
+        32,
+        60,
+        10
+      ]
+    ]
+  }
+}

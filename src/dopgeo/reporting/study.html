@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Doparc · 研究记录</title>
+<style>/*study.css*/</style>
+</head>
+<body>
+<main>
+<header class="brand row">
+ <div class="line"><h1>Doparc <span>研究记录</span></h1></div>
+ <div class="line"><button id="csv">明细 CSV ↓</button><button id="json">实验 JSON ↓</button><button id="print">打印</button></div>
+</header>
+<nav class="line" aria-label="切换视图">
+ <button data-tab="inspect" aria-pressed="true">样本检查</button>
+ <button data-tab="compare" aria-pressed="false">实验对比</button>
+ <button data-tab="method" aria-pressed="false">数据与复现</button>
+</nav>
+<aside id="error" role="alert" hidden></aside>
+<section id="inspect">
+ <div class="row pickers">
+  <div class="line"><label>数据集<select id="suite"></select></label><label>输入<select id="kind"></select></label><label>方法<select id="profile"></select></label></div>
+  <div class="line"><label>筛选<select id="filter"><option value="all">全部样本</option><option value="false">已知误放行</option><option value="pass">通过规则</option><option value="reject">拒答</option><option value="near">误差 ≤ 1 km</option><option value="far">误差 > 1 km</option><option value="mixed">异址对</option></select></label></div>
+ </div>
+ <p id="note"></p>
+ <div id="numbers" class="summary"></div>
+ <div id="overview" class="block">
+  <div class="row"><h2 id="plotTitle">逐组首选误差</h2><small id="overviewKey"></small></div>
+  <div id="dots" class="graph"></div>
+  <div class="row"><small id="overviewText"></small><button class="link" id="tableButton" aria-expanded="false">查看明细表</button></div>
+  <div id="raw" class="scroll" hidden></div>
+ </div>
+ <div class="empty block" id="empty" hidden>当前条件下没有样本。<button id="reset">清除筛选</button></div>
+ <article id="detail">
+  <div class="row control">
+   <div class="line"><button id="prev" aria-label="上一组">←</button><select aria-label="样本" id="pair"></select><button id="next" aria-label="下一组">→</button><strong id="decision" aria-live="polite"></strong></div>
+   <div id="jump" class="line"></div>
+  </div>
+  <div id="caseText"></div>
+  <div class="row plotHead"><h2 id="evidenceTitle">录音与预测</h2>
+   <div class="line"><label class="check"><input id="model" type="checkbox" checked>预测曲线</label>
+    <label class="check"><input id="split" type="checkbox" checked>留出区</label>
+    <button id="saveFigure" class="link">导出双图 PNG ↓</button>
+   </div>
+  </div>
+  <div id="pictures" class="pictures"></div>
+  <div id="explain" class="caption"></div>
+  <div class="lower">
+   <section class="block" id="tests"></section>
+   <section class="block" id="rivals"></section>
+  </div>
+  <details id="details"><summary>搜索规模与各阶段记录</summary><div class="scroll" id="stats"></div></details>
+ </article>
+</section>
+<section id="compare" hidden>
+ <div class="row"><h2>相同输入下，方法改变了什么</h2><label>按数据集查看 <select id="scope" aria-label="筛选实验数据集"></select></label></div>
+ <p>同一组录音可用不同方法反复评测，各行不能相加当作独立录音数量。异址对和纯背景没有单一位置真值。首选排名与规则放行分开记录。</p>
+ <div class="scroll" id="matrix"></div>
+ <div class="block" id="comparison"></div>
+ <div id="aux"></div>
+</section>
+<section id="method" hidden>
+ <h2>复核一个实验</h2>
+ <ol>
+ <li>在样本检查中选数据集、输入与方法，先看有多少组可比，有没有错时或背景被放行。</li>
+ <li>选一组，先关闭预测曲线。找出声音由高到低的亮带，再打开曲线，看它能否同时解释两段录音的首尾。</li>
+ <li>检查远处是否还有几乎同分的候选，再切到相同编号的对照。查看实验对比，判断改善是否只出现在合成数据上。</li>
+ <li>导出当前双图、全部明细表或实验 JSON。原始录音、绝对坐标和飞机标识从报告中省略。公开报告前还需审查实验名称与频谱。</li>
+ </ol>
+ <div id="provenance"></div>
+ <div class="row"><h2>实验参数</h2><select aria-label="查看参数" id="paramSelect"></select></div>
+ <p id="how"></p><pre id="params"></pre>
+</section>
+<footer>研究用途 · 通过规则仍需外部验证。分数没有概率含义。仅凭音频吻合无法证明视频真伪。</footer>
+</main>
+<noscript>需要启用 JavaScript 才能浏览离线证据，也可直接打开同目录的 cases.csv。</noscript>
+<script id="data" type="application/json">/*data*/</script>
+<script>
+"use strict";
+/*charts.js*/
+/*study.js*/
+</script>
+</body>
+</html>

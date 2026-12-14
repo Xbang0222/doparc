@@ -1,0 +1,36 @@
+{
+  "profile": "v1",
+  "pool_limit": "18%",
+  "results": [
+    {
+      "processes": 1,
+      "jobs": 64,
+      "device": "NVIDIA L4",
+      "peak_pool_per_process_bytes": 2393390592,
+      "first_result_s": 5.8954661759999,
+      "elapsed_s": 68.31126276399982,
+      "including_teardown_s": 68.66169638099973,
+      "digest": "e6fd43b223053770b7380e6130b84f4fb67fe7db2bc7960ee5a5c8d5832f06ec"
+    },
+    {
+      "processes": 2,
+      "jobs": 64,
+      "device": "NVIDIA L4",
+      "peak_pool_per_process_bytes": 3660142080,
+      "first_result_s": 6.148348714000349,
+      "elapsed_s": 38.15998744200033,
+      "including_teardown_s": 38.590094390000104,
+      "digest": "e6fd43b223053770b7380e6130b84f4fb67fe7db2bc7960ee5a5c8d5832f06ec"
+    },
+    {
+      "processes": 4,
+      "jobs": 64,
+      "device": "NVIDIA L4",
+      "peak_pool_per_process_bytes": 1798188032,
+      "first_result_s": 6.891310442999838,
+      "elapsed_s": 24.168266091000078,
+      "including_teardown_s": 24.71064603500008,
+      "digest": "e6fd43b223053770b7380e6130b84f4fb67fe7db2bc7960ee5a5c8d5832f06ec"
+    }
+  ]
+}

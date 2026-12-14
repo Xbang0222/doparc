@@ -1,0 +1,59 @@
+{
+  "runs": [
+    {
+      "day": "2026-05-17",
+      "engine": "dopplerprint",
+      "points": 78029933,
+      "seconds": 84.05551284,
+      "size": 1571585111,
+      "source": "14c077dbac43359084c7f816d27690617bdea9755fc1ce6432b82b76acddcde9",
+      "workers": 10
+    },
+    {
+      "day": "2026-05-17",
+      "engine": "dopgeo",
+      "points": 32471665,
+      "seconds": 46.346948413999996,
+      "size": 756952283,
+      "source": "14c077dbac43359084c7f816d27690617bdea9755fc1ce6432b82b76acddcde9",
+      "workers": 10
+    },
+    {
+      "day": "2026-05-16",
+      "engine": "dopgeo",
+      "points": 35659819,
+      "seconds": 48.06072529700003,
+      "size": 826284289,
+      "source": "6b6db870ca2138adb087579a5bc615caf519b107cb2d35de1c942a03feb5402a",
+      "workers": 10
+    },
+    {
+      "day": "2026-05-16",
+      "engine": "dopplerprint",
+      "points": 78262738,
+      "seconds": 84.22536709000008,
+      "size": 1559520446,
+      "source": "6b6db870ca2138adb087579a5bc615caf519b107cb2d35de1c942a03feb5402a",
+      "workers": 10
+    },
+    {
+      "day": "2026-05-14",
+      "engine": "dopplerprint",
+      "points": 87062690,
+      "seconds": 92.24763394599995,
+      "size": 1710252936,
+      "source": "24bebdf699bee05de83d5240181f9e3f650eb544775b96765afa1829b716dd9c",
+      "workers": 10
+    },
+    {
+      "day": "2026-05-14",
+      "engine": "dopgeo",
+      "points": 42004569,
+      "seconds": 53.83341363200009,
+      "size": 977269310,
+      "source": "24bebdf699bee05de83d5240181f9e3f650eb544775b96765afa1829b716dd9c",
+      "workers": 10
+    }
+  ],
+  "schema": "dopgeo.index-comparison/1"
+}

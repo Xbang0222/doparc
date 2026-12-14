@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doparc · 运行监控</title>
+<style>
+:root{
+ color-scheme:light dark;--ink:var(--foreground,light-dark(#172d41,#e6eff7));--dim:light-dark(#536779,#9eaec1);
+ --paper:var(--card,light-dark(#fff,#15212c));--line:var(--border,light-dark(#d7e1e9,#324250));
+ --blue:var(--chart-1,light-dark(#2163c5,#73b5ff));--sea:var(--chart-2,light-dark(#007c76,#39d7bd));
+ --orange:var(--chart-3,light-dark(#ad5212,#ffab6e));--bad:var(--destructive,light-dark(#b23935,#ff9091));
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:14px/1.5 var(--font-sans,-apple-system),BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+body.web{padding:clamp(12px,3vw,48px);background:light-dark(#f2f5f8,#0f1821)}
+main{max-width:1440px;margin:auto;container-type:inline-size}
+.top,.row,.switch{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.top{margin-bottom:14px}.top h1{font-size:20px;font-weight:650;letter-spacing:-.6px;margin:0}.top h1 span{font-weight:450;color:var(--dim)}
+.web .top h1{font-size:26px}
+small,footer{font-size:12px;color:var(--dim)}
+button{font:inherit;font-size:12px;font-weight:550;background:none;color:var(--dim);padding:4px 10px;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.fleet{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;align-items:start}
+@container(min-width:1010px){.fleet{grid-template-columns:repeat(auto-fit,minmax(322px,1fr))}}
+#activity{width:100%;border-collapse:collapse;font-size:12px;line-height:1.45;margin-bottom:14px;table-layout:fixed}
+#activity th,#activity td{border-bottom:1px solid var(--line);padding:7px 6px;text-align:right;vertical-align:middle;overflow-wrap:anywhere}
+#activity th{font-weight:500;color:var(--dim)}
+#activity tr>*:first-child,#activity tr>*:nth-child(2){text-align:left}
+#activity tr>*:first-child{width:22%;padding-left:0}
+#activity tr>*:nth-child(2){width:32%}
+#activity td:first-child{font-weight:630}
+#activity td:last-child{padding-right:0}
+@container(max-width:510px){#activity tr>*:nth-child(2){display:none}#activity tr>*:first-child{width:32%}#activity{font-size:11px}#activity th,#activity td{padding:6px 2px}}
+article{border:1px solid var(--line);border-radius:var(--radius,13px);background:var(--paper);overflow:hidden;min-width:0}
+article>header,section{padding:14px 16px}
+section{border-top:1px solid var(--line)}
+h2,h3{margin:0;font-size:14px;font-weight:650}
+h2{font:650 16px/1.4 var(--font-mono,ui-monospace),monospace;letter-spacing:-.4px;overflow-wrap:anywhere}
+h3{font-size:13px}
+summary{margin-top:8px;color:var(--dim);font-size:12px;cursor:pointer}
+.state{font-size:12px;color:var(--sea);font-weight:600}
+.state::before{content:"";display:inline-block;width:7px;height:7px;border-radius:100%;background:currentColor;margin-right:6px}
+.stopped{color:var(--dim)}.error{color:var(--bad)}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:9px 16px;margin:0}
+.stat{min-width:0;line-height:1.35}
+.stat strong{font-size:clamp(17px,2cqw,23px);letter-spacing:-.5px}
+.stat small{display:block;margin-bottom:2px}
+meter{display:block;height:6px;margin-top:4px;width:100%;background:var(--line);border:none;border-radius:6px;appearance:none}
+meter::-webkit-meter-bar{height:6px;background:transparent;border:none}
+meter::-webkit-meter-optimum-value{background:var(--tone)}
+meter::-moz-meter-bar{background:var(--tone)}
+.chart{margin:8px 0 3px;position:relative;line-height:0;touch-action:pan-y}
+svg{width:100%;height:79px;display:block}
+.key{font-size:12px;font-weight:550}
+.legend{margin-top:13px} .legend span{margin-right:10px}
+.inspector{min-height:16px;font-size:11px;color:var(--dim)}
+.net{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.net b{font-size:17px}.net small{display:block}
+.jobs{display:grid;gap:0;margin-top:4px}
+.job{display:grid;grid-template-columns:minmax(75px,auto) 1fr;align-items:baseline;padding:7px 0;gap:10px;font-size:12px;border-bottom:1px dotted var(--line)}
+.job span:last-child{color:var(--dim);text-align:right;overflow-wrap:anywhere}.job:last-child{border:none;padding-bottom:0}
+.job .error:last-child{color:var(--bad)}
+.task{padding:11px 14px;margin:12px 14px 0;border:1px solid var(--line);border-radius:9px;font-size:12px;background:color-mix(in srgb,var(--blue) 4%,var(--paper))}
+.task b{font-weight:650}.task .row{gap:6px}.task small{display:block;overflow-wrap:anywhere;line-height:1.55}
+.task progress{width:100%;display:block;margin:8px 0 6px;height:7px;border:none;border-radius:5px;background:var(--line);accent-color:var(--blue)}
+.task progress::-webkit-progress-bar{background:var(--line);border-radius:5px}
+.task progress::-webkit-progress-value{background:var(--blue);border-radius:5px}
+.task progress::-moz-progress-bar{background:var(--blue)}
+.counter{font:600 12px/1.4 var(--font-mono,monospace);white-space:nowrap}
+#archive{margin:16px 0}#archive>summary{font-size:13px;margin:8px 0 12px;line-height:2}
+#archived article{border-style:dashed}#archive>summary:focus-visible{outline:2px solid var(--blue)}
+#idle{padding:24px 0;border-block:1px solid var(--line);color:var(--dim)}
+.foot{margin-top:12px}.empty{padding:14px 16px}
+@container(max-width:360px){article>header,section{padding:12px}.top h1{font-size:17px}.net b{font-size:15px}}
+#batch{border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:15px 17px;margin:0 0 14px}
+#batch h2{font-size:15px;margin:0}#batch b{font-size:16px;font-variant-numeric:tabular-nums}
+#batch progress{width:100%;appearance:none;border:0;background:var(--line);height:7px;display:block;border-radius:5px;overflow:hidden;margin:11px 0 9px}
+#batch progress::-webkit-progress-bar{background:var(--line)}#batch progress::-webkit-progress-value{background:var(--sea)}
+#workload{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(246px,100%),1fr));gap:8px;margin-top:12px}
+.share{padding:9px 12px;border-radius:7px;background:color-mix(in srgb,var(--sea) 6%,var(--paper))}
+.share .row{gap:3px}.share span{font-size:12px;font-weight:600}.share small{font-size:12px}
+#eta{font-weight:600;color:var(--sea)}
+</style>
+<main>
+<div class="top"><h1>Doparc <span>/ 运行监控</span></h1><div class="switch"><small id="count" role="status">等待连接</small>
+<button id="short" aria-pressed="false">1 分钟</button><button id="long" aria-pressed="true">5 分钟</button></div></div>
+<section id="batch" hidden aria-live="polite">
+ <div class="row"><h2 id="jobTitle"></h2><b id="progressText"></b></div>
+ <progress id="progress" max="1" value="0"></progress>
+ <div class="row"><small id="batchInfo"></small><small id="eta"></small></div>
+ <div id="workload"></div>
+</section>
+<table id="activity" hidden aria-label="正在采集的实例"><thead><tr><th>实例</th><th>当前任务</th><th>CPU</th><th>GPU</th><th>↓ 接收</th><th>↑ 发送</th></tr></thead><tbody></tbody></table>
+<div class="fleet" id="nodes"></div>
+<div id="idle" hidden>当前没有在采集的实例。历史记录保留最后一次读数。</div>
+<details id="archive" hidden><summary id="archive-label">历史记录</summary>
+<div class="fleet" id="archived"></div></details>
+<footer class="row foot"><span>网速为单机网卡收发量，测速值另列。时间均为 UTC。</span><span id="mode"></span></footer>
+</main>
+<script>
+"use strict";
+const embedded=false;
+const get=id=>document.getElementById(id), nodes=new Map();
+const blue="var(--blue)",sea="var(--sea)",orange="var(--orange)";
+const jobs={live:"媒体检查",delays:"直播延迟",queue:"多机排队",scheduler:"分配任务",accuracy:"位置判分",compare:"方法比较",calibrate:"复核门槛",integrity:"文件核验",fieldqa:"参考点复核",weak:"弱音跟踪",media:"媒体导入",clock:"直播延迟",plural:"多次过飞",checks:"质量验证",gate:"候选复核",dispatch:"分布式检索",serial:"串行基准",pipeline:"并行预取",stress:"声音干扰",verify:"逐点核验",transfer:"传输",screen:"声音初筛",interpolate:"航迹插值",coverage:"航迹覆盖",cached:"时窗缓存",matrix:"多版本测试",audit:"短片审计",archive2:"跨日航迹",attribution:"航迹归属",quality:"质量检查",research:"研究报告",export:"实验导出",tests:"集成测试",strict:"索引复查",detect:"片段识别",external:"场景验证",extra2:"短片检索",build2:"日期扩展",playback:"跨区回放",full:"日期全量",test:"验收测试",dlr:"独立过飞",rank:"单因素实验",diagnose:"误差诊断",package:"报告构建",baseline:"旧版回归",regression:"回归测试",gpu:"描线辅助",validation:"专项测试",source:"独立录音",
+ archive:"航迹下载",index:"航迹索引",blind:"全国盲搜",day:"日期盲搜",control:"错时对照",build:"构建与检查",profile:"吞吐量",extra:"跨区验证",bench:"合成基准",speed:"性能对比"};
+let seconds=300;
+function el(tag,style,text,parent){
+ const node=document.createElement(tag);node.className=style||"";
+ if(text!=null)node.textContent=text;if(parent)parent.append(node);return node
+}
+function line(parent,key,value){const row=el("div","row",null,parent);el("small","",key,row);el("small","",value,row)}
+function rate(x){return x==null?"—":x>0&&x<.1?(1000*x).toFixed(0)+" Kbps":x>=1000?(x/1000).toFixed(2)+" Gbps":x.toFixed(1)+" Mbps"}
+function gb(x){return (x/1e9).toFixed(2)+" GB"}
+function clock(t){return new Date(t*1000).toISOString().slice(11,19)}
+let currentBatch=null;
+function duration(value){
+ if(!Number.isFinite(value))return "估算中";
+ const s=Math.max(0,Math.round(value));
+ return s<60?s+" 秒":Math.floor(s/60)+" 分 "+s%60+" 秒"
+}
+function taskLabel(key,value){
+ const warning="部分任务异常 · ";
+ if(String(value).startsWith(warning)){
+   const item=taskLabel(key,String(value).slice(warning.length));
+   return {...item,detail:"有任务需重试。"+item.detail};
+ }
+ const t=String(value).replace(/^STEP /,"").replace(/ · [0-9a-f]{12}$/,"");
+ const name=jobs[key]||key.replace(/^py3(\d+)$/,"Python 3.$1");
+ let m;
+ if((m=t.match(/^DataSEC(?: 原始包)? · DATASEC\.zip · (\d+)\/(\d+) 分片/))){
+   return {title:"下载外部录音 · DataSEC",done:+m[1],total:+m[2],unit:"块",detail:"正在取压缩包 · 每块最多 64 MiB",hint:"按下载分块计数。校验完整文件后，另按真实录音数展示分析进度。"}
+ }
+ if((m=t.match(/^(匿名化 DataSEC|DataSEC 真实音频) · (\d+)\/(\d+)/))){
+   return {title:m[1]==="匿名化 DataSEC"?"隔离录音标签 · DataSEC":"筛查真实声音 · DataSEC",done:+m[2],total:+m[3],unit:"份",detail:"分别统计固定翼飞机、直升机、人声和环境声",hint:"同一录音使用不同方法复核只计一次。短于 10 秒的片段单独统计。"}
+ }
+ if((m=t.match(/^近飞批次 · (\d+)\/(\d+) · (.+)$/))){
+   return {title:"新站点 · 全国检索",done:+m[1],total:+m[2],unit:"组",detail:m[3],hint:"每站分别检查正常时间和故意错时。选段相同的方案共享排名。"}
+ }
+ if((m=t.match(/^近飞 · (\d+)\/(\d+) 站 · (utc|control) · (\d+) 次/))){
+   return {title:"新站点 · 全国检索",detail:"已检索 "+m[4]+" 次 · 最近完成第 "+m[1]+" 站的"+(m[3]==="utc"?"原时":"错时")+"对照",hint:"并行返回顺序不同，站点编号不代表已完成总数。"}
+ }
+ if((m=t.match(/^直播批次 · (\d+)\/(\d+)(?: · (.*))?$/))||(m=t.match(/^时钟复核 · (\d+)\/(\d+) 个试验完成/))){
+   return {title:"模拟直播 · 共同延迟",done:+m[1],total:+m[2],unit:"组",detail:(m[3]||"每组含四段压缩音频").replace("control","错时").replace("utc","原时"),hint:"每组比较多个可能的延迟。总进度只计全部算完的组。"}
+ }
+ if(t.startsWith("模拟直播 · 第 ")){
+   return {title:"模拟直播 · 共同延迟",detail:t.slice(7).replace("control","错时").replace("utc","原时"),hint:"多组并行。当前仅为最近写入的一组，每种延迟都要再做一次全国检索。"}
+ }
+ if((m=t.match(/^事后航迹与声音复核 · (utc|control) · (\d+)\/(\d+) 站/))){
+   return {title:"新站点 · 核对航迹",done:+m[2]+(m[1]==="control"?+m[3]:0),total:2*m[3],unit:"组",detail:"先核查全部原时组，再核查全部错时组"}
+ }
+ if((m=t.match(/^参考点补考 · (phone|field) · (\d+)\/(\d+)/))){
+   return {title:"核对参考点分数 · "+(m[1]==="phone"?"手机原声":"新站点"),done:+m[2],total:+m[3],unit:"组",detail:"原时和错时分别计数 · 网格间隔 50 米",hint:"在原先的排名封存后，把已知地点放回候选里比较分数，定位误差统计保持不变。"}
+ }
+ if((m=t.match(/^交换航迹 · (\d+)\/(\d+)/))){
+   return {title:"互换不同站点的航迹",done:+m[1],total:+m[2],unit:"组",detail:"已知站点的事后对照，只核对声音和曲线是否一致"}
+ }
+ if((m=t.match(/^FSD50K 汇总 · (\d+) 卷 · (\d+)\/(\d+) 分片/))){
+   return {title:"读取环境录音 · FSD50K",done:+m[2],total:+m[3],unit:"块",detail:m[1]+" 卷合计 · "+(+m[2]===+m[3]?"分片到齐，正在校验和解包":"每块最多 64 MiB"),hint:"按完成的下载分块计数。音频文件还要去重并核对许可和时长，才能算入测试。"}
+ }
+ if((m=t.match(/^(?:澳洲录音|外部录音) · (FSD50K\.(?:eval|dev)_audio\.\w+|env_audio\.zip|audio\.zip) · (\d+)\/(\d+) 分片/))){
+   const fs=m[1].startsWith("FSD50K."),dev=m[1].includes(".dev_");
+   return {title:fs?"读取 FSD50K · "+m[1].split(".").pop():"读取澳洲录音",done:+m[2],total:+m[3],unit:"块",detail:fs?((dev?"六卷追加对照":"两卷独立评估")+"，显示最近有进展的单卷"):"按 64 MiB 分组下载和校验",hint:"单块读取后才更新。当前为文件传输，录音和站点数另计。"}
+ }
+ if((m=t.match(/^跨来源特征 · (\w+) · (\d+)\/(\d+)/))){
+   const names={fresh:"不同上传者复测",cue:"近飞选段",au:"澳洲训练与测试",stream:"澳洲六小时环境声",fsd:"FSD50K 评估集",phone:"手机实录",esc:"ESC-50 环境声"};
+   return {title:"提取特征 · "+(names[m[1]]||m[1]),done:+m[2],total:+m[3],unit:"份",detail:"按五秒切分，核对片段是否互相影响"}
+ }
+ if(key==="coverage"&&/^已返回 \d+ 项$/.test(t)){
+   return {title:"自动测试与代码覆盖率",detail:t,hint:"测试耗时不同。单个长测试运行期间，完成数量不会变化。"}
+ }
+ if((m=t.match(/^环境声筛选 · (\d+)\/(\d+)$/))){
+   return {title:"独立环境声 · ESC-50",done:+m[1],total:+m[2],unit:"段",detail:"5 秒片段 · 50 种声音 · 原筛选器"}
+ }
+ if((m=t.match(/^配对模拟 · (v1|carrier-path) · (utc|control) · 第 (\d+) 站 · (\d+)\/(\d+)$/))){
+   return {title:"相同录音换声 · "+(m[1]==="v1"?"原始评分":"连续主音"),done:+m[4],total:+m[5],unit:"组",detail:"第 "+m[3]+" 站 · "+(m[2]==="utc"?"记录时间":"故意错时")+" · 每组 7 种声音",hint:"14 个站点各测两种时钟。并行任务按交付顺序计数，模拟变体不增加真实站点数量。"}
+ }
+ if((m=t.match(/^同机建库 · (\d+)\/(\d+) · ([\w-]+) · (.+)$/))){
+   return {title:"同机建库 · "+m[3],done:+m[1],total:+m[2],unit:"项",detail:"三天相同航迹 · "+m[4],hint:"同一台机器上两个项目交替运行，包含读取、解析与落盘。两个索引保留的范围和字段不同。"}
+ }
+ if((m=t.match(/^同题 · (single|phone|field) · ([\w-]+) · (\d+)\/(\d+) · (.+)$/))){
+   const sample={single:"手机单段 · 4 公里内",phone:"两次过飞 · 补静音",field:"连续野外 · 20 分钟"}[m[1]];
+   return {title:sample+" · "+m[2],done:+m[3],total:+m[4],unit:"次",detail:"含原时与错时 · 最近一次 "+m[5],hint:"两边用相同音频和时钟，任务包含正常时间和故意错开一小时的对照。计数只代表结果已经写入。"}
+ }
+ if((m=t.match(/^连续实录 · (\d+)\/(\d+) · (.+)$/))){
+   return {title:"新站点 · 连续 20 分钟录音",done:+m[1],total:+m[2],unit:"站",detail:m[3],hint:"从长文件读取连续原声，保留鸟声、汽车声和其他干扰。原始压缩包的字节进度与录音时长不同。"}
+ }
+ if((m=t.match(/^双项目日索引 · (\d+)\/(\d+)/))){
+   return {title:"dopplerprint · 建立航迹索引",done:+m[1],total:+m[2],unit:"天",detail:"使用与本项目相同的原始日包",hint:"两套工具分别使用自己的航迹处理流程。"}
+ }
+ if((m=t.match(/^四段钟差 · (\d+)\/(\d+) · 第 (\d+) 站 · (utc|control) · (coarse|fine) (\d+)\/(\d+)$/))){
+   return {title:"四段录音一起校准时间",done:+m[1],total:+m[2],unit:"组",detail:"第 "+m[3]+" 站 · "+(m[4]==="utc"?"原时刻":"故意错时")+" · "+(m[5]==="coarse"?"粗搜":"细搜")+" "+m[6]+"/"+m[7],hint:"每站分别测原时与错时，四段共用一个 ±30 秒偏移。多个站并行，每组全部完成才计一次。"}
+ }
+ if((m=t.match(/^近飞窗口 · (\d+)\/(\d+) · (.+)$/))){
+   return {title:"读取近距离过飞的录音",done:+m[1],total:+m[2],unit:"段",detail:"当前机器 · "+m[3],hint:"有的原始录音长达数小时，需要从压缩包起点解压到选定时间。每段完成后再计数，合并以唯一录音编号为准。"}
+ }
+ if((m=t.match(/^远近过飞选段 · (\d+)\/(\d+)/))){
+   return {title:"挑选过飞片段",done:+m[1],total:+m[2],unit:"段",detail:"对比正中 60 秒和声音自动选段",hint:"同一份原始录音只算一次。"}
+ }
+ if((m=t.match(/^(连续音调|区域对照|条件复测) · (\d+)\/(\d+) · (utc|control) · (\S+)/))){
+   const v=({arrival:"按航迹计算到达时间",reported:"沿用上报速度",local:"缩小范围",nation:"全美",power:"频谱",carrier:"音调"})[m[5]]||m[5];
+   return {title:m[1]+" · "+v,detail:"最近返回第 "+m[2]+" 组，共 "+m[3]+" 组 · "+(m[4]==="utc"?"原时刻":"故意错时"),hint:"各组在多条队列中同时运行，返回次序可能不同。"}
+ }
+ if((m=t.match(/^公园注入 · (\d+)\/(\d+) · (utc|control) · (\w+)/))){
+   const v=({original:"原声",clean:"理想信号",snr_minus5:"−5 dB",snr_minus15:"−15 dB",snr_minus30:"−30 dB",drift:"转速变化",phase:"相位打乱"})[m[4]]||m[4];
+   return {title:"真实公园录音加入已知信号",detail:"第 "+m[1]+" 组，共 "+m[2]+" 组 · "+(m[3]==="utc"?"原时刻":"故意错时")+" · "+v,hint:"最近一组的进展。原声和混合声音使用相同的航迹库。"}
+ }
+ if((m=t.match(/^同场景替换声音 · (\d+)\/(\d+) · (\w+) · 航班匹配 (\d+)\/(\d+)/))){
+   const title=({real:"实录",reversed:"倒放",random_phase:"相位打乱",clean:"理想信号",snr_minus5:"−5 dB",snr_minus15:"−15 dB",snr_minus30:"−30 dB",drift:"转速变化"})[m[3]]||m[3];
+   return {title:"同航迹换声对照 · "+title,detail:"第 "+m[1]+" 组，共 "+m[2]+" 组 · 找对 "+m[4]+" / "+m[5]+" 架飞机",hint:"多组任务并行，组号表示最近返回的一组。保持时刻与航迹相同，只换输入声音。"}
+ }
+ if((m=t.match(/^参考位置查因 (utc|control) · (\d+)\/(\d+)/))){
+   return {title:"参考点复核 · "+(m[1]==="utc"?"正常时间":"故意错时"),detail:"最近核查第 "+m[2]+" 组，当前批次到第 "+m[3]+" 组",hint:"在候选排名固定后检查真实地点附近的航迹与声音是否相符。"}
+ }
+ if((m=t.match(/^直接导入 · (wav|aac) · (utc|control) · 第 (\d+)\/(\d+) 组 · 自动选中 (\d+) 段/))){
+   return {title:"录音自动导入 · "+(m[1]==="wav"?"原声":"模拟视频"),detail:(m[2]==="utc"?"正常时间":"错时对照")+" · 第 "+m[3]+" / "+m[4]+" 组 · 自动选中 "+m[5]+" 段"}
+ }
+ if((m=t.match(/Vireo · 分块 (\d+)\/(\d+) · 已读取 (\d+)\/(\d+)/))){
+   const month=({3342:"6 月",850:"5 月",864:"4 月",845:"首轮"})[m[4]]||"";
+   const rate=t.match(/复用 (\d+) · ([\d.]+) Mbps/);
+   const summary=rate?" · 复用 "+rate[1]+" 段 · 数据源均速 "+rate[2]+" Mbps":"";
+   return {title:"下载录音"+(month?" · "+month:""),done:+m[3],total:+m[4],unit:"段",detail:"芝加哥保护区 · 已核验 "+m[1]+" / "+m[2]+" 个文件包"+summary,hint:"正在从 Zenodo 取文件并校验，接着筛查音调曲线。"}
+ }
+ if((m=t.match(/(\w+) · 曲线与分类对照 · (\d+)\/(\d+)/))){
+   return {title:"筛选过飞片段 · "+({april:"4 月",may:"5 月",june:"6 月"}[m[1]]||m[1]),done:+m[2],total:+m[3],unit:"段",detail:"正在比较声音分类与降调曲线。",hint:"仅分析声音，不读取位置。"}
+ }
+ const mode={original:"设备原时钟",shared:"模拟直播延迟",jump:"模拟中途跳时",wrong:"错时对照"};
+ if((m=t.match(/^共享延迟 · (\w+) · 第 (\d+) 对 · (粗搜|细搜) (\d+)\/(\d+)/))){
+   const label=mode[m[1]]||"时钟对照";
+   return {title:"核对时间 · "+label,detail:"第 "+m[2]+" 对录音 · "+(m[3]==="粗搜"?"初步搜索":"精细复核")+" "+m[4]+" / "+m[5]+" 个时间偏移",hint:"给全部片段加上同一个时间差，每个时间差都要重新做全国检索。"}
+ }
+ if((m=t.match(/^定位 · 共享延迟 (\w+) · (\d+)\/(\d+) · (.*)$/))){
+   return {title:"核对时间 · "+(mode[m[1]]||"时钟对照"),done:+m[2],total:+m[3],unit:"对",detail:m[4]}
+ }
+ if((m=t.match(/(20\d\d-\d\d-\d\d) · 已读 ([0-9,]+) 份轨迹 · 保留 ([0-9,]+) 点/)))return {title:"整理航迹 · "+m[1],detail:"已读 "+m[2]+" 条飞行轨迹，保留 "+m[3]+" 个位置点"}
+ if((m=t.match(/下载 v(\d{4}\.\d\d\.\d\d).*? · (.*GB)/)))return {title:"下载航迹 · "+m[1],detail:"当前数据包 "+m[2]}
+ if((m=t.match(/定位 · (.*?) · (\d+)\/(\d+) · (.*)$/)))return {title:"正在定位 · "+m[1],done:+m[2],total:+m[3],unit:"项",detail:m[4]}
+ if((m=t.match(/四次过飞 (.*?) · (utc|control) · (\d+) · ([\d,]+) 个共同网格/)))return {title:"四次过飞联合定位",detail:(m[2]==="utc"?"原始时间":"错时对照")+" · 第 "+m[3]+" 题 · "+m[4]+" 个共同网格"}
+ if((m=t.match(/已冻结 (\d+)\/(\d+).*?约剩 (\d+)s/)))return {title:"正在定位 · "+(t.includes("control")?"错时对照":"原始时间"),done:+m[1],total:+m[2],unit:"对",detail:"这一轮预计还需 "+duration(+m[3])}
+ if((m=t.match(/^(.*?) · (utc|control) · (\d+)\/(\d+) · (.*)$/)))return {title:"正在定位 · "+(m[2]==="utc"?"原始时间":"错时对照"),detail:"第 "+m[3]+" / "+m[4]+" 对 · "+m[5]}
+ if((m=t.match(/(\d+) 路 · (utc|control) · 第 (\d+) 对/)))return {title:"并行检索 · "+m[1]+" 路",detail:(m[2]==="utc"?"原始时间":"错时对照")+" · 第 "+m[3]+" 对录音"};
+ if((m=t.match(/(?:已交付 )?(utc|control) 第 (\d+) 对 · (\d+) 路/)))return {title:"并行检索 · "+m[3]+" 路",detail:(m[1]==="utc"?"原始时间":"错时对照")+" · 已完成第 "+m[2]+" 对录音"};
+ if(t.startsWith("手机音频"))return {title:"手机录音抗干扰测试",detail:t.slice(6)}
+ if(t.startsWith("时窗压缩"))return {title:"压缩航迹数据",detail:t.slice(5)}
+ return {title:name,detail:t.replace(/background/g,"纯背景").replace(/\btone\b/g,"过飞").replace(/, \d+ deselected/g,"")}
+}
+function activeJobs(n){
+ return n.done?[]:Object.entries(n.data?.jobs||{}).map(([key,value])=>({key,...taskLabel(key,value)}))
+}
+function estimate(n,job){
+ if(!(job.total>0&&job.done>=0&&job.done<=job.total))return "";
+ n.samplesByTask??=new Map();
+ const now=n.data.timestamp, id=job.key+" "+job.title;
+ let h=n.samplesByTask.get(id)||[];
+ if(h.length&&(job.total!==h[0].total||job.done<h.at(-1).count))h=[];
+ if(!h.length||h.at(-1).count<job.done)h.push({time:now,count:job.done,total:job.total});
+ while(h.length>2&&now-h[1].time>300)h.shift();
+ n.samplesByTask.set(id,h);
+ if(job.done===job.total)return job.unit==="块"?"传输结束，等待校验":"已完成";
+ if(now-h.at(-1).time>90)return job.unit==="块"?"等待下一块下载完成":"等待下一项完成";
+ const span=h.at(-1).time-h[0].time;
+ if(h.length<3||span<10)return "正在测量速度";
+ const speed=(job.done-h[0].count)/span;
+ return "约 "+(60*speed).toFixed(speed<1/60?1:0)+" "+job.unit+"/分钟 · 本阶段还需 "+duration((job.total-job.done)/speed)
+}
+function batchSnapshot(b64){
+ try{
+  const data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64),c=>c.charCodeAt(0))));
+  if(data.schema!=="dopgeo.batch/1"||!Number.isFinite(data.timestamp)||!(data.total>0&&data.done>=0&&data.done<=data.total))return;
+  if(!currentBatch||data.timestamp>=currentBatch.timestamp)currentBatch=data;
+  showBatch()
+ }catch{get("batch").hidden=true}
+}
+function showBatch(){
+ const d=currentBatch,box=get("batch");
+ if(!d)return;
+ const done=d.state!=="running",age=Date.now()/1000-d.timestamp,stale=!done&&!embedded&&age>30;
+ if(done||![...nodes.values()].some(n=>!n.done)){box.hidden=true;return}
+ box.hidden=false;
+ get("jobTitle").textContent=({reselectq:"筛选器对照 · 16 站 × 5 种选段",paddedq:"共同时钟 ±30 秒 · 16 个新站点",newfieldq:"螺旋桨飞机 · 16 个新站点",arctic90q:"阿拉斯加 · 90 秒窗口",arcticq:"阿拉斯加 · 公开站点",parksq:"12 个公园与保护地",aprilv:"芝加哥 4 月复测",mayv:"芝加哥 5 月复测",junev:"芝加哥 6 月复测",april:"芝加哥 4 月复测",may:"芝加哥 5 月复测",june:"芝加哥 6 月复测",forest:"森林声景",field:"日食录音",vireo:"保护区录音",xc:"公园实录"}[d.dataset]||(/^dgcold/.test(d.dataset)?"跨机传输与检索":d.dataset))+" · 全国检索";
+ get("progressText").textContent=d.done+" / "+d.total+"　"+Math.floor(d.done/d.total*100)+"%";
+ get("progress").max=d.total;get("progress").value=d.done;
+ get("batchInfo").textContent="已用 "+duration(d.elapsed_s)+"　·　复用 "+d.reused+"　·　重新排队 "+d.retries;
+ get("eta").textContent=stale?"调度状态已过期":d.remaining_s==null?"正在估算剩余时间":"预计还需 "+duration(d.remaining_s);
+ const cells=document.createDocumentFragment();
+ for(const [name,item] of Object.entries(d.nodes)){
+  const tile=el("div","share",null,cells),line=el("div","row",null,tile);
+  el("span","",name,line);el("small","",(item.lanes>1?item.lanes+" 路 · ":"")+"完成 "+item.complete+" 项",line);
+  const job=item.current.replace("utc","原时").replace("control","错时");
+  el("small","",item.offline?"连接中断，任务已回收":!item.device?"检查输入…":(job?"第 "+job:"等待任务")+(item.seconds_per_job==null?"":"　·　"+item.seconds_per_job.toFixed(2)+" 秒/项"),tile)
+ }
+ get("workload").replaceChildren(cells)
+}
+function state(n){
+ if(n.done)return [n.stopped?"已关机":"采集结束","stopped"];
+ if(n.lost)return ["同步失败","error"];
+ if(!n.data)return ["等待首帧","stopped"];
+ if(embedded)return ["采样快照",""];
+ const age=Math.max(0,Math.round(Date.now()/1000-n.data.timestamp));
+ return age>30?["已落后 "+age+" 秒","error"]:["在线 · "+age+" 秒前",""]
+}
+function status(){
+ let active=0,finished=0,confirmed=0;
+ const body=get("activity").tBodies[0],frag=document.createDocumentFragment();
+ for(const [id,n] of nodes){
+  const [msg,color]=state(n);n.label.className="state "+color;n.label.textContent=msg;
+  if(n.done){
+   finished++;if(n.stopped)confirmed++;
+   const item=n.content.closest("article");
+   if(item.parentNode!==get("archived"))get("archived").append(item)
+  }
+  if(!n.done){
+   const x=n.data?.samples.at(-1),tr=el("tr","",null,frag);
+   el("td","",id,tr);
+   const items=activeJobs(n).map(item=>item.title);
+   const titles=items.slice(0,2).join("、")+(items.length>2?" 等 "+items.length+" 项":"");
+   el("td",color,msg==="采样快照"||!color?(n.data?.history?titles||"暂无写入":"最近输出"):msg,tr);
+   for(const v of [x?.cpu,x?.gpu])el("td","",color||v==null?"—":v+"%",tr);
+   for(const v of [x?.down,x?.up])el("td","",color?"—":rate(v),tr)
+  }
+  if(!color)active++;
+ }
+ body.replaceChildren(frag);get("activity").hidden=body.rows.length<2;
+ showBatch();
+ const count=nodes.size-finished;
+ get("idle").hidden=count>0||!finished;
+ get("archive").hidden=!finished;
+ get("archive-label").textContent="历史记录 · "+finished+" 台"+(confirmed?" · "+confirmed+" 台已确认关机":"");
+ get("count").textContent=count?(embedded?active+" 台采样快照":active+"/"+count+" 台在线"):"暂无活动采样";
+}
+function graph(parent,s,series,limit,unit){
+ const area=el("div","chart",null,parent), note=el("div","inspector",null,parent);
+ const width=440,height=79, top=6, low=73, t=s.at(-1).timestamp;
+ const x=p=>width*(1-(t-p.timestamp)/seconds);
+ const y=v=>low-(low-top)*v/limit;
+ const grid=[top,(low+top)/2,low].map(a=>'<path stroke="var(--line)" stroke-dasharray="3,4" d="M0 '+a+'H440"/>').join("");
+ const plot=series.map(([k,c])=>{
+  const path=s.map((p,i)=>(!i||p.timestamp-s[i-1].timestamp>8?"M":"L")+x(p).toFixed(1)+" "+y(p[k]||0).toFixed(1)).join("");
+  return '<path fill="none" stroke="'+c+'" stroke-width="1.8" vector-effect="non-scaling-stroke" stroke-linejoin="round" d="'+path+'"/><circle cx="438" cy="'+y(s.at(-1)[k]||0)+'" r="2.3" fill="'+c+'"/>';
+ }).join("");
+ area.innerHTML='<svg aria-hidden="true" viewBox="0 0 '+width+' '+height+'" preserveAspectRatio="none">'+grid+plot+'<path class="cursor" stroke="currentColor" opacity="0.5"/></svg>';
+ const reset=()=>{note.textContent=clock(t-seconds)+" — "+clock(t)+" · 峰值 "+series.map(([k,,label])=>label+" "+unit(Math.max(...s.map(p=>p[k]||0)))).join("　");area.querySelector(".cursor").setAttribute("d","")};
+ reset();
+ area.onpointermove=e=>{
+  const b=area.getBoundingClientRect(),t0=t-seconds*(1-(e.clientX-b.left)/b.width);
+  const p=s.reduce((a,u)=>Math.abs(u.timestamp-t0)<Math.abs(a.timestamp-t0)?u:a,s[0]);
+  area.querySelector(".cursor").setAttribute("d","M"+x(p)+" 4v71");
+  note.textContent=p.time+" · "+series.map(([k,,label])=>label+" "+unit(p[k]||0)).join("　")
+ };area.onpointerleave=reset;
+}
+function stat(parent,name,value,usage,tone){
+ const box=el("div","stat",null,parent);el("small","",name,box);el("strong","",value,box);
+ const m=el("meter","",null,box);m.max=100;m.value=usage;m.style.setProperty("--tone",tone);m.setAttribute("aria-label",name)
+}
+function paint(n){
+ if(!n.data)return;
+ const d=n.data, x=d.samples.at(-1);
+ const s=d.samples.filter(v=>v.timestamp>=x.timestamp-seconds);
+ const gpu=x.gpu!=null;
+ n.meta.textContent=(gpu?x.device+" · ":"")+"CPU "+x.cores+" 核 · "+x.memory+" GiB · "+x.time+" UTC";
+ const frag=document.createDocumentFragment();
+ const live=activeJobs(n);
+ for(const task of live.filter(t=>t.total||/定位|整理航迹|下载|直播|检索/.test(t.title)).slice(0,3)){
+  const card=el("div","task",null,frag), row=el("div","row",null,card);
+  el("b","",task.title,row);
+  if(task.total){
+   el("span","counter",task.done+" / "+task.total+" "+task.unit+" · "+Math.floor(100*task.done/task.total)+"%",row);
+   const bar=el("progress","",null,card);bar.max=task.total;bar.value=task.done;bar.setAttribute("aria-label",task.title);
+  }
+  el("small","",task.detail,card);
+  if(task.hint)el("small","",task.hint,card);
+  if(task.total&&!embedded)el("small","",estimate(n,task),card)
+ }
+ const perf=el("section","",null,frag),grid=el("div","metrics",null,perf);
+ stat(grid,"CPU 利用率",x.cpu+"%",x.cpu,blue);
+ stat(grid,"内存 / "+x.memory+" GiB",x.ram+" GiB",100*x.ram/x.memory,blue);
+ if(gpu){
+  stat(grid,"GPU 利用率",x.gpu+"%",x.gpu,sea);
+  stat(grid,"显存 / "+(x.capacity/1024).toFixed(1)+" GiB",(x.vram/1024).toFixed(2)+" GiB",100*x.vram/x.capacity,sea)
+ }
+ const legend=el("div","legend row",null,perf);
+ el("b","key","━ CPU",legend).style.color=blue;
+ if(gpu)el("b","key","━ GPU",legend).style.color=sea;
+ el("small","",gpu?"显存峰值 "+(d.peak/1024).toFixed(2)+" GiB":"CPU 实例",legend);
+ graph(perf,s,gpu?[["cpu",blue,"CPU"],["gpu",sea,"GPU"]]:[["cpu",blue,"CPU"]],100,v=>v.toFixed(0)+"%");
+ if(x.down!=null){
+  const net=el("section","",null,frag),header=el("div","row",null,net);
+  el("h3","","实时网速",header);
+  const area=el("div","net",null,net);
+  for(const [k,label,c] of [["down","↓",blue],["up","↑",orange]]){
+   const v=el("div","",null,area);el("b","",label+" "+rate(x[k]),v).style.color=c;
+   el("small","",x[k]>0&&x[k]<.1?(x[k]*125).toFixed(2)+" KB/s":(x[k]/8).toFixed(2)+" MB/s",v)
+  }
+  graph(net,s,[["down",blue,"↓"],["up",orange,"↑"]],Math.max(1,...s.map(v=>Math.max(v.down||0,v.up||0))),rate);
+  line(net,"累计流量","↓ "+gb(x.received)+"　↑ "+gb(x.sent));
+  if(d.speed?.down&&d.speed?.up)line(net,"测速中位数","↓ "+rate(d.speed.down)+"　↑ "+rate(d.speed.up))
+ }
+ if(x.disk!=null)line(perf,"磁盘 "+x.disk+" / "+x.disk_total+" GiB",x.watt==null?"":"GPU 功耗 "+x.watt.toFixed(1)+" W");
+ const stage=el("section","",null,frag);
+ const verified=!!d.history;
+ el("h3","",n.done?"最后记录":verified?"运行中的任务":"最近输出",stage);
+ const list=el("div","jobs",null,stage);
+ const extra=el("details","",null,stage),count=Object.keys(d.history||{}).length;
+ extra.hidden=!count;extra.open=!!n.more;
+ extra.ontoggle=()=>{if(extra.isConnected)n.more=extra.open};
+ el("summary","","历史任务 · "+count,extra);
+ const older=el("div","jobs",null,extra);
+ for(const [target,items] of [[list,d.jobs],[older,d.history||{}]])for(const [key,value] of Object.entries(items)){
+  if(typeof value!=="string")continue;
+  const row=el("div","job",null,target);
+  const task=taskLabel(key,value);
+  el("b","",task.title,row);
+  el("span",/failed|异常|error/i.test(value)?"error":"",task.detail,row)
+ }
+ if(!list.children.length)el("small","",n.done?"采集已结束":verified?"当前没有任务写入所选日志":"尚无任务输出",list);
+ n.content.replaceChildren(frag);
+}
+function update(name,d){
+ const n=nodes.get(name);
+ if(!n||!d||!Number.isFinite(d.timestamp)||!Array.isArray(d.samples)||!d.samples.length||!d.jobs)return;
+ if(!d.samples.every(p=>["cpu","ram","memory"].every(k=>Number.isFinite(p[k]))&&
+    ["gpu","down","up"].every(k=>p[k]==null||Number.isFinite(p[k]))))return;
+ if(!d.samples.every(p=>Number.isFinite(p.timestamp) && Object.values(p).every(v=>typeof v!=="number"||Number.isFinite(v))))return;
+ if(n.data?.timestamp>=d.timestamp)return;
+ n.data=d;n.lost=false;paint(n);status()
+}
+function receive(name,b64){
+ try{update(name,JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64),c=>c.charCodeAt(0)))))}
+ catch{disconnect(name)}
+}
+function finish(name,stopped=false){
+ const n=nodes.get(name);if(n){n.done=true;n.stopped=n.stopped||stopped;paint(n);status()}
+}
+function disconnect(name){if(nodes.has(name)){nodes.get(name).lost=true;status()}}
+function refresh(){
+ for(const [id,n] of nodes){
+  if(n.loading||n.done&&(n.data||!get("archive").open||n.attempted))continue;
+  if(n.done)n.attempted=true;
+  n.loading=true;
+  const tag=el("script");tag.src="./"+id+"/live.js?t="+Date.now();
+  tag.onload=tag.onerror=()=>{tag.remove();n.loading=false};
+  document.body.append(tag)
+ }
+}
+function register(names,states={}){
+ for(const id of names){
+  if(nodes.has(id)){
+   if(states[id]==="ended"||states[id]==="shutdown")finish(id,states[id]==="shutdown");
+   continue
+  }
+  if(!/^[A-Za-z0-9][\w-]{0,62}$/.test(id))continue;
+  const a=el("article","",null,get("nodes")),header=el("header","",null,a);
+  const title=el("div","row",null,header);el("h2","",id,title);
+  const label=el("span","state","",title),meta=el("small","","",header),content=el("div","",null,a);
+  el("p","empty","等待云端采样，请检查该实例的采集器和同步日志。",content);
+  nodes.set(id,{label,meta,content,done:["ended","shutdown"].includes(states[id]),stopped:states[id]==="shutdown"})
+ }
+ status();if(!embedded)refresh()
+}
+function roster(states){register(Object.keys(states),states)}
+get("archive").ontoggle=()=>{if(!embedded && get("archive").open)refresh()};
+for(const [id,value] of [["long",300],["short",60]])get(id).onclick=()=>{
+ seconds=value;get("long").setAttribute("aria-pressed",seconds===300);get("short").setAttribute("aria-pressed",seconds===60);
+ for(const n of nodes.values())paint(n)
+};
+get("mode").textContent=embedded?"采样快照":"独立同步 · 30 秒无更新标为过期";
+if(!embedded){
+ document.body.className="web";
+ const config=()=>{const cfg=el("script");cfg.src="./cluster.js?t="+Date.now();cfg.onload=cfg.onerror=()=>cfg.remove();document.body.append(cfg)};
+ const loadBatch=()=>{if(![...nodes.values()].some(n=>!n.done))return;
+   const f=el("script");f.src="./batch.js?t="+Date.now();f.onload=f.onerror=()=>f.remove();document.body.append(f)};
+ config();setInterval(config,12000);setInterval(status,1000);setInterval(refresh,4000);setInterval(loadBatch,2600)
+}
+/*SNAP*/
+</script>
+</html>

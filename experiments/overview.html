@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'">
+<title>Doparc · 实录与误差分析</title>
+<style>
+:root{color-scheme:light;--page:#f5f6f5;--ink:#192e35;--sub:#536870;--edge:#dbe2e1;--accent:#006f69;--light:#e0f1ed;--orange:#ac490d;--bar:#0b8b80;--blue:#5066ab;--paper:#fff;--soft:#edf1f1}
+*{box-sizing:border-box}html{font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--page);font-variant-numeric:tabular-nums}
+body{max-width:1130px;margin:0 auto;padding:24px clamp(12px,3vw,32px) 40px}
+button,select{color:inherit;font:inherit;cursor:pointer}button,select{background:var(--paper);border:1px solid var(--edge);border-radius:7px;padding:6px 11px}
+button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #0d907d;outline-offset:2px}
+header,nav,.flex,.legend,.hero,.tabs{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,.flex,.hero{justify-content:space-between}
+.brand{font-size:21px;letter-spacing:-.8px;font-weight:710}
+small,.sub,p,footer{color:var(--sub)}.label{font-size:12px;letter-spacing:.1em;color:var(--accent);font-weight:650}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(22px,3.2vw,32px);letter-spacing:-.03em;line-height:1.35;margin:7px 0}
+h2{font-size:17px}h3{font-size:14px}p,footer{font-size:13px}b{font-weight:630}
+.hero{margin:22px 0;align-items:flex-end}.hero p{max-width:53em}
+.tabs{gap:0;flex-wrap:nowrap;overflow-x:auto;margin-bottom:15px;border-bottom:1px solid var(--edge)}
+.tabs button{flex-shrink:0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;margin-right:20px;padding:8px 2px 9px;font-weight:550;color:var(--sub)}
+.tabs button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+.sheet,.note{background:var(--paper);border:1px solid var(--edge);border-radius:13px;padding:clamp(13px,2.3vw,24px);margin-bottom:12px}
+.note{background:var(--light);border:0;color:var(--accent);display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.note p{color:inherit;flex:1;min-width:180px}.note strong{font-size:21px}
+.choice{display:flex;gap:3px;padding:3px;background:var(--soft);border-radius:9px;flex-wrap:wrap}
+.choice button{font-size:13px;border:0;padding:4px 10px;background:transparent;color:var(--sub)}
+.choice button[aria-pressed=true]{background:var(--paper);color:var(--accent);box-shadow:0 1px 3px #17353618;font-weight:650}
+.plot{margin:17px 0 12px}.bar{display:grid;grid-template-columns:minmax(128px,27%) 1fr minmax(76px,auto);align-items:center;gap:12px;margin:8px 0;line-height:1.45}
+.bar>span:first-child{font-weight:550}.bar b{text-align:right;font-size:13px}.rail{height:11px;border-radius:4px;background:var(--soft);display:flex;overflow:hidden}
+.rail i{width:var(--w);background:var(--fill,var(--bar));height:100%;border-radius:2px;min-width:0}.bad{color:var(--orange)}.good{color:var(--accent)}
+.legend{font-size:12px;color:var(--sub);gap:15px;margin:10px 0}.legend span:before{content:"";display:inline-block;vertical-align:baseline;width:9px;height:9px;margin-right:6px;background:var(--s);border-radius:2px}
+hr{margin:18px 0;border:0;border-top:1px solid var(--edge)}.detail{margin-top:16px;border-top:1px solid var(--edge);padding-top:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,td{padding:8px 10px;border-bottom:1px solid var(--edge);text-align:right}th{color:var(--sub);font-weight:500}
+td:first-child,th:first-child{text-align:left;padding-left:0}tbody tr:last-child td{border:0}tbody tr:hover{background:var(--soft)}
+.scroll{overflow-x:auto;margin:12px 0}summary{cursor:pointer;color:var(--accent);font-size:13px}
+footer{font-size:12px;padding-top:10px}.twins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.twins .bar{grid-template-columns:108px 1fr 67px;gap:8px;font-size:13px}
+.buttonRow{display:flex;gap:6px}.buttonRow button{font-size:12px}
+.twins.sound{margin:16px 0 0;gap:20px}.sound .bar{grid-template-columns:120px minmax(12px,1fr) minmax(5.2em,auto);font-size:13px}
+@media(max-width:790px){.twins{grid-template-columns:1fr;gap:0}.tabs button{margin-right:15px}.bar{font-size:13px}.hero{margin:18px 0}}
+@media(max-width:480px){body{padding-top:13px}.brand{font-size:18px}header small{display:none}.bar{grid-template-columns:117px 1fr 60px;gap:5px;font-size:12px}.bar b{font-size:12px}.tabs{font-size:13px}.tabs button{margin-right:11px}.note{gap:4px}.choice button{font-size:12px;padding:4px 7px}select{max-width:100%}.buttonRow button{padding:5px 9px}.sound .bar{grid-template-columns:106px 1fr minmax(5.1em,auto);gap:5px;font-size:12px}.twins.sound{gap:2px}}
+.tabs{display:grid;grid-template-columns:repeat(10,max-content);justify-content:space-between;overflow:visible}
+.tabs button{margin:0;white-space:nowrap;padding:8px 0}
+.sheet>.flex+*,.sheet>.flex+*+.twins{margin-top:9px}
+.sheet .scroll{overscroll-behavior-inline:contain}
+.scroll table{border-collapse:separate;border-spacing:0}
+.scroll :is(th,td):first-child{background:var(--paper);position:sticky;left:0;max-width:200px;white-space:normal;min-width:6em}
+.scroll tbody tr:hover td:first-child{background:var(--soft)}
+@media(max-width:790px){
+ .twins{gap:10px}.twins .bar{grid-template-columns:minmax(104px,26%) 1fr max-content;gap:8px}
+ table{font-size:12px}td,th{padding:8px 6px}
+}
+@media(max-width:795px){
+ .tabs{grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:0;gap:2px;background:var(--soft);padding:4px;border-radius:10px}
+ .tabs button{border:none;border-radius:6px;padding:7px 0}
+ .tabs button[aria-pressed=true]{background:var(--paper);box-shadow:0 1px 2px #17353614}
+ .scroll :is(th,td):first-child{min-width:7em;box-shadow:1px 0 var(--edge);padding-right:9px}
+ .scroll+*{margin-top:6px}
+}
+.mix{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-size:13px}
+.mix input{accent-color:var(--accent);flex:auto;min-width:70px}
+#headToHead{margin-top:18px}
+#headToHead h3{min-height:37px;display:flex;align-items:center;gap:8px}
+#headToHead .plot{margin-top:8px}
+#headToHead select{padding:4px 8px}
+@media(max-width:500px){.mix input{order:3;flex-basis:100%}.mix{gap:5px;justify-content:space-between}}
+@media(max-width:385px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{padding:5px 0}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#182529;--page:#10191c;--ink:#e1eeed;--sub:#acbfbe;--edge:#354447;--accent:#74d5c3;--light:#143732;--orange:#ffae7d;--bar:#38baa8;--blue:#a0adf3;--soft:#2d3c40}}
+@media print{body{padding:0}.tabs,.buttonRow,.choice,select{display:none}.sheet{break-inside:avoid}.rail i{print-color-adjust:exact}}
+</style>
+<header><div class="flex"><span class="brand">Doparc</span><small>　声学定位研究</small></div><div class="buttonRow"><button id="csv">导出实录表</button><button id="print">打印</button></div></header>
+<div class="hero"><div><div class="label">实录评测　/　美国 50 州检索与声音筛查</div><h1>听见飞机之后，能找到录音地点吗？</h1><p>用同一段声音比较选段、航迹覆盖和排名。分开看真实录音、模拟干扰和故意给错时间的结果。</p></div></div>
+<nav class="tabs" aria-label="查看实验"></nav>
+<main id="content" aria-live="polite"></main>
+<footer>仅展示汇总与相对误差。无原声、坐标、航班号或网络请求。多组结果可能来自相同文件，不能直接相加或外推到所有录音。数据版本见同目录的 summary.json。</footer>
+<script type="application/json" id="metrics">/*DATA*/</script>
+<script>
+const $=id=>document.getElementById(id),data=JSON.parse($("metrics").textContent);
+const anchors=["evidence","field","close","sound","failure","control","noise","tracks","compute","paired"];
+let active=Math.max(anchors.indexOf(location.hash.slice(1)),0),mode="hit",variant=0,movement="arrival",sample="external",emitter="dense",tolerance="2";
+const tabs=["关键对照","真实录音","近飞实测","声音筛查","失败原因","换声对照","噪声与延迟","航迹覆盖","计算耗时","同题比较"];
+const options={hit:"1 公里内",close:"250 米内",accepted:"内部通过",wrong:"错时误放"};
+const panel=(headline,body,other="")=>'<section class="sheet"><div class="flex"><h2>'+headline+'</h2>'+other+'</div>'+body+'</section>';
+const note=(em,body)=>'<div class="note"><strong>'+em+'</strong><p>'+body+'</p></div>';
+const paragraph=s=>'<p>'+s+'</p>';
+const ratio=(a,b)=>a+' / '+b;
+const bar=(name,x,n,color="var(--bar)",desc=ratio(x,n))=>'<div class="bar"><span>'+name+'</span><div class="rail" aria-hidden="true"><i style="--fill:'+color+';--w:'+Math.min(100,100*x/Math.max(n,1))+'%"></i></div><b>'+desc+'</b></div>';
+const plot=rows=>'<div class="plot">'+rows.join("")+'</div>';
+const grid=(head,rows)=>'<div tabindex="0" class="scroll" aria-label="数据表，可横向滚动"><table><thead><tr>'+head.map(x=>'<th>'+x+'</th>').join("")+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(c=>'<td>'+c+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+const toggle=(items,pick)=>'<div class="choice">'+Object.entries(items).map(([key,text])=>'<button data-key="'+key+'" aria-pressed="'+(key===pick)+'">'+text+'</button>').join("")+'</div>';
+const split=(left,right)=>'<div class="twins">'+[left,right].map(v=>'<div>'+v+'</div>').join("")+'</div>';
+const beforeAfter=(a,b,n)=>plot([bar("原流程",a,n,"var(--blue)"),bar("补查后",b,n)]);
+const traceChange=(a,b,n)=>a+" → "+b+" / "+n;
+function evidence(){
+ const d=data.imports,c=data.coverage,p=data.passages,w=d.before.wav_utc,v=d.after.wav_utc;
+ const primary=data.close.paths.utc,sim=primary["ideal/dense"],fine=primary["ideal-fine/dense"];
+ const focused=p.clips.before.positive["60"],extra=p.clips.after.positive["60"];
+ let html=panel("用同样的手机录音，分两步找原因",
+ paragraph("40 段实录按时间每四段一组。10 组中有一组混了两个地点，位置只核对余下 9 组。")+
+ '<div id="compare">'+split("<h3>第一步　自动选出过飞</h3>"+beforeAfter(w.selected,v.selected,40),"<h3>第二步　1 公里内，所选飞机全部匹配</h3>"+beforeAfter(w.joint,v.joint,v.same))+'</div>'+
+ paragraph("补查只在原先漏掉的片段里另看中间 30 秒，随后用完整录音搜索。补查后有 "+v.within_250m+" 组第一名在 250 米内，"+v.all_four+" 组同时选中、找对四架且在 1 公里内。只涉及两个地点。"));
+ html+=note("多选出的片段","澳洲 99 段带飞机标注的录音，从 "+focused.selected+" 段提高到 "+extra.selected+" 段入选。另有 6 小时连续录音，补查后推荐 "+p.stream.after["90"].recommended+" 段，其中 "+p.stream.after["90"].negative.selected+" 段是背景。");
+ if(data.quartets)html+=quartetPanel(false)+cohortsPanel();
+ html+=panel("为什么有些录音一直搜不到？",split(
+ "<h3>搜索会漏选 · 用理想声音做验证</h3>"+
+ plot([bar("常规搜索",sim.joint,sim.n,"var(--blue)"),bar("细网格搜索",fine.joint,fine.n)])+
+ paragraph("直接提供正确的音调曲线，原流程仍会丢掉正确航班组合。更细的搜索在模拟里有效，在近飞原声上仍没有稳定改善。"),
+ "<h3>航迹可能不全 · 日食声景的 82 对实录</h3>"+
+ plot([bar("两段有候选",c.eligible,c.total,"var(--blue)"),bar("两段都有近飞",c.nearby,c.total,"var(--orange)")])+
+ paragraph("判分后再查参考地点，按模型能覆盖两段的有 "+c.eligible+" 对。按发布目录各有不同飞机在 3 公里内的有 "+c.nearby+" 对。两种统计口径不同。"))+
+ '<hr>'+paragraph("一条降调线可能来自别的声源。即使录音里有飞机，也需要稳定的音调、能对齐的时钟和足够完整的航迹。自动分析保留“不确定”，请结合其他证据。"));
+ html+=mediaPanel();
+ return html;
+}
+function quartetPanel(detail=true){
+ const q=data.quartets;
+ if(!q)return "";
+ const {utc:u,control:c}=q.results,k=[["original","原流程"],["recovered","短窗补查"],["all","四段全用"]];
+ let html=paragraph("另选 "+q.n+" 个未参与调参的公开站点。每站四次近飞，用目录提供的大致经过时刻，保留所有没能启动搜索的站点。")+
+ '<div id="quartets">'+grid(["选段","选中段数","启动检索","1 公里内","前 20 有命中","内部通过","错时误放"],k.map(([i,t])=>[t,ratio(u[i].selected,4*q.n),ratio(u[i].searched,q.n),ratio(u[i].within_1km,q.n),u[i].top20,u[i].accepted,c[i].accepted]))+'</div>'+
+ paragraph("没有飞机声音身份标签，只能核对位置。三行用同一批录音。"+q.files+" 个原文件，合并重复工作后实际执行 "+q.searches+" 次检索。");
+ if(detail)html+=grid(["给定真实参考点后","至少两段","全部四段","错时至少两段"],[["geometric","能配不同航迹"],["near","可用航迹在 3 公里内"],["supported","首尾有声音支持"],["near_supported","近处航迹且有声音支持"]].map(([i,t])=>[t,u.audit[i].at_least_two,u.audit[i].all_four,c.audit[i].at_least_two]))+
+ paragraph("用参考点另查该处航迹是否能解释声音，保持原排名不变。每架飞机最多支持一段，同一站点内的声音也可能相关。");
+ return panel("换到新站点，四次近飞还能定位吗？",html);
+}
+function passagePanel(){
+ const p=data.passages,a=p.clips.before,b=p.clips.after;
+ const s=p.stream.before,t=p.stream.after;
+ const tags=[["positive","全部飞机"],["Turbofan","涡扇"],["Turboprop","涡桨"],["Piston","活塞"]];
+ return panel("有飞机标注，能自动选中吗？",paragraph("用澳洲 AeroSonicDB 的同一批一分钟录音，比较完整分析、只看正中 30 秒、保留整段并补查。倒放用来检验曲线的方向。")+
+ '<div id="selection">'+grid(["样本","原流程","只看 30 秒","补查后","补查后倒放","连续分类触发"],tags.map(([k,t])=>[t,ratio(a[k]["60"].selected,a[k]["60"].n),a[k]["30"].selected,b[k]["60"].selected,b[k].reverse.selected,b[k]["60"].adjacent]))+'</div>'+
+ paragraph("另把时长统一为 10 秒，含飞机的片段有 "+ratio(a.positive["10"].curve,a.positive["10"].n)+" 段通过降调门槛，纯背景有 "+ratio(a.negative["10"].curve,a.negative["10"].n)+" 段触发。连续分类要求两个相邻的 5 秒块均达到原筛查器的阈值。"))+
+ panel("连续录 6 小时，实际推荐了什么？",grid(["窗口 / 策略","推荐数","有连续标注","纯背景","不明确","每小时至少两段"],[["90 秒 · 原流程",s["90"]],["90 秒 · 补查",t["90"]],["30 秒 · 独立切分",s["30"]]].map(([k,r])=>[k,r.recommended,r.positive.selected,r.negative.selected,r.unclear.selected,ratio(r.two_or_more,6)]))+
+ paragraph("每小时最多选四段。至少有两个相邻的 5 秒块标为飞机，才算连续标注。只有全部标为背景才计纯背景。多个片段可能来自同一次过飞，三行复用同样的 6 小时。"));
+}
+function externalPanel(){
+ const s=data.datasec;
+ if(!s)return "";
+ const kinds=[["fixed","固定翼合计"],["jet","喷气机"],["propeller","螺旋桨飞机"],["helicopter","直升机"],["other","其他标签合计"],["voice","人声"],["vehicle","车辆经过"],["train","火车"]];
+ return panel("新来源 · DataSEC 的 "+s.total.toLocaleString("zh-CN")+" 个录音文件",
+ paragraph("发布方已剪掉部分静音和重叠声。没有可核对的时钟、位置和航班。按文件计算，解码波形完全重复的有 "+s.duplicates+" 份。")+
+ '<div id="datasec">'+grid(["类别","全部","5 秒分类","等长 10 秒","原流程","补查后","≥40 秒的前后变化"],kinds.map(([key,title])=>{
+ const r=s.results[key],v=r.eligible;return [title,r.files,ratio(r.five.hit,r.five.n),ratio(v.center,v.n),ratio(v.original,v.n),ratio(v.recovered,v.n),traceChange(r.long.original,r.long.recovered,r.long.n)]}))+'</div>'+
+ paragraph("五秒分类使用固定模型 A。其余三项都只比较达到 10 秒的录音。补查只会改变 40 秒以上的弱片段。其他标签触发表示可能误报，并不排除录音中同时有飞机声。固定翼合计包含下两行，其他标签合计含人声、车辆、火车和其他背景。"));
+}
+function mediaPanel(){
+ const m=data.imports;
+ const rows=[["before","wav","原声 · 原流程"],["after","wav","原声 · 补查"],["before","aac","AAC · 原流程"],["after","aac","AAC · 补查"]];
+ let body='<div id="imports">'+grid(["四文件导入","自动选段","启动搜索","250 米内","选中全对","四架全对","通过","错时误放"],rows.map(([arm,key,t])=>{
+ const a=m[arm][key+"_utc"],b=m[arm][key+"_control"];
+ return [t,ratio(a.selected,40),ratio(a.searched,a.planned),ratio(a.within_250m,a.same),ratio(a.joint,a.same),ratio(a.all_four,a.same),ratio(a.accepted,a.planned),ratio(b.accepted,b.planned)]
+ }))+'</div>'+paragraph("同一批真实 WAV 转成黑屏视频，AAC 24 kbps。“选中全对”和“四架全对”均要求位置在 1 公里内，后者还要求四段都选中。内部通过也不会自动确认地点。");
+ if(m.live){
+ const a=m.live.utc,c=m.live.control;
+ body+='<hr><h3>再把播放时间推迟 7、16、29 或 37 秒</h3><div id="live-check">'+plot([
+ bar("地点在 1 公里内",a.within_1km,a.same),bar("所选飞机也正确",a.joint,a.same),bar("再要求最佳时差 ±2 秒",a.ranked_joint,a.same),bar("时差还须通过歧义复核",a.released_joint,a.same)
+ ])+'</div>'+paragraph("对相同 AAC 输入，搜索 0–60 秒共同延迟。内部通过 "+ratio(a.accepted,a.planned)+" 组。另错移一小时，误放 "+ratio(c.accepted,c.planned)+" 组。直播延迟是模拟的，无法代表真实平台的缓冲和剪辑。");
+ }
+ return panel("直接导入原声和低码率视频",body);
+}
+function coveragePanel(){
+ const c=data.coverage;
+ return panel("录音时，那儿有合适的航迹吗？",paragraph("以下都在盲搜结束后才使用参考点。航迹覆盖描述可供选择的飞机，无法证明听见了哪一架。")+
+ plot([["可分配两架不同飞机",c.eligible],["只覆盖了一段",c.one],["两段都缺覆盖",c.neither]].map(([t,v])=>bar(t,v,c.total,"var(--blue)")))+
+ paragraph("日食录音按原时钟检查，"+c.supported+" 对的全国第一名在两段首尾都有局部频谱支持。把时钟错移一小时，也有 "+c.wrong+" 对满足。只凭这项检查容易误判。"))+
+ note("东北部森林",c.forest+" 份参与配对的完整 10 分钟录音里，只有 "+c.recorded+" 份能在发布目录查到附近的飞行记录。自动截取 30 秒并向前后各放宽 30 秒后，"+c.padded_empty+" 对的两段都没有 15 公里内的记录。");
+}
+function field(){
+ const gate=mode==="accepted"||mode==="wrong";
+ let html=panel(gate?"有多少组通过了内部检查？":"有多少组的第一名落在范围内？",
+ plot(data.real.map((r,i)=>bar(r.label,r[mode],gate?r.total:r.n,mode==="wrong"?"var(--orange)":i<3?"var(--accent)":"var(--blue)")))+
+ paragraph(gate?"分母包括异址组。错时对照将两段一起移动一小时，任何放行都算误放。内部通过仍需其他证据验证。":"分子是符合距离要求的组数，分母是全部同址组。没有候选也计入分母。录音地点相同，不代表分配的飞机正确。"),
+ toggle(options,mode));
+ const f=data.real[1];
+ html+=note("四段手机实录","按时间相邻组合，"+ratio(f.hit,f.n)+" 组在 1 公里内，"+f.assigned+" 组同时找对四架。前后两半对应配对，"+ratio(data.real[2].hit,data.real[2].n)+" 组在 1 公里内，"+data.real[2].assigned+" 组找对四架。只用两处地点的同一批手机录音。");
+ html+=panel("如何读这些数字",paragraph("先按录音来源看，再区分距离、飞机身份与检查是否通过。下表的通过数使用全部组，命中数只使用同址组。")+
+ grid(["输入","同址组","1 公里","航班也正确","内部通过","错时误放"],data.real.map(r=>[r.label,r.n,r.hit,r.assigned??"无标签",ratio(r.accepted,r.total),ratio(r.wrong,r.total)]))+
+ '<details class="detail"><summary>样本选择与重复使用</summary>'+data.real.map(r=>'<p><b>'+r.label+'</b>　'+r.note+'</p>').join("")+'</details>');
+ const pct=x=>(100*x).toFixed(1)+"%";
+ html+=panel("单独检查能否听出飞机声",grid(["澳大利亚 AeroSonicDB","真阳性","漏检","误报","精确率","召回率"],data.acoustic.map((v,i)=>[i?"6 小时连续录音":"416 个测试片段",v.tp,v.fn,v.fp,pct(v.precision),pct(v.recall)]))+
+ paragraph("按 5 秒判断，连续录音剔除发布方要求忽略的过渡窗。这项测试只检验有没有飞机声，不参与定位统计。"));
+ return html;
+}
+function nearPasses(){
+ const s=data.close, titles=["居中取 60 秒","在 3 分钟内自动选段"];
+ const a=s.methods[0], overlap=s.windows[0].unique.filter(x=>s.windows[1].unique.includes(x)).length;
+ const f=d=>d==null?"无候选":d<1000?Math.round(d)+" 米":(d/1000).toLocaleString("zh-CN",{maximumFractionDigits:1})+" 公里";
+ const counts=(a,b)=>'<div class="twins">'+[a,b].map((v,i)=>'<div><h3>'+titles[i]+'</h3>'+plot([
+   bar("通过降调初筛",s.windows[i].detected,16,"var(--blue)"),
+   bar("近处有两架飞机",s.windows[i].near,16,"var(--blue)"),
+   bar("参考点声音相符",s.windows[i].supported,16),
+   bar("首选 1 公里内",v.hit,16),
+   bar("通过内部检查",v.accepted,16)])+'</div>').join("")+'</div>';
+ let html=panel("飞得近，录音就一定能定位吗？",
+   paragraph("16 个新监测点，"+s.recordings+" 个原始文件，32 次近距离过飞。两种选段都事先用过大致经过时间，检索时没有提供地点或航班。两列共享原始录音，有 "+s.reused+" 段选取的波形完全相同。")+
+   counts(a.center,a.curve)+paragraph("每行单独统计。近处指两个窗口在参考点各有一条不同的可用航迹，斜距都不超过 3 公里。参考点声音相符表示事后在已知地点至少有一对轨迹能通过频谱检查。两种选段有 "+overlap+" 个命中站点重合。"));
+ if(s.clock){
+   const v=s.clock.utc;
+   html+=panel("两段的时间一起前后调 30 秒",plot([bar("固定设备时钟",v.baseline,v.n),bar("共同修正时钟",v.within_1km,v.n),bar("校时后通过",v.accepted,v.n)])+
+     paragraph("只用居中片段。按 1 公里统计，新增 "+v.gained+" 个命中，失去 "+v.lost+" 个原有命中。"+v.ambiguous+" 组无法确定唯一的延迟。错时放行 "+ratio(s.clock.control.accepted,s.clock.control.n)+"。设备真实偏差未知，不能把拟合延迟当作校准值。"))
+ }
+ html+=panel("同一组波形，四种全国检索方法",grid(["评分方法","居中命中","自动命中","居中通过","自动通过","错时通过次数"],s.methods.map(m=>[m.label,ratio(m.center.hit,16),ratio(m.curve.hit,16),ratio(m.center.accepted,16),ratio(m.curve.accepted,16),ratio(m.center.wrong+m.curve.wrong,32)]))+
+ paragraph("命中指首选在 1 公里内。附近有航空记录，具体哪一架的声音被录到并没有标签。")+
+ '<details><summary>逐站查看误差与参考点复核</summary>'+grid(["监测点","居中误差","自动误差",...(s.clock?["校时误差"]:[]),"原地支持 · 居中","原地支持 · 自动"],s.sites.map(r=>[String(r.site).padStart(2,"0"),f(r.center.error),f(r.curve.error),...(s.clock?[f(r.clock)]:[]),r.center.supported?"有":"无",r.curve.supported?"有":"无"]))+'</details>');
+ const chosen=s.swaps[movement], fields={fixed:"固定时钟",shared:"共同校时",transfer:"第一段调时，第二段验证"};
+ const select='<select id="movement" aria-label="对照运动模型">'+[["arrival","位置变化"],["reported","上报速度"]].map(([key,label])=>'<option value="'+key+'" '+(key===movement?"selected":"")+'>'+label+'</option>').join("")+'</select>';
+ html+=panel("知道位置以后，声音能挑出本站的航迹吗？",
+ paragraph("只看有两条不同近飞轨迹的 "+s.eligible+" 个站点。每组声音分别与全部站点的曲线比，先用一部分时间块拟合，再用没有参与拟合的时间块排名。这个测试不做全国定位。")+
+ grid(["验证时间块上排名第一","实录","相位打乱","加入已知信号","额外 7 秒找准至 ±1 秒"],Object.entries(fields).map(([k,label])=>[label,...["real","phase","injected"].map(w=>ratio(chosen[w][k].hold_first,s.eligible)),ratio(chosen.injected[k].shift_within_1s,s.eligible)]))+
+ paragraph("共同校时后，真实录音与本站航迹的两段频谱支持为 "+ratio(chosen.real.shared.both,s.eligible)+"，互换为别处的航迹也有 "+ratio(chosen.real.shared.wrong_both,chosen.real.shared.wrong_pairs)+"。这些对照重复使用同一批声音。只看曲线有亮线，容易把别的飞机也算进去。"),select);
+ html+=panel("更换选段规则，定位有没有改善？",grid(["自动选段","与九窗相同","原地支持","错时原地支持","首选 1 公里内","内部通过","错时误放"],s.reselect.map(r=>[r.label,ratio(r.same,32),r.support,r.false_support,ratio(r.hit,r.n),r.accepted,r.wrong]))+
+   paragraph("首版协议写了 7 个窗口，程序实际取了 9 个。这里按中间 7 个窗口补测。A 至 D 是声音筛查页的四种模型，分别从同一批 9 窗中选段，再用同一套全国搜索。每行都只用原来的 16 个站点。"));
+ html+=panel("已知地点时，改变声速和转速",grid(["模拟信号强度","声速","转速","正确曲线第一","校时 ±1 秒","错误曲线也支持"],s.paired.sensitivity.map(r=>{
+   const a=r.summary;
+   return [r.snr_db+" dB",r.sound_speed+" m/s",r.varying?"变化":"恒定",ratio(a.hold,a.n),ratio(a.timing,a.n),ratio(a.wrong_both,a.alternatives)]
+ }))+paragraph("模拟录音加入已知 7 秒延迟，用多组候选曲线竞争。能区分少数曲线，与在全美找到两条正确航迹是不同任务。"));
+ return quartetPanel()+html;
+}
+function sound(){
+ const s=data.detection, rows=s.rows;
+ const names={external:"FSD50K · 航空器",fixed:"FSD50K · 固定翼",esc:"ESC-50 · 飞机",clips:"澳洲 · 片段",stream:"澳洲 · 连续 6 小时"};
+ const notes={
+   external:"官方评估集有 "+s.pool+" 个文件。依次剔除与 ESC-50 同号的 "+s.excluded.overlap+" 个、许可范围外的 "+s.excluded.license+" 个和不足 5 秒的 "+s.excluded.short+" 个。每个文件只取中间 5 秒，按整份文件的航空器标签核对。",
+   fixed:"只把固定翼飞机算作目标，排除其余航空器，再和同一批背景比较。",
+   esc:"排除 40 段直升机。每一折的训练都剔除该折的同源录音。ESC-50 用于开发，不能当作全新的外部测试。",
+   clips:"澳洲 AeroSonicDB 的官方测试片段，和模型训练录音来自同一个资料库。",
+   stream:"同一个澳洲资料库的 6 小时连续录音。按 5 秒切分，排除发布方指定的过渡窗。相邻片段并不独立。"};
+ const select='<select id="survey" aria-label="切换声音来源">'+Object.entries(names).map(([k,v])=>'<option value="'+k+'" '+(k===sample?"selected":"")+'>'+v+'</option>').join("")+'</select>';
+ const pct=x=>(100*x).toFixed(1)+"%";
+ const pane=(positive)=>'<div><h3>'+(positive?'有目标标签，检出了多少':'无目标标签，也触发了多少')+'</h3>'+plot(rows.map(r=>{
+  const v=r[sample],a=positive?v.tp:v.fp,b=a+(positive?v.fn:v.tn);
+  return bar(r.method+" · "+r.label,a,b,positive?"var(--bar)":"var(--orange)",ratio(a,b))
+ }))+'</div>';
+ let html=passagePanel()+externalPanel()+panel("哪些声音被当成了飞机？",paragraph(notes[sample])+
+ '<div class="twins sound">'+pane(true)+pane(false)+'</div>'+
+ grid(["方法","命中","漏检","非目标触发","召回率","触发中有标签的比例"],rows.map(r=>{
+   const v=r[sample];return [r.method+" · "+r.label,v.tp,v.fn,v.fp,pct(v.recall),pct(v.precision)]
+ }))+
+ paragraph("A 为原筛查器，B 在训练中加入更多背景，C 使用 YAMNet 的声音特征，D 合用两类特征。均用 0.5 门槛。这里只判断一段声音有没有航空器的特征，不能据此报告位置。"),select);
+ const a=rows[0].external,d=rows[3].external;
+ html+=note("少报也会漏掉", "换到 FSD50K，D 比 A 少触发 "+(a.fp-d.fp)+" 段无目标标签的录音，也少检出 "+(a.tp-d.tp)+" 段航空器。标签可能不完整，标注的声音也可能落在分析窗外。");
+ const criteria={at_least_half_reduction:"误报未减半",external_recall:"外部召回",continuous_recall:"连续录音召回",phone_adjacent:"手机相邻触发",continuous_fp:"连续误报过多"};
+ const fail=r=>!r.checks?"基线":r.eligible?"通过":Object.keys(r.checks).filter(k=>!r.checks[k]).map(k=>criteria[k]).join("、");
+ html+=panel("把同一组门槛用到不同来源",grid(["方法","外部航空器","外部非目标","连续录音检出","手机相邻两窗","未过的条件"],rows.map(r=>[r.method,ratio(r.external.tp,a.tp+a.fn),ratio(r.external.fp,a.fp+a.tn),ratio(r.stream.tp,r.stream.tp+r.stream.fn),ratio(r.phone.adjacent,r.phone.n),fail(r)]))+
+ paragraph("预先指定 C 为主要对照。外部非目标触发须至少减半，三项检出率相比 A 各自下降不超过 5 个百分点。手机录音只有正例。"));
+ if(s.held){
+   const h=s.held,part=h.holdout;
+   html+=panel("换一批上传者，单独校准门槛",paragraph("追加试验使用同一资料库的开发划分。只在 "+h.calibration.groups+" 名上传者的 "+h.calibration.n+" 段里选门槛，在另 "+part.groups+" 名上传者的 "+part.n+" 段里检验。A 不变，其他方法以校准集至少 85% 召回为目标。")+
+     grid(["方法","新门槛","原命中","调整后命中","原非目标","调整后非目标","澳洲误报","未过的条件"],rows.map(r=>{
+       const res=h.results[r.method];
+       return [r.method,res.threshold.toPrecision(3),res.fixed.tp,ratio(res.adjusted.tp,part.positive),res.fixed.fp,ratio(res.adjusted.fp,part.n-part.positive),res.stream.fp,fail(res)]
+     }))+paragraph("额外要求澳洲连续录音的误报不超过基线两倍。这是看过首次结果后的研究，不覆盖原始测试，也没有改变默认方法。"));
+ }
+ html+=panel("原筛查器最容易混淆哪些声音？",paragraph("以下为 ESC-50 的部分主类别。完整数据共有 2,000 个五秒片段，来自 "+s.sources+" 个原始录音编号。主类别没有列出背景中所有声源。")+
+ plot(s.examples.map((v,i)=>bar(v.label,v.positive,v.n,i<2?"var(--bar)":"var(--orange)"))));
+ return html;
+}
+function attribution(){
+ const s=data.close.paths,b=s.utc,phone=data.profiles;
+ const arms=[["power","原频谱 · 1 公里"],["carrier","自动主音 · 1 公里"],["ideal","理想描线 · 1 公里"],["carrier-fine","自动主音 · 500 米"],["ideal-fine","理想描线 · 500 米"]];
+ const synthetic=arms.map(([k,name])=>[name,b[k+"/"+emitter],s.control[k+"/"+emitter]]);
+ const choose='<select id="emitter" aria-label="模拟发声方法">'+[["dense","位置间隔 ≤ 10 毫秒"],["knots","只用原始航迹点"]].map(([v,label])=>'<option value="'+v+'" '+(v===emitter?"selected":"")+'>'+label+'</option>').join("")+'</select>';
+ const control=synthetic[2][1],regular=phone[0],fine=phone.find(r=>r.label==="主音 · 500 米搜索");
+ let html=panel("把正确音调直接交给程序，能找回录音点吗？",
+ paragraph("固定 14 组真实航迹与时钟，换成没有杂音的模拟过飞。要求两架飞机都选对，同时首选距参考点不超过 1 公里。")+
+ '<div id="synthetic">'+plot(synthetic.map(([name,r],i)=>bar(name,r.joint,r.n,i>2?"var(--bar)":"var(--blue)")))+'</div>'+
+ paragraph("即便直接给出理想频率曲线，常规搜索第一轮就丢了 "+(control.n-control.kept[0])+" 组正确飞机组合。细网格搜索还保留更多候选，细化时允许在边界重试。以上结果只代表模拟条件。")+
+ '<details class="detail"><summary>看每轮还剩多少组正确飞机，以及错时会不会误放</summary>'+
+ grid(["模拟方法","粗筛","细化一次","细化两次","位置和两机都对","错时误放"],synthetic.map(([name,r,wrong])=>[name,...r.kept,ratio(r.joint,r.n),ratio(wrong.accepted,wrong.n)]))+
+ paragraph("三列保留数只要求正确飞机组合仍在候选中。理想描线由发声器直接给出，未提供飞机编号和位置。各组对照重用同一批航迹。")+'</details>',choose);
+ html+=panel("换回真实声音，结论变了吗？",
+ '<div class="twins"><div><h3>近飞站点 · 只核对位置</h3>'+plot([["原频谱",b["power/original"]],["主音细网格",b["carrier-fine/original"]]].map(([name,r])=>bar(name,r.near,r.n,"var(--blue)")))+'</div><div><h3>手机实录 · 两架飞机和位置</h3>'+plot([["原频谱",regular],["主音细网格",fine]].map(([name,r])=>bar(name,r.assigned,r.n,"var(--blue)")))+'</div></div>'+
+ paragraph("近飞实录保留全部 16 个站点，其中 14 站有合适的轨迹能做上面的模拟。真实环境可能同时有多种声源，附近航迹未必对应录下的声音。手机只有两个地点。"));
+ return html;
+}
+function endpoints(){
+ const tests=data.close.endpoints;
+ const examples=[["knots","纯模拟 · 原始航迹点"],["dense","纯模拟 · 密集位置采样"],["minus5","模拟加背景 · −5 dB"],["minus15","模拟加背景 · −15 dB"],["mix","实录加模拟 · −15 dB"],["drift","变频模拟 · −15 dB"],["phase","仅打乱相位"],["original","近飞原声"],["phone-v1","手机 · 原频谱"],["phone-carrier-fine","手机 · 主音细网格"]];
+ const hz='<select id="tolerance" aria-label="首尾容差">'+["1","2","4"].map(v=>'<option value="'+v+'" '+(v===tolerance?"selected":"")+'>±'+v+' Hz'+(v==="2"?" · 主条件":"")+'</option>').join("")+'</select>';
+ const compare=(g,f)=>g.legacy[f]+" → "+g[tolerance][f];
+ return panel("把开头和结尾分开检查，能拦住多少错配？",
+ paragraph("箭头左边是原规则，右边再要求开头和结尾各有至少六成帧对得上预测音调。它只复核第一名，不能找回已经漏掉的答案。")+
+ '<div id="gates">'+grid(["条件","组数","首选命中","答对且通过","答错却通过","错时误放"],examples.map(([key,title])=>{
+   const r=tests.utc[key],control=tests.control[key];
+   return [title,r.n,key==="phase"?"无目标":ratio(r.hit,key.startsWith("phone-")?data.real[0].n:r.n),compare(r.gates,"correct"),compare(r.gates,"wrong"),compare(control.gates,"wrong")]
+ }))+'</div>'+
+ paragraph("除手机原频谱外均用主音细网格。模拟和手机要求两架飞机及 1 公里位置均正确，近飞原声仅查位置。手机 20 组中有 1 组异址，位置分母为 19，误放检查保留 20 组。错时为整体偏移一小时。该条件是在观察到错配后设计的，尚未通过独立验证。"),hz);
+}
+function reasons(){
+ const baseline=data.calibration[0],stages=baseline.stages.real;
+ const chain=[["航迹和地点可对照",stages.n],["粗筛后保留两架真机",stages.survive[0]],["第一轮细化后",stages.survive[1]],["第二轮细化后",stages.survive[2]],["两机与位置都正确",stages.joint],["答对且通过全部复核",stages.accepted]];
+ const pairs=data.close.paired.rows;
+ const column=(v)=>v.joint==null?"无身份标签":ratio(v.joint,v.n);
+ let html=attribution()+endpoints();
+ html+=panel("换掉声音，定位能答对多少？",paragraph("固定 14 个近飞站的地点、时刻、候选库和检索范围。合成声按已知轨迹生成，只有两架飞机都配对且第一名在 1 公里内才算联合命中。")+
+ grid(["相同航迹与时钟","原法 · 位置","原法 · 联合","连续主音 · 位置","连续主音 · 联合","错时误放 · 两法"],pairs.map(r=>[r.label,ratio(r.base.near,r.base.n),column(r.base),ratio(r.carrier.near,r.carrier.n),column(r.carrier),r.base.wrong_clock+"、"+r.carrier.wrong_clock]))+
+ paragraph("纯合成音去掉了真实背景。相位打乱保留整窗功率谱。改变转速时保持声速不变。原声的实际飞机身份未知，位置命中也不能验证两架是否配对。"));
+ html+=panel("手机实录的正确答案在哪里丢失？",
+ plot(chain.map(([name,x],i)=>bar(name,x,stages.n,i===5?"var(--orange)":"var(--accent)")))+
+ paragraph("只看同一地点且两条航迹都在库的录音。保留表示待细查的候选中仍有两架正确的飞机，地点可能偏离。每轮按训练分选取起点，先丢掉的组合无法靠末轮细网格找回。"));
+ html+=panel("换算法能解决多少？",grid(["同批手机原声","同址组","1 公里","两机也正确","内部通过","错时误放"],data.profiles.map(r=>[r.label,r.n,r.hit,r.assigned,ratio(r.accepted,r.total),ratio(r.wrong,r.total)]))+
+ paragraph("这张表保留缺航迹的同址组。每个版本比较相同的原声与错时任务。发布方描线使用额外的频率数据。多个方法重用同一批题，属于开发期比较。"));
+ html+=panel("把明确的飞机声加回真实公园录音",paragraph("在同一批 12 组公园录音、24 段声音里，用附近的真实轨迹合成可核对的飞机声。原环境声是否已有飞机并不确定。只有合成音这一行完全去掉了原声。")+
+ grid(["输入声音","已知地点与航迹","全美第一名","两机也正确","内部通过","错时误放"],data.mixture[0].details.map(r=>[r.label,ratio(r.supported,2*r.n),ratio(r.near,r.n),r.joint??"无标签",r.accepted,r.wrong]))+
+ paragraph("已知地点与航迹按单段检查声音。全美第一名要求位置在 1 公里内，按两段一组计算。原声和相位打乱都没有已知声源身份。相同分贝表示按整段均方能量比混合。"));
+ html+=panel("同一批公园试题，改用连续主音打分",grid(["评分方法","只有合成音","混入 −5 dB","混入 −15 dB","转速变化","原声命中"],data.mixture.map(m=>[m.label,...[1,2,3,5].map(i=>ratio(m.details[i].joint,m.details[i].n)),ratio(m.details[0].near,m.details[0].n)]))+
+ paragraph("前四列要求两架飞机与位置都正确，最后一列仅核对位置。合成器基于位置变化，位置模型在这些试验上有先天优势。实录结果更能反映实际表现。"));
+ html+=panel("事先把搜索起点缩到 20 公里见方",grid(["方法","初筛范围","纯合成","−5 dB","−15 dB","−30 dB","转速变化","实录命中"],data.area.map(a=>[a.label,a.area,...["clean","minus5","minus15","minus30","drift","real"].map(k=>ratio(a[k],12))]))+
+ paragraph("在 12 个公园的同一批录音上验证。区域中心作了随机偏移，只限制第一轮网格。合成列同时要求选对两条航迹并进入 1 公里，实录只能检查距离。缩小范围属于额外提示，分开报告。"));
+ return html;
+}
+function calibration(){
+ const block=data.calibration[variant],list=block.details;
+ const steps=grid(["同一批可对照录音","保留两机 · 初筛","细化一","细化二","遇到并列最高分"],["real","clean","drift"].map((k,j)=>[["实录","理想音","转速变化"][j],...block.stages[k].survive,block.stages[k].any_tie]));
+ const select='<select aria-label="更换评分" id="method">'+data.calibration.map((r,i)=>'<option value="'+i+'" '+(i===variant?"selected":"")+'>'+r.label+'</option>').join("")+'</select>';
+ return panel("相同航迹、相同时钟，只替换声音",paragraph("下图限定为两架真实航班都有可用航迹的 "+list[0].pairs+" 组。想同时答对，需要两个航班都匹配，且第一名离参考点不超过 1 公里。")+
+ plot(list.map((r,i)=>bar(r.label,r.joint,r.pairs,i===0?"var(--accent)":i>=6?"var(--orange)":"var(--blue)")))+
+ paragraph("理想音由实测轨迹独立合成。噪声对照保留原声的整段功率谱，再打乱相位。负分贝越低，加入的飞机信号越弱。转速变化组还把声速由 340 改为 343 m/s。"),select)+
+ panel("正确飞机是否留在候选里？",steps+paragraph("三轮均统计两架飞机都保留的组数。并列只统计任一轮筛选前多个位置共同最高分的组，一组最多算一次。"))+
+ panel("已知正确答案时，能在录音里找到信号吗？",paragraph("这里给定真实航迹和地点，在录音中间拟合，只检查没有参与拟合的首尾。它衡量声学一致性，无法直接代表定位能力。")+
+ grid(["声音","首尾支持 / 段","地点命中 / 组","航班与地点","内部通过"],list.map(r=>[r.label,ratio(r.at_reference,r.clips),ratio(r.within_1km,r.pairs),ratio(r.joint,r.pairs),r.accepted]))+
+ paragraph("每段分别打乱 5 次相位，在真实航迹上有 "+block.null+" / "+block.null_n+" 次通过。重复对照共享原录音，不能当成独立样本。"));
+}
+function transmission(){
+ let html=panel("真实手机原声上的干扰模拟",plot(data.noise.map(r=>bar(r.label,r.hit,r.n)))+
+ paragraph("每条横线都来自相同的实录。仅对原声做一次扰动，检查两架航班和 1 公里位置是否同时答对。没有把模拟压缩当作另一台手机的实测。"));
+ html+=panel("缩短录音后的联合命中",plot(data.cuts.map(r=>bar(r.label,r.assigned,r.n)))+
+ paragraph("每段都取原文件中间的指定秒数，不保证切到飞机经过的关键部分。这里测的是这一种裁法。")+
+ grid(["不含目标信号","组数","两段均通过局部检查","最终误放"],data.negatives.map(r=>[r.label,r.n,r.supported_both,r.wrong_pass])));
+ html+=panel("直播时间有偏差时",grid(["模拟时钟","同址组","1 公里","两机也正确","内部通过"],data.clock.map(r=>[r.label,r.same,r.within_1km,r.both_and_within_1km,ratio(r.passed,r.n)]))+
+ paragraph("共同延迟测试中，时间误差在 2 秒内且同时找对两架飞机和 1 公里位置的有 "+ratio(data.clock[0].joint_1km_2s,data.clock[0].same)+" 组。波形是真实录音，延迟是人为设定的。第二段发生额外 12 秒跳变时，共同延迟假设失效。"));
+ return html+mediaPanel();
+}
+function reference(){
+ const count=k=>data.ref.reduce((s,r)=>s+r[k],0),n=count("cases");
+ return coveragePanel()+panel("芝加哥复测 · 事后在参考点核查",paragraph("每台设备每天自动挑两段。判分后才使用参考点，检查两段里能否分配不同飞机。")+
+ plot([["全部站点日","cases"],["两段均有可用航迹","geometric"],["两段斜距均 ≤ 6 公里","near6"],["两段斜距均 ≤ 3 公里","near"]].map(([s,k])=>bar(s,count(k),n)))+
+ grid(["时段","组数","两段有航迹","两段 ≤ 6 km","两段有声学支持","错时也有支持"],data.ref.map(r=>[r.label,r.cases,r.geometric,r.near6,r.support,r.wrong]))+
+ paragraph("斜距是飞机与设备的空间直线距离，取落在音频时间里的 1 秒采样点。资格还受到航迹长度、速度和模型范围限制。近处有飞机不保证能听见。"))+
+ panel("其他实录的参考点核验",grid(["录音","组数","两段有航迹","两段 ≤ 3 km","两段 ≤ 6 km","声学支持","错时也有支持"],data.audits.map(r=>[r.label,r.n,r.geometric,r.near_3km,r.near_6km,r.any_supported,r.wrong]))+
+ paragraph("只有在参考点存在两条不同、符合条件的航迹，而且两段都能预测留出的声音，才计入声学支持。实际发声的飞机身份仍未知。"))+
+ panel("把六天的高分片段合起来",plot(data.stations.map(r=>bar(r.n+" 段联合",r.hits,r.total)))+
+ paragraph("按同一台设备重新组合，横线表示全国第一名距参考点 1 公里内的站点数。这里的分母改为设备数。"));
+}
+let pairTask="single",positionWeight=60,limitM=500;
+const twoNames=["dopgeo","dopplerprint"];
+const dual=(group,key)=>plot(twoNames.map((name,i)=>bar(name,group[name][key],group[name].n,i?"var(--blue)":"var(--bar)")));
+function paired(){
+ const d=data.matched,selected=d[pairTask],u=selected.utc,c=selected.control,n=selected.n;
+ const single=pairTask==="single",field=pairTask==="field";
+ const tasks={single:"单段手机录音",phone:"两段手机拼接",field:"野外连续录音"};
+ const choose='<div class="choice" id="task">'+Object.entries(tasks).map(([id,text])=>'<button data-source="'+id+'" aria-pressed="'+(pairTask===id)+'">'+text+'</button>').join("")+'</div>';
+ const noteA=single?"同一批 40 段手机原声，来自两个已研究过的地点。给两边相同的开头时间（±2 秒）和半径 4 公里的区域，圆心离答案 1.5 公里。不给飞机编号和过飞标线。":
+ field?"10 个新的公开站点。每站保留 20 分钟连续实录，按有两架飞机靠近的条件筛选，未确认实际发声者。搜索只给时间（±2 秒），没有区域提示。":
+ "10 份受控文件。每份用同一天、同一地点的两段真实过飞声，中间按原间隔填入静音。搜索只给开始时间（±2 秒），没有区域提示。";
+ const thresholds=[100,250,500,1000],m=single?limitM:1000;
+ const radius=single?'<select id="cutoff" aria-label="位置判定距离">'+thresholds.map(x=>'<option value="'+x+'" '+(x===m?"selected":"")+'>'+x+' 米内</option>').join("")+'</select>':"1 公里内";
+ const scoreKey="within_"+m+"m";
+ let html=panel("同一份声音，两套工具",paragraph(noteA)+
+ '<div id="headToHead">'+split('<h3>第一候选在 '+radius+'</h3>'+dual(u,scoreKey),
+ '<h3>'+(single?"唯一匹配正确的飞机":"内部通过且在 1 公里内")+'</h3>'+dual(u,single?"correct_tracks":"accepted_hit"))+'</div>'+
+ paragraph("分母含全部 "+n+" 份输入，包括没有给出位置的情况。第一候选来自各自的诊断输出，未必通过复核。"),choose);
+ if(single){
+  const v=selected.paired;
+  html+=note("500 米内",v.both+" 段都对，"+v.dopgeo+" 段仅 dopgeo 对，"+v.dopplerprint+" 段仅 dopplerprint 对，"+v.neither+" 段都没命中。这里固定使用试验前确定的 500 米标准。");
+  html+=panel("自行调整两项得分的比重",
+  '<div class="mix"><label for="weight">位置命中占 <b id="positionWeight"></b></label><input type="range" id="weight" min="0" max="100" step="5" value="'+positionWeight+'"><span>认对飞机占 <b id="trackWeight"></b></span></div><div id="weighted"></div>'+
+  paragraph("将 500 米内的比例和唯一认对飞机的比例加权，满分 100。默认权重是看过结果后选的示例，只比较这 40 段上的表现。分数不能代表产品成熟度或下一次成功概率。"));
+ }else{
+  const reason=field?"两个工具都未在 1 公里内命中。dopplerprint 有一次把错误地点标为找到。":"dopgeo 有 "+u.dopgeo.within_250m+" 份的第一候选在 250 米内，但没有一份通过全部内部检查。";
+  html+=note(field?"连续实录":"受控拼接",reason+"两者的内部检查条件不同，需另看误放和未出结果。");
+ }
+ const metrics=[["检出疑似事件的文件","detected"],["至少两个疑似事件","at_least_two"],["有位置供判分","positioned"],
+ ["第一候选 ≤ 100 米","within_100m"],["第一候选 ≤ 250 米","within_250m"],["第一候选 ≤ 500 米","within_500m"],["第一候选 ≤ 1 公里","within_1000m"]];
+ if(!field)metrics.push(["匹配所需的全部飞机且无多报","correct_tracks"],["匹配无误且地点命中","correct_and_close"]);
+ metrics.push(["给定时间下通过内部检查","passed"],["通过但超出规定距离","wrong_pass"]);
+ const rows=metrics.map(([label,k])=>[label,...twoNames.map(name=>ratio(u[name][k],n))]);
+ rows.push(["已给位置的误差中位数",...twoNames.map(name=>u[name].median_m==null?"未给位置":Math.round(u[name].median_m).toLocaleString("zh-CN")+" 米")]);
+ rows.push(["错开一小时仍通过",...twoNames.map(name=>ratio(c[name].wrong_pass,n))]);
+ html+=panel("哪些环节出现差异？",'<div id="pairedTable">'+grid(["检验项",...twoNames],rows)+'</div>'+
+ paragraph("这里的规定距离是"+(single?" 500 米。dopgeo 单段只作诊断，按设计不允许确认地点，所以零误放不能解释成判别能力更强。":" 1 公里。双方根据各自程序的状态统计通过。没给位置的文件留在分母内，误差中位数只能看有候选的子集。"))+
+ (single?paragraph("dopgeo 的另一种连续主音方案在 500 米内命中 "+u["carrier-path"].within_500m+" / "+n+"，因而未替换默认频谱方案。"):
+ paragraph("追加对照中，给 dopplerprint 使用其全美地形选项，有 "+selected.height.utc.positioned+" 份返回位置，"+selected.height.utc.within_1000m+" 份在 1 公里内。")));
+ if(single){
+  const ref=d.original;
+  html+=panel("为什么与对方自述的成绩不同？",
+    grid(["dopplerprint 使用条件","500 米内","100 米内","有位置"],[["复现原评测，提供事件",ref.oracle],["同版改为自动检出",ref.discovered],["上方同题条件，自动检出",u.dopplerprint]].map(([label,r])=>[label,r.within_500m,r.within_100m,r.returned??r.positioned]))+
+    paragraph("三行用同一批 40 份波形。前两行沿用第一版评测设置，第三行采用新版时刻与参考点，区域、气象设置和判分口径也有变化。只比较前两行才能观察去掉事件信息的影响。"));
+ }
+ return html+queryPanel();
+}
+function renderWeight(){
+ const u=data.matched.single.utc;
+ $("positionWeight").textContent=positionWeight+"%";$("trackWeight").textContent=(100-positionWeight)+"%";
+ $("weighted").innerHTML=plot(twoNames.map((name,i)=>{
+    const v=u[name],s=(positionWeight*v.within_500m+(100-positionWeight)*v.correct_tracks)/v.n;
+    return bar(name,s,100,i?"var(--blue)":"var(--bar)",s.toFixed(1)+" 分");
+ }));
+}
+function queryPanel(){
+ const t=data.matched.performance,a=t.single18,b=t.external;
+ return panel("相同 L4，索引就绪后的单段查询",plot(
+   [["dopgeo 旧入口",a.before.median],["只更换索引",t.packed],["dopgeo 新入口",a.after.median],["dopplerprint",b.median_s]].map(([name,v],i)=>bar(name,v,a.before.median,i===3?"var(--blue)":"var(--bar)",v.toFixed(2)+" 秒")))+
+  paragraph("同一日的 18 段，两边都返回了位置。计时包含解码，新入口还写出频谱报告。建索引和预热另计。更换索引与重构入口后的 18 条预测均与原结果相同。")+
+  paragraph("原先两套工具交替运行，新入口随后独立重放。只能比较这批任务的耗时，不能据此判断 Python 和 Rust 哪种语言更快。"));
+}
+function performancePanel(){
+ const t=data.matched.performance,build=data.matched.index,a=t.single80,phone=t.phone20,scan=t.scan_phone;
+ const labels={us50:"dopgeo · 美国低空 · 1",world:"dopgeo · 全球 · 1",world_z6:"dopgeo · 全球 · 6",dopplerprint:"dopplerprint · 全球 · 6"};
+ return panel("正式入口逐条重放",
+   grid(["相同输入","查询数","改前总秒数","改后总秒数","结果相同"],[["A100 · 单段与错时",a],["L4 · 受控拼接与错时",phone],["A100 · 连续声景与错时",t.field20]].map(([s,x])=>[s,x.n,x.before.total.toFixed(1),x.after.total.toFixed(1),ratio(x.n,x.n)]))+
+   paragraph("80 次单段查询在同一台 A100 上分别串行计时。拼接组原计时穿插了对方的任务，后来单独重放。野外声景旧记录有并发，逐次用时之和不等于整批等待时间。120 次一致只说明重构保留了结果，不能说明全部定位正确。")+
+   paragraph("另在同批 "+scan.n+" 份长录音上交替对比单进程与 "+scan.workers+" 进程并行选段（含启动进程和写报告），总耗时由 "+scan.serial.toFixed(1)+" 秒降至 "+scan.parallel.toFixed(1)+" 秒，"+ratio(scan.n,scan.n)+" 份输出摘要完全一致。"))+
+   panel("同样 4 天的原始航迹，建库要多久？",
+   grid(["范围与压缩等级","轨迹点（百万）","索引 GB","秒"],Object.entries(labels).map(([k,label])=>{const r=build.totals[k];return [label,(r.points/1e6).toFixed(1),(r.size/1e9).toFixed(2),r.seconds.toFixed(1)]}))+
+   paragraph("同一台 CPU 机器，每次 7 个工作进程，按天轮换顺序。两边建的表不完全相同。全球范围和高压缩分别增加了本项目的工作量。这里采用旧索引布局。")+
+   paragraph("另在 L4 上用相同的 3 天美国低空数据，新布局直接建库需 "+build.direct_s.toFixed(1)+" 秒，旧布局 "+build.old_s.toFixed(1)+" 秒。新旧索引分别占 "+(build.direct_bytes/1e9).toFixed(2)+" 和 "+(build.old_bytes/1e9).toFixed(2)+" GB。短录音反复查询时更容易回收这笔一次性开销。"));
+}
+function cohortsPanel(){
+ const d=data.cohorts,groups=Object.entries(d.groups),labels={quartets:"首批",props:"追加螺旋桨",jets:"追加喷气机"};
+ return panel("换一批录音，四段一起搜仍有用吗？",
+  '<div id="newGroups">'+grid(["独立站点组","站点","最强两段","最强三段","全部四段","附近有航迹","近飞且首尾支持"],groups.map(([k,g])=>[labels[k],g.n,...["strongest_two","strongest_three","all"].map(m=>ratio(g.hits[m],g.n)),ratio(g.near,g.n*4),ratio(g.supported,g.n*4)]))+'</div>'+
+  paragraph("前三项是第一名落在 1 公里内的站点数。最后两项按单段计，用真实参考点事后检查 3 公里内航迹和声音。机型指附近经过的飞机，不能保证它就是录到的声源。")+
+  paragraph("首批 12 站把共同时间差放宽到前后 30 秒，四段全用命中 "+d.clock.within_1km+" 站，"+d.clock.ambiguous+" 站时间证据不唯一。没有真实钟差标注。"))+
+  panel("在正确地点附近重新打分，为什么仍会错？",
+   grid(["数据","第一名命中","局部无可行组合","附近分数未胜出","附近分数更高"],[["手机四段补查后",d.phone],...groups.map(([k,g])=>[labels[k],g.diagnosis])].map(([label,r])=>[label,ratio(r.hit,r.n),r.no_assignment,r.local_not_higher,r.local_wins]))+
+   paragraph("只用于诊断。给出参考地点后，在周边 1 公里内以 50 米网格复查。附近分数未胜出，说明即使搜索到了这个区域，当前打分也未必会把它排到最前。"));
+}
+function times(){
+ const cap=Math.max(...data.speed.map(r=>r.elapsed));
+ let html=panel("同一批 104 个检索任务",plot(data.speed.map(r=>bar(r.label,r.elapsed,cap,"var(--blue)",r.elapsed.toFixed(1)+" 秒")))+
+ grid(["设备与并发","准备","传输","解包","检索与合并","整批用时"],data.speed.map(r=>[r.label,...["stage","relay","unpack","dispatch"].map(k=>r.stages[k].toFixed(1)),r.elapsed.toFixed(1)]))+
+ paragraph("以秒为单位。起点是机器已启动、全日航迹和选段已备好。包含按时段整理、传输、解包、校验、检索和合并，不含原始数据下载、全日建库和最终判分。单次观测，网速与缓存会影响结果。"));
+ html+=note("多机的取舍","这批任务的四种配置得到一致的科学结果。多机可缩短已备好数据时的检索时间，但额外传输可能抵消收益。");
+ const nodes=data.network.nodes,device=r=>r.gpu?r.gpu.replace("NVIDIA ",""):r.cores+" 核 CPU · "+r.ram_gib+" GiB";
+ html+=panel("机器分工与实测吞吐",grid(["实例","下行 Mbps","上行 Mbps","CPU 均值","GPU 中位数","峰值显存 GiB","峰值内存 GiB"],nodes.map(r=>{
+   const v=r.interval;return [device(r),r.download_mbps,r.upload_mbps,v.mean_cpu_pct+"%",r.gpu?v.median_gpu_pct+"%":"—",r.gpu?v.max_vram_gib:"—",v.max_ram_gib]
+ }))+paragraph("网速使用独立测速中位数。其余读数来自 2026-12-13 12:57–13:01 UTC 的并行检索，和上方 104 个任务的计时分开采集。显存是放数据的空间，GPU 使用率反映设备有计算工作的时间占比。")+
+ grid(["较长观察期","时长","GPU 至少 80% 的样本","峰值显存 / 容量","接收峰值 Mbps"],nodes.map(r=>[device(r),(r.history.duration_s/3600).toFixed(1)+" 小时",r.gpu?r.history.gpu_at_least_80_pct+"%":"—",r.gpu?r.history.max_vram_gib+" / "+r.vram_gib:"—",r.history.peak_receive_mbps.toFixed(1)]))+
+ paragraph("各机从各自开始采集至本次统计截点，包含解码、下载和等待。短时接收峰值可能来自数据中心内的传输，不能当作长期测速。"));
+ return html+queryPanel()+performancePanel();
+}
+function show(){
+ document.querySelector(".tabs").innerHTML=tabs.map((t,i)=>'<button data-tab="'+i+'" data-page="'+anchors[i]+'" aria-pressed="'+(i===active)+'">'+t+'</button>').join("");
+ $("content").innerHTML=[evidence,field,nearPasses,sound,reasons,calibration,transmission,reference,times,paired][active]();
+ if($("weight")){
+   renderWeight();
+   $("weight").oninput=e=>{positionWeight=Number(e.target.value);renderWeight()};
+   $("cutoff").onchange=e=>{limitM=Number(e.target.value);show();$("cutoff").focus()};
+ }
+ if($("emitter"))$("emitter").onchange=e=>{emitter=e.target.value;show();$("emitter").focus()};
+ if($("tolerance"))$("tolerance").onchange=e=>{tolerance=e.target.value;show();$("tolerance").focus()};
+ if($("survey"))$("survey").onchange=e=>{sample=e.target.value;show();$("survey").focus()};
+ if($("movement"))$("movement").onchange=e=>{movement=e.target.value;show();$("movement").focus()};
+ if($("method"))$("method").onchange=e=>{variant=Number(e.target.value);show();$("method").focus()};
+}
+document.addEventListener("click",e=>{
+ const button=e.target.closest("button");
+ if(!button)return;
+ if(button.dataset.tab!=null){active=Number(button.dataset.tab);location.hash=anchors[active];show();document.querySelector('[data-tab="'+active+'"]').focus()}
+ if(button.dataset.source!=null){pairTask=button.dataset.source;show();document.querySelector('[data-source="'+pairTask+'"]').focus()}
+ if(button.dataset.key!=null){mode=button.dataset.key;show();document.querySelector('[data-key="'+mode+'"]').focus()}
+});
+$("csv").onclick=()=>{
+ const fields=Object.keys(data.real[0]);
+ const quote=v=>'"'+String(v??"").replaceAll('"','""')+'"';
+ const csv=[fields.join(","),...data.real.map(r=>fields.map(k=>quote(r[k])).join(","))].join("\r\n");
+ const url=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));
+ const link=document.createElement("a");link.href=url;link.download="dopgeo-field.csv";link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+window.addEventListener("hashchange",()=>{
+ const next=Math.max(anchors.indexOf(location.hash.slice(1)),0);
+ if(next!==active){active=next;show()}
+});
+$("print").onclick=()=>window.print();
+show();
+</script></html>

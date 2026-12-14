@@ -1,0 +1,34 @@
+name: 研究提案或复现差异
+description: 明确数据来源、评测条件和可证伪的预期
+title: "[研究] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        仅填写可公开的协议或匿名统计。请勿发布私有位置、音频、候选排名或凭证。
+  - type: textarea
+    id: question
+    attributes:
+      label: 希望检验什么
+      description: 说明当前基线、拟修改的一个因素，以及怎样的结果会改变结论。
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: 样本与输入条件
+      description: 写明来源、许可、独立录音数、站点数、切段方式、时钟精度、区域提示和是否参与调参。
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: 对照与判分
+      description: 分开列出未出候选、位置命中、航班归属、复核和错时误放。性能实验注明是否包含准备、传输与合并。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 复现差异或已有证据
+      description: 如已有结果，请附提交号、环境、命令和匿名汇总。标明哪些发现属于事后诊断。

@@ -1,0 +1,249 @@
+{
+  "model_sha256": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+  "positive_files": 40,
+  "middle": 36,
+  "adjacent": 39,
+  "any_window": 39,
+  "rows": [
+    {
+      "windows": 8,
+      "positive": 5,
+      "middle": false,
+      "adjacent": true
+    },
+    {
+      "windows": 8,
+      "positive": 5,
+      "middle": false,
+      "adjacent": true
+    },
+    {
+      "windows": 9,
+      "positive": 0,
+      "middle": false,
+      "adjacent": false
+    },
+    {
+      "windows": 11,
+      "positive": 11,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 12,
+      "positive": 12,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 9,
+      "positive": 9,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 9,
+      "positive": 9,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 21,
+      "positive": 21,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 19,
+      "positive": 19,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 17,
+      "positive": 17,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 20,
+      "positive": 20,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 15,
+      "positive": 14,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 12,
+      "positive": 12,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 15,
+      "positive": 15,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 21,
+      "positive": 16,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 25,
+      "positive": 17,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 9,
+      "positive": 4,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 14,
+      "positive": 7,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 12,
+      "positive": 12,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 28,
+      "positive": 18,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 18,
+      "positive": 17,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 20,
+      "positive": 7,
+      "middle": false,
+      "adjacent": true
+    },
+    {
+      "windows": 30,
+      "positive": 27,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 36,
+      "positive": 24,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 22,
+      "positive": 11,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 16,
+      "positive": 12,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 26,
+      "positive": 15,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 19,
+      "positive": 12,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 13,
+      "positive": 13,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 13,
+      "positive": 9,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 18,
+      "positive": 18,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 15,
+      "positive": 12,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 14,
+      "positive": 7,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 15,
+      "positive": 12,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 29,
+      "positive": 13,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 23,
+      "positive": 10,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 27,
+      "positive": 23,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 22,
+      "positive": 17,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 12,
+      "positive": 10,
+      "middle": true,
+      "adjacent": true
+    },
+    {
+      "windows": 18,
+      "positive": 13,
+      "middle": true,
+      "adjacent": true
+    }
+  ]
+}

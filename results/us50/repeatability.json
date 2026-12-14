@@ -1,0 +1,302 @@
+{
+  "prediction_sha256": "72ec63fc95cce181c5946ce38dd8da6d390f746e52e06753bc30e850267e231c",
+  "utc": {
+    "summary": {
+      "total": 10,
+      "same": 9,
+      "unique": 5,
+      "ambiguous": 0,
+      "mixed_unique": 0,
+      "within_1km": 5
+    },
+    "rows": [
+      {
+        "pairs": [
+          1,
+          2
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": false,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          3,
+          4
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          5,
+          6
+        ],
+        "overlaps": 1,
+        "ambiguous": false,
+        "ranks": [
+          1,
+          7
+        ],
+        "distance_m": 862.4423890685089,
+        "same_site": true,
+        "error_m": 609.1106462295426,
+        "unique": true
+      },
+      {
+        "pairs": [
+          7,
+          8
+        ],
+        "overlaps": 1,
+        "ambiguous": false,
+        "ranks": [
+          1,
+          1
+        ],
+        "distance_m": 26.133901008691392,
+        "same_site": true,
+        "error_m": 87.04745598061253,
+        "unique": true
+      },
+      {
+        "pairs": [
+          9,
+          10
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          11,
+          12
+        ],
+        "overlaps": 1,
+        "ambiguous": false,
+        "ranks": [
+          1,
+          1
+        ],
+        "distance_m": 63.24562216507436,
+        "same_site": true,
+        "error_m": 27.23968231395621,
+        "unique": true
+      },
+      {
+        "pairs": [
+          13,
+          14
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          15,
+          16
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          17,
+          18
+        ],
+        "overlaps": 2,
+        "ambiguous": false,
+        "ranks": [
+          1,
+          1
+        ],
+        "distance_m": 284.43791297078326,
+        "same_site": true,
+        "error_m": 186.50921975223378,
+        "unique": true
+      },
+      {
+        "pairs": [
+          19,
+          20
+        ],
+        "overlaps": 1,
+        "ambiguous": false,
+        "ranks": [
+          1,
+          1
+        ],
+        "distance_m": 45.65376685490523,
+        "same_site": true,
+        "error_m": 77.37969628711922,
+        "unique": true
+      }
+    ]
+  },
+  "control": {
+    "summary": {
+      "total": 10,
+      "same": 9,
+      "unique": 0,
+      "ambiguous": 0,
+      "mixed_unique": 0,
+      "within_1km": 0
+    },
+    "rows": [
+      {
+        "pairs": [
+          1,
+          2
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": false,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          3,
+          4
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          5,
+          6
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          7,
+          8
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          9,
+          10
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          11,
+          12
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          13,
+          14
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          15,
+          16
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          17,
+          18
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      },
+      {
+        "pairs": [
+          19,
+          20
+        ],
+        "overlaps": 0,
+        "ambiguous": false,
+        "ranks": null,
+        "distance_m": null,
+        "same_site": true,
+        "error_m": null,
+        "unique": false
+      }
+    ]
+  }
+}

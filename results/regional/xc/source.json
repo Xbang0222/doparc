@@ -1,0 +1,159 @@
+{
+  "credits": "xeno-canto · CC BY-NC-SA 4.0 · see window credits · decoded and excerpted in mono at 8 kHz",
+  "extra": {
+    "additional": [
+      5
+    ],
+    "conditional": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "detector_sha256": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+    "index_revision": "9dacbaaa8363a267dd5674429410fb4904f21b1c"
+  },
+  "inputs_sha256": "67205fb1c4d6281836b9a3cd422c7bf4f96e122b6025e25a8c631811497b8a85",
+  "windows": [
+    [
+      {
+        "consecutive": 0,
+        "credit": "Manuel Grosselet",
+        "detected": false,
+        "duration_s": 61.0985,
+        "name": "event_001",
+        "original_sha256": "d25ba744e73096ef155a32e2b0ecedff9c8638978b4547d24a73ebb0dbcb1676",
+        "peak": 0.3809720288240195,
+        "source": "XC1101344",
+        "start": 0,
+        "stop": 240000,
+        "waveform_sha256": "3fce7ac89a454a7ed197ab1b7d9709164ab27c7ea66958e54174b89dc03ad3f9"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Manuel Grosselet",
+        "detected": false,
+        "duration_s": 67.057625,
+        "name": "event_002",
+        "original_sha256": "f82190d364b856debab8b6efab267198755af99a50fb6303a4262c457cf09a41",
+        "peak": 0.0006191373952482364,
+        "source": "XC1101340",
+        "start": 100000,
+        "stop": 340000,
+        "waveform_sha256": "bd125ff1c740efb52227fd9413aa6af5ccf2b041b87e469782085f037b2b7256"
+      }
+    ],
+    [
+      {
+        "consecutive": 2,
+        "credit": "Paul Driver",
+        "detected": true,
+        "duration_s": 74.568,
+        "name": "event_003",
+        "original_sha256": "00cdaaa2cdd6e4e54921b7112c867fb799a902665603acaab7da00fab2eccf2f",
+        "peak": 0.9213445058092838,
+        "source": "XC1091187",
+        "start": 40000,
+        "stop": 280000,
+        "waveform_sha256": "92eb9fa840c413600529cba12b7c1870f572815bf4d51d4f6323e7a4368a394e"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Paul Driver",
+        "detected": false,
+        "duration_s": 57.096,
+        "name": "event_004",
+        "original_sha256": "d0adb8faa727f626cfb5a54e5c62155b5898241e7d93a762ce0c06276f11301f",
+        "peak": 0.0013013618408790502,
+        "source": "XC1091192",
+        "start": 100000,
+        "stop": 340000,
+        "waveform_sha256": "ab32611b68bda3e461a40283e792ce69cedcb5a2922914d8a01421e8641f8088"
+      }
+    ],
+    [
+      {
+        "consecutive": 0,
+        "credit": "Paul Driver",
+        "detected": false,
+        "duration_s": 53.232,
+        "name": "event_005",
+        "original_sha256": "da030323fec6cca633382bfc1d3fca95954f9f088d8250d1154de2f19fa5f769",
+        "peak": 0.13292558073236294,
+        "source": "XC1091193",
+        "start": 185856,
+        "stop": 425856,
+        "waveform_sha256": "4e8f2831325d49b80234d6476fe35f78dc20f256933a60fed8392bac832ff7ae"
+      },
+      {
+        "consecutive": 4,
+        "credit": "Paul Driver",
+        "detected": true,
+        "duration_s": 136.707375,
+        "name": "event_006",
+        "original_sha256": "bc46500e2a3d10ab9be06ae5cf286f218ea6594574d71fce4ee4b5f4025054d3",
+        "peak": 0.9833176372348618,
+        "source": "XC1091196",
+        "start": 853659,
+        "stop": 1093659,
+        "waveform_sha256": "a0f75f9250b84d2e3b58076e4c78eb445a8add4acec61e6e168441081f7778f9"
+      }
+    ],
+    [
+      {
+        "consecutive": 86,
+        "credit": "Ed Pandolfino",
+        "detected": true,
+        "duration_s": 434.775,
+        "name": "event_007",
+        "original_sha256": "d73a6653751b30f425ed60fc989c2efbc9659d6f7c087a20cc73973740133baf",
+        "peak": 0.999999999999994,
+        "source": "XC909296",
+        "start": 1600000,
+        "stop": 1840000,
+        "waveform_sha256": "b8609c3df8423bbba681abee3e3f9b3423373e01f7e4a3af764e703b529dcb42"
+      },
+      {
+        "consecutive": 31,
+        "credit": "Ed Pandolfino",
+        "detected": true,
+        "duration_s": 155.736,
+        "name": "event_008",
+        "original_sha256": "09a8828e0c7d84ee6ddf042bb84709399764be03a9714ee431e764809d9e1066",
+        "peak": 0.9999999988484494,
+        "source": "XC909299",
+        "start": 500000,
+        "stop": 740000,
+        "waveform_sha256": "7b966df7367464c800ba84d677ddb309e370631cfbedfd87feb28df6e809aa58"
+      }
+    ],
+    [
+      {
+        "consecutive": 0,
+        "credit": "Matt Longabaugh",
+        "detected": false,
+        "duration_s": 70.016,
+        "name": "event_009",
+        "original_sha256": "fb06e924f88783579e31c14b2cfa4a6f2ff1b7abd3a58558eceb381014496d52",
+        "peak": 7.650413732348461e-05,
+        "source": "XC1001222",
+        "start": 0,
+        "stop": 240000,
+        "waveform_sha256": "cf35f781c0082b0060832741058b3cf129613c707abab62cd773bb684bf91fb3"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Matt Longabaugh",
+        "detected": false,
+        "duration_s": 73.4005,
+        "name": "event_010",
+        "original_sha256": "75cb1b866ecae493ee5b40122b89e654a2ff28d09c0334722af010e862eb160c",
+        "peak": 4.1713416440932884e-05,
+        "source": "XC1001223",
+        "start": 220000,
+        "stop": 460000,
+        "waveform_sha256": "5e9614b335ed1b3148c28e62b6db73061da2b284fb2072ed400c69539b055753"
+      }
+    ]
+  ]
+}

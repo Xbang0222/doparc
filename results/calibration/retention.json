@@ -1,0 +1,1939 @@
+{
+  "schema": "dopgeo.retention/1",
+  "replay_identical": true,
+  "inputs": {
+    "initial": "b7e92b080521b745b1c72451d275104af2bd7d2556534ef9a28061824efe0310",
+    "brightness": "acf63574fc248ca84fcac214daba92b5711979010fa196569ac05e34565f14dc",
+    "softcap": "34e5566b19a37bd663859101e39562a2feb03d3e07f4c3b4447cfa9008d6387b",
+    "partials": "280c400cc8d63d2394b555cc3affa7996fe9ca08e6009b91c8a95405ed53b899",
+    "uncapped": "337fb441053a939a84aa7b627460d25fec8cbeaee88ca0e94f60f9b61455b5fa",
+    "adaptive": "a6de5e7eb6f70626ec5881051463e30369047eb5e35ae032b28a872d0d6f5e6f"
+  },
+  "variants": {
+    "brightness": {
+      "clean": {
+        "n": 17,
+        "joint": 6,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          14,
+          11,
+          7
+        ],
+        "any_tie": 14,
+        "final_seeds_tie": 14,
+        "missed": 11,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 9,
+        "rejection_reasons": {
+          "spatially_ambiguous": 6,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 6,
+          "pruned_0": 3,
+          "pruned_1": 3,
+          "pruned_2": 4,
+          "winner_wrong_place": 1
+        },
+        "groups": {
+          "3": "hit_but_withheld",
+          "4": "hit_but_withheld",
+          "5": "pruned_2",
+          "6": "pruned_0",
+          "7": "pruned_1",
+          "8": "winner_wrong_place",
+          "10": "hit_but_withheld",
+          "11": "pruned_2",
+          "12": "pruned_2",
+          "13": "pruned_0",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "pruned_2",
+          "17": "pruned_1",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "pruned_1"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "drift": {
+        "n": 17,
+        "joint": 4,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          12,
+          9,
+          6
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 13,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 4,
+          "spatially_ambiguous": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 4,
+          "pruned_0": 5,
+          "pruned_1": 3,
+          "pruned_2": 3,
+          "winner_other_flights": 2
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_2",
+          "7": "pruned_0",
+          "8": "winner_other_flights",
+          "10": "hit_but_withheld",
+          "11": "winner_other_flights",
+          "12": "pruned_2",
+          "13": "pruned_0",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "pruned_1",
+          "17": "pruned_2",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "pruned_1"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "random_phase": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          1,
+          0,
+          0
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "pruned_0": 16,
+          "pruned_1": 1
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_1",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "pruned_0",
+          "17": "pruned_0",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "real": {
+        "n": 17,
+        "joint": 12,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          14,
+          13,
+          12
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 2,
+        "missed": 5,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 12,
+          "grid_boundary": 1,
+          "insufficient_distinct_tracks": 4
+        },
+        "breakdown": {
+          "hit_but_withheld": 12,
+          "pruned_0": 3,
+          "pruned_1": 1,
+          "pruned_2": 1
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "pruned_0",
+          "7": "hit_but_withheld",
+          "8": "hit_but_withheld",
+          "10": "hit_but_withheld",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_2",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "reversed": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 13,
+        "survive": [
+          0,
+          0,
+          0
+        ],
+        "any_tie": 3,
+        "final_seeds_tie": 3,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "not_in_coarse_grid": 4,
+          "pruned_0": 13
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "not_in_coarse_grid",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "not_in_coarse_grid",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "not_in_coarse_grid",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus15": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 4,
+        "candidates": 17,
+        "survive": [
+          13,
+          13,
+          11
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 6,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "grid_boundary": 3,
+          "spatially_ambiguous": 4,
+          "insufficient_distinct_tracks": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 7,
+          "pruned_0": 4,
+          "pruned_2": 2,
+          "recovered": 4
+        },
+        "groups": {
+          "3": "pruned_2",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus30": {
+        "n": 17,
+        "joint": 2,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          4,
+          2,
+          2
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 15,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 2,
+          "spatially_ambiguous": 2,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 2,
+          "pruned_0": 13,
+          "pruned_1": 2
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_1",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "pruned_1",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "pruned_0",
+          "17": "hit_but_withheld",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus5": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 6,
+        "candidates": 17,
+        "survive": [
+          13,
+          12,
+          11
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 2,
+        "missed": 6,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 5,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 5,
+          "pruned_0": 4,
+          "pruned_1": 1,
+          "pruned_2": 1,
+          "recovered": 6
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "recovered",
+          "19": "recovered",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      }
+    },
+    "softcap": {
+      "clean": {
+        "n": 17,
+        "joint": 12,
+        "accepted": 2,
+        "candidates": 17,
+        "survive": [
+          14,
+          12,
+          12
+        ],
+        "any_tie": 3,
+        "final_seeds_tie": 2,
+        "missed": 5,
+        "reference_stronger_in_misses": 3,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 10,
+          "grid_boundary": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 10,
+          "pruned_0": 3,
+          "pruned_1": 2,
+          "recovered": 2
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_1",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [
+          5,
+          6,
+          8,
+          11,
+          12,
+          16,
+          17,
+          20
+        ],
+        "lost": [
+          3,
+          4
+        ]
+      },
+      "drift": {
+        "n": 17,
+        "joint": 3,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          12,
+          9,
+          6
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 14,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 3,
+          "spatially_ambiguous": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 3,
+          "pruned_0": 5,
+          "pruned_1": 3,
+          "pruned_2": 3,
+          "winner_other_flights": 3
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_2",
+          "7": "pruned_0",
+          "8": "winner_other_flights",
+          "10": "hit_but_withheld",
+          "11": "winner_other_flights",
+          "12": "pruned_2",
+          "13": "pruned_0",
+          "14": "winner_other_flights",
+          "15": "pruned_0",
+          "16": "pruned_1",
+          "17": "pruned_2",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "pruned_1"
+        },
+        "gained": [],
+        "lost": [
+          14
+        ]
+      },
+      "random_phase": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 16,
+        "survive": [
+          0,
+          0,
+          0
+        ],
+        "any_tie": 4,
+        "final_seeds_tie": 4,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "not_in_coarse_grid": 1,
+          "pruned_0": 16
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "pruned_0",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "real": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          13,
+          12,
+          11
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 6,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 11,
+          "grid_boundary": 1,
+          "insufficient_distinct_tracks": 3
+        },
+        "breakdown": {
+          "hit_but_withheld": 11,
+          "pruned_0": 4,
+          "pruned_1": 1,
+          "pruned_2": 1
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "pruned_0",
+          "7": "hit_but_withheld",
+          "8": "hit_but_withheld",
+          "10": "hit_but_withheld",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_2",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": [
+          14
+        ]
+      },
+      "reversed": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 14,
+        "survive": [
+          0,
+          0,
+          0
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "not_in_coarse_grid": 3,
+          "pruned_0": 14
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "not_in_coarse_grid",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "not_in_coarse_grid",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus15": {
+        "n": 17,
+        "joint": 10,
+        "accepted": 4,
+        "candidates": 17,
+        "survive": [
+          12,
+          12,
+          10
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 7,
+        "reference_stronger_in_misses": 5,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 4,
+          "grid_boundary": 2,
+          "insufficient_distinct_tracks": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 6,
+          "pruned_0": 5,
+          "pruned_2": 2,
+          "recovered": 4
+        },
+        "groups": {
+          "3": "pruned_2",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": [
+          6
+        ]
+      },
+      "snr_minus30": {
+        "n": 17,
+        "joint": 2,
+        "accepted": 0,
+        "candidates": 16,
+        "survive": [
+          3,
+          3,
+          2
+        ],
+        "any_tie": 3,
+        "final_seeds_tie": 3,
+        "missed": 15,
+        "reference_stronger_in_misses": 5,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 2,
+          "spatially_ambiguous": 2,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 2,
+          "not_in_coarse_grid": 1,
+          "pruned_0": 13,
+          "pruned_2": 1
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "pruned_2",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "hit_but_withheld",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus5": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 6,
+        "candidates": 17,
+        "survive": [
+          13,
+          12,
+          11
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 2,
+        "missed": 6,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 5,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 5,
+          "pruned_0": 4,
+          "pruned_1": 1,
+          "pruned_2": 1,
+          "recovered": 6
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "recovered",
+          "19": "recovered",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      }
+    },
+    "partials": {
+      "clean": {
+        "n": 17,
+        "joint": 12,
+        "accepted": 2,
+        "candidates": 17,
+        "survive": [
+          14,
+          13,
+          12
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 2,
+        "missed": 5,
+        "reference_stronger_in_misses": 3,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 10,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 10,
+          "pruned_0": 3,
+          "pruned_1": 1,
+          "pruned_2": 1,
+          "recovered": 2
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [
+          5,
+          6,
+          8,
+          11,
+          12,
+          16,
+          17,
+          20
+        ],
+        "lost": [
+          3,
+          4
+        ]
+      },
+      "drift": {
+        "n": 17,
+        "joint": 3,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          12,
+          9,
+          6
+        ],
+        "any_tie": 3,
+        "final_seeds_tie": 3,
+        "missed": 14,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 3,
+          "spatially_ambiguous": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 3,
+          "pruned_0": 5,
+          "pruned_1": 3,
+          "pruned_2": 3,
+          "winner_other_flights": 3
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_2",
+          "7": "pruned_0",
+          "8": "winner_other_flights",
+          "10": "hit_but_withheld",
+          "11": "winner_other_flights",
+          "12": "pruned_2",
+          "13": "pruned_0",
+          "14": "winner_other_flights",
+          "15": "pruned_0",
+          "16": "pruned_1",
+          "17": "pruned_2",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "pruned_1"
+        },
+        "gained": [],
+        "lost": [
+          14
+        ]
+      },
+      "random_phase": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 15,
+        "survive": [
+          0,
+          0,
+          0
+        ],
+        "any_tie": 3,
+        "final_seeds_tie": 3,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "not_in_coarse_grid": 2,
+          "pruned_0": 15
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "not_in_coarse_grid",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "pruned_0",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "real": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          13,
+          12,
+          11
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 6,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 11,
+          "insufficient_distinct_tracks": 3
+        },
+        "breakdown": {
+          "hit_but_withheld": 11,
+          "pruned_0": 4,
+          "pruned_1": 1,
+          "pruned_2": 1
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "pruned_0",
+          "7": "hit_but_withheld",
+          "8": "hit_but_withheld",
+          "10": "hit_but_withheld",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_2",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": [
+          14
+        ]
+      },
+      "reversed": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 13,
+        "survive": [
+          0,
+          0,
+          0
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 2,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "not_in_coarse_grid": 4,
+          "pruned_0": 13
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "not_in_coarse_grid",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "not_in_coarse_grid",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "not_in_coarse_grid",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus15": {
+        "n": 17,
+        "joint": 10,
+        "accepted": 4,
+        "candidates": 17,
+        "survive": [
+          12,
+          12,
+          10
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 0,
+        "missed": 7,
+        "reference_stronger_in_misses": 5,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 4,
+          "grid_boundary": 2,
+          "insufficient_distinct_tracks": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 6,
+          "pruned_0": 5,
+          "pruned_2": 2,
+          "recovered": 4
+        },
+        "groups": {
+          "3": "pruned_2",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": [
+          6
+        ]
+      },
+      "snr_minus30": {
+        "n": 17,
+        "joint": 2,
+        "accepted": 0,
+        "candidates": 16,
+        "survive": [
+          3,
+          3,
+          2
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 15,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 2,
+          "spatially_ambiguous": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 2,
+          "not_in_coarse_grid": 1,
+          "pruned_0": 13,
+          "pruned_2": 1
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "not_in_coarse_grid",
+          "8": "hit_but_withheld",
+          "10": "pruned_2",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "pruned_0",
+          "17": "hit_but_withheld",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus5": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 7,
+        "candidates": 17,
+        "survive": [
+          13,
+          12,
+          11
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 6,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 3,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 4,
+          "pruned_0": 4,
+          "pruned_1": 1,
+          "pruned_2": 1,
+          "recovered": 7
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "recovered",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "recovered",
+          "19": "recovered",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      }
+    },
+    "uncapped": {
+      "clean": {
+        "n": 17,
+        "joint": 12,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          14,
+          12,
+          12
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 1,
+        "missed": 5,
+        "reference_stronger_in_misses": 3,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 12,
+          "grid_boundary": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 12,
+          "pruned_0": 3,
+          "pruned_1": 2
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "hit_but_withheld",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_1",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [
+          5,
+          6,
+          8,
+          11,
+          12,
+          16,
+          17,
+          20
+        ],
+        "lost": [
+          3,
+          4
+        ]
+      },
+      "drift": {
+        "n": 17,
+        "joint": 4,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          12,
+          9,
+          6
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 13,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 4,
+          "spatially_ambiguous": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 4,
+          "pruned_0": 5,
+          "pruned_1": 3,
+          "pruned_2": 3,
+          "winner_other_flights": 2
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_2",
+          "7": "pruned_0",
+          "8": "winner_other_flights",
+          "10": "hit_but_withheld",
+          "11": "winner_other_flights",
+          "12": "pruned_2",
+          "13": "pruned_0",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "pruned_1",
+          "17": "pruned_2",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "pruned_1"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "random_phase": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          1,
+          0,
+          0
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "pruned_0": 16,
+          "pruned_1": 1
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_1",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "pruned_0",
+          "17": "pruned_0",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "real": {
+        "n": 17,
+        "joint": 12,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          14,
+          13,
+          12
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 5,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 12,
+          "grid_boundary": 1,
+          "insufficient_distinct_tracks": 4
+        },
+        "breakdown": {
+          "hit_but_withheld": 12,
+          "pruned_0": 3,
+          "pruned_1": 1,
+          "pruned_2": 1
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "pruned_0",
+          "7": "hit_but_withheld",
+          "8": "hit_but_withheld",
+          "10": "hit_but_withheld",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_2",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "reversed": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 13,
+        "survive": [
+          0,
+          0,
+          0
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "not_in_coarse_grid": 4,
+          "pruned_0": 13
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "not_in_coarse_grid",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "not_in_coarse_grid",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "not_in_coarse_grid",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus15": {
+        "n": 17,
+        "joint": 10,
+        "accepted": 4,
+        "candidates": 17,
+        "survive": [
+          12,
+          12,
+          10
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 7,
+        "reference_stronger_in_misses": 5,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 4,
+          "grid_boundary": 2,
+          "insufficient_distinct_tracks": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 6,
+          "pruned_0": 5,
+          "pruned_2": 2,
+          "recovered": 4
+        },
+        "groups": {
+          "3": "pruned_2",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": [
+          6
+        ]
+      },
+      "snr_minus30": {
+        "n": 17,
+        "joint": 2,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          4,
+          2,
+          2
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 15,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 2,
+          "spatially_ambiguous": 2,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 2,
+          "pruned_0": 13,
+          "pruned_1": 2
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_1",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "pruned_1",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "pruned_0",
+          "17": "hit_but_withheld",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus5": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 7,
+        "candidates": 17,
+        "survive": [
+          13,
+          12,
+          11
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 6,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 4,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 4,
+          "pruned_0": 4,
+          "pruned_1": 1,
+          "pruned_2": 1,
+          "recovered": 7
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "recovered",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "recovered",
+          "19": "recovered",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      }
+    },
+    "adaptive": {
+      "clean": {
+        "n": 17,
+        "joint": 12,
+        "accepted": 2,
+        "candidates": 17,
+        "survive": [
+          14,
+          12,
+          12
+        ],
+        "any_tie": 3,
+        "final_seeds_tie": 2,
+        "missed": 5,
+        "reference_stronger_in_misses": 3,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 10,
+          "grid_boundary": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 10,
+          "pruned_0": 3,
+          "pruned_1": 2,
+          "recovered": 2
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_1",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [
+          5,
+          6,
+          8,
+          11,
+          12,
+          16,
+          17,
+          20
+        ],
+        "lost": [
+          3,
+          4
+        ]
+      },
+      "drift": {
+        "n": 17,
+        "joint": 4,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          12,
+          9,
+          6
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 13,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 4,
+          "spatially_ambiguous": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 4,
+          "pruned_0": 5,
+          "pruned_1": 3,
+          "pruned_2": 3,
+          "winner_other_flights": 2
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_2",
+          "7": "pruned_0",
+          "8": "winner_other_flights",
+          "10": "hit_but_withheld",
+          "11": "winner_other_flights",
+          "12": "pruned_2",
+          "13": "pruned_0",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "pruned_1",
+          "17": "pruned_2",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "pruned_1"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "random_phase": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          1,
+          0,
+          0
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "pruned_0": 16,
+          "pruned_1": 1
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_1",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "pruned_0",
+          "17": "pruned_0",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "real": {
+        "n": 17,
+        "joint": 12,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          14,
+          13,
+          12
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 2,
+        "missed": 5,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 12,
+          "grid_boundary": 1,
+          "insufficient_distinct_tracks": 4
+        },
+        "breakdown": {
+          "hit_but_withheld": 12,
+          "pruned_0": 3,
+          "pruned_1": 1,
+          "pruned_2": 1
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "hit_but_withheld",
+          "6": "pruned_0",
+          "7": "hit_but_withheld",
+          "8": "hit_but_withheld",
+          "10": "hit_but_withheld",
+          "11": "hit_but_withheld",
+          "12": "hit_but_withheld",
+          "13": "pruned_2",
+          "14": "hit_but_withheld",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "reversed": {
+        "n": 17,
+        "joint": 0,
+        "accepted": 0,
+        "candidates": 13,
+        "survive": [
+          0,
+          0,
+          0
+        ],
+        "any_tie": 3,
+        "final_seeds_tie": 3,
+        "missed": 17,
+        "reference_stronger_in_misses": 0,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {},
+        "breakdown": {
+          "not_in_coarse_grid": 4,
+          "pruned_0": 13
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_0",
+          "5": "not_in_coarse_grid",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "pruned_0",
+          "10": "pruned_0",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "not_in_coarse_grid",
+          "15": "not_in_coarse_grid",
+          "16": "pruned_0",
+          "17": "not_in_coarse_grid",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus15": {
+        "n": 17,
+        "joint": 10,
+        "accepted": 4,
+        "candidates": 17,
+        "survive": [
+          12,
+          12,
+          10
+        ],
+        "any_tie": 0,
+        "final_seeds_tie": 0,
+        "missed": 7,
+        "reference_stronger_in_misses": 5,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 4,
+          "grid_boundary": 2,
+          "insufficient_distinct_tracks": 2
+        },
+        "breakdown": {
+          "hit_but_withheld": 6,
+          "pruned_0": 5,
+          "pruned_2": 2,
+          "recovered": 4
+        },
+        "groups": {
+          "3": "pruned_2",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "hit_but_withheld",
+          "19": "hit_but_withheld",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": [
+          6
+        ]
+      },
+      "snr_minus30": {
+        "n": 17,
+        "joint": 2,
+        "accepted": 0,
+        "candidates": 17,
+        "survive": [
+          4,
+          2,
+          2
+        ],
+        "any_tie": 1,
+        "final_seeds_tie": 1,
+        "missed": 15,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "insufficient_distinct_tracks": 2,
+          "spatially_ambiguous": 2,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 2,
+          "pruned_0": 13,
+          "pruned_1": 2
+        },
+        "groups": {
+          "3": "pruned_0",
+          "4": "pruned_1",
+          "5": "pruned_0",
+          "6": "pruned_0",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "pruned_1",
+          "11": "pruned_0",
+          "12": "pruned_0",
+          "13": "pruned_0",
+          "14": "pruned_0",
+          "15": "pruned_0",
+          "16": "pruned_0",
+          "17": "hit_but_withheld",
+          "18": "pruned_0",
+          "19": "pruned_0",
+          "20": "pruned_0"
+        },
+        "gained": [],
+        "lost": []
+      },
+      "snr_minus5": {
+        "n": 17,
+        "joint": 11,
+        "accepted": 6,
+        "candidates": 17,
+        "survive": [
+          13,
+          12,
+          11
+        ],
+        "any_tie": 2,
+        "final_seeds_tie": 2,
+        "missed": 6,
+        "reference_stronger_in_misses": 4,
+        "tied_with_reference_in_misses": 0,
+        "rejection_reasons": {
+          "spatially_ambiguous": 5,
+          "grid_boundary": 1
+        },
+        "breakdown": {
+          "hit_but_withheld": 5,
+          "pruned_0": 4,
+          "pruned_1": 1,
+          "pruned_2": 1,
+          "recovered": 6
+        },
+        "groups": {
+          "3": "pruned_1",
+          "4": "pruned_0",
+          "5": "pruned_0",
+          "6": "hit_but_withheld",
+          "7": "pruned_0",
+          "8": "hit_but_withheld",
+          "10": "recovered",
+          "11": "recovered",
+          "12": "recovered",
+          "13": "pruned_2",
+          "14": "recovered",
+          "15": "pruned_0",
+          "16": "hit_but_withheld",
+          "17": "hit_but_withheld",
+          "18": "recovered",
+          "19": "recovered",
+          "20": "hit_but_withheld"
+        },
+        "gained": [],
+        "lost": []
+      }
+    }
+  }
+}

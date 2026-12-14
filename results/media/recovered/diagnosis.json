@@ -1,0 +1,209 @@
+{
+  "backend": "gpu",
+  "dataset": "phone",
+  "parent": "f27c0d4cb3fa077ac969643306057f03cf0b6412c6ddd1b6f0beb85d8d70fccd",
+  "posthoc": true,
+  "radius_m": 1000,
+  "results": {
+    "control": {
+      "recovered": {
+        "rows": [
+          {
+            "exact_gap": -0.3839064596716555,
+            "group": 2,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.3562078980727321,
+            "reason": "local_not_higher",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.6233775993450366,
+            "group": 3,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.5478908941498875,
+            "reason": "local_not_higher",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.5876772551516862,
+            "group": 4,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.5748149339842552,
+            "reason": "local_not_higher",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.4773609185150871,
+            "group": 5,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.4208255727240975,
+            "reason": "local_not_higher",
+            "selected": 3
+          },
+          {
+            "exact_gap": null,
+            "group": 6,
+            "has_exact": false,
+            "has_local": false,
+            "local_gap": null,
+            "reason": "no_assignment",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.512865064989281,
+            "group": 7,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.4593070406232238,
+            "reason": "local_not_higher",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.6228094314733084,
+            "group": 8,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.5501910771657403,
+            "reason": "local_not_higher",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.6169708553022153,
+            "group": 9,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.5464745742528141,
+            "reason": "local_not_higher",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.5245235101545609,
+            "group": 10,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.4902502830432329,
+            "reason": "local_not_higher",
+            "selected": 4
+          }
+        ],
+        "summary": {
+          "exact": 8,
+          "exact_wins_on_miss": 0,
+          "hit": 0,
+          "local_not_higher": 8,
+          "local_wins": 0,
+          "missing_rank": 0,
+          "n": 9,
+          "no_assignment": 1,
+          "unsearched": 0
+        }
+      }
+    },
+    "utc": {
+      "recovered": {
+        "rows": [
+          {
+            "exact_gap": -0.02267663868144032,
+            "group": 2,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.004327327615316623,
+            "reason": "hit",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.022010452669740665,
+            "group": 3,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.0026163358939905734,
+            "reason": "hit",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.01625227549327901,
+            "group": 4,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.0010643463362565164,
+            "reason": "hit",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.004017334668202643,
+            "group": 5,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.0024897317535277352,
+            "reason": "hit",
+            "selected": 3
+          },
+          {
+            "exact_gap": -0.0032792310706799555,
+            "group": 6,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.0008211119721335258,
+            "reason": "hit",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.004672149146243143,
+            "group": 7,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.0006032636461412721,
+            "reason": "hit",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.047755285770872735,
+            "group": 8,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.027783740207674157,
+            "reason": "local_not_higher",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.004269748054445799,
+            "group": 9,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.0007742395684071646,
+            "reason": "hit",
+            "selected": 4
+          },
+          {
+            "exact_gap": -0.00656784227329954,
+            "group": 10,
+            "has_exact": true,
+            "has_local": true,
+            "local_gap": -0.0011195561281200916,
+            "reason": "hit",
+            "selected": 4
+          }
+        ],
+        "summary": {
+          "exact": 9,
+          "exact_wins_on_miss": 0,
+          "hit": 8,
+          "local_not_higher": 1,
+          "local_wins": 0,
+          "missing_rank": 0,
+          "n": 9,
+          "no_assignment": 0,
+          "unsearched": 0
+        }
+      }
+    }
+  },
+  "schema": "dopgeo.reference-grid/1",
+  "score_tolerance": 1e-06,
+  "spacing_m": 50,
+  "uses_reference": true
+}

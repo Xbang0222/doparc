@@ -1,0 +1,740 @@
+{
+  "credits": "Magaranth Rajkumar · Vireo Initiative · 10.5281/zenodo.21246876 · CC BY 4.0 · decoded at 8 kHz, mono",
+  "extra": {
+    "algorithm": "training centre only, two descending paths, robust straight pass",
+    "complete": 824,
+    "inventory": 845,
+    "labels_available": false,
+    "selection_sha256": "64b81fe1c1392c27eb2b67cb546a9c7c30cf7c7a38eac07676300b7f911ca0b8",
+    "threshold": 2.0,
+    "thresholds": {
+      "1": 52,
+      "2": 20,
+      "3": 9,
+      "4": 6
+    }
+  },
+  "inputs_sha256": "79ef36c64304df810a111c51881f550e5cba7df8b67937e42745681367fd19b0",
+  "windows": [
+    [
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 1.5364724185721634,
+        "detected": false,
+        "fall": 0.1800875580736926,
+        "harmonic_fraction": 0.02666666666666667,
+        "name": "event_001",
+        "waveform_sha256": "6854e39244a0e3983a1a1f94b8a378e5945f9ab8a62247aab08af4fc6f6152a0"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.42268271314328976,
+        "detected": false,
+        "fall": 0.5915211366897251,
+        "harmonic_fraction": 0.0,
+        "name": "event_002",
+        "waveform_sha256": "d47d26cd20f39492073c998f8d29820921dd708d846054beb813911923a91ac9"
+      }
+    ],
+    [
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.5740065715676028,
+        "detected": false,
+        "fall": 0.45964506773634384,
+        "harmonic_fraction": 0.0,
+        "name": "event_003",
+        "waveform_sha256": "de8f29ef09be016c8555e48b6026d8f739da232f998ff35c5747b95454cc5993"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 1.1943562118650886,
+        "detected": false,
+        "fall": 0.2747961823097248,
+        "harmonic_fraction": 0.0,
+        "name": "event_004",
+        "waveform_sha256": "9864d10ed4d06cf3c56ed3b8c76506b414c7958648f50324a12a166d1dd62373"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 1.0818685039765452,
+        "detected": false,
+        "fall": 0.23028523166353887,
+        "harmonic_fraction": 0.0,
+        "name": "event_005",
+        "waveform_sha256": "aa086556241c7879f99985688c4d7d4626123a752f7d8d061e943fae5a19d3a3"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.6035955557148055,
+        "detected": false,
+        "fall": 0.5124115811852499,
+        "harmonic_fraction": 0.0,
+        "name": "event_006",
+        "waveform_sha256": "e92581361772d5784a05ab067a5d483fc4593e7100684843420360b2a9b125c4"
+      }
+    ],
+    [
+      {
+        "continuity": 0.3333333333333333,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.4954668973865647,
+        "harmonic_fraction": 0.0,
+        "name": "event_007",
+        "waveform_sha256": "8e9af1243343af6e469adc4c88fc0b039463b72f6ac42b70ca8bec8d77da05e5"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.8474154005314243,
+        "detected": false,
+        "fall": 0.6639734211523052,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_008",
+        "waveform_sha256": "51a8655dff2f8626904e6fad6544b6b9c883fe8eb919467b36d535a5187b0b9b"
+      }
+    ],
+    [
+      {
+        "continuity": 1.0,
+        "curve_quality": 2.500386406098458,
+        "detected": true,
+        "fall": 0.2521975169834798,
+        "harmonic_fraction": 0.17333333333333334,
+        "name": "event_009",
+        "waveform_sha256": "bdc4755f01bf6a701d57668ada1d2b89649f0d72f11f9a556ca34fceb7de11d5"
+      },
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 2.071023364012093,
+        "detected": true,
+        "fall": 0.13275032579251123,
+        "harmonic_fraction": 0.04,
+        "name": "event_010",
+        "waveform_sha256": "fcfd7caff42366535e672285dda4e4614f2aaa2557111c6851624e0c2eb522f9"
+      }
+    ],
+    [
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 2.8427853820488527,
+        "detected": true,
+        "fall": 0.2015491240101981,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_011",
+        "waveform_sha256": "403456d1a2207265e27df686fc07efa7e476a4591b9d627e3fa328df7799690d"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 1.0700034461220784,
+        "detected": false,
+        "fall": 0.3484461722930029,
+        "harmonic_fraction": 0.0,
+        "name": "event_012",
+        "waveform_sha256": "90d695d0fb5f014db6703eb80e4d3a05280b066167080f063d76468e512b265e"
+      }
+    ],
+    [
+      {
+        "continuity": 1.0,
+        "curve_quality": 3.9750003709474746,
+        "detected": true,
+        "fall": 0.2721733623370085,
+        "harmonic_fraction": 0.12,
+        "name": "event_013",
+        "waveform_sha256": "f7a0d40963201988e416b279c8fc30b3fa16096b630f88cd113141b5a09fba61"
+      },
+      {
+        "continuity": 1.0,
+        "curve_quality": 4.399180568187996,
+        "detected": true,
+        "fall": 0.24567824688772288,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_014",
+        "waveform_sha256": "3c9bcb663e08f64011584f65fa6ef3d14e8ce10bdb93dfe2e6c8e96c47e63df6"
+      }
+    ],
+    [
+      {
+        "continuity": 0.16666666666666666,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.4750279570996564,
+        "harmonic_fraction": 0.0,
+        "name": "event_015",
+        "waveform_sha256": "548675bf8c6d5d69d4faf1e4631136fe31f07315e56a4650708964ffb8c77694"
+      },
+      {
+        "continuity": 0.16666666666666666,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.4552450641818121,
+        "harmonic_fraction": 0.0,
+        "name": "event_016",
+        "waveform_sha256": "e74d26788628ba9140f1832237d0542e5f00a444297f442115102c07d7a5fe7f"
+      }
+    ],
+    [
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 1.1995430273444023,
+        "detected": false,
+        "fall": 0.3852596036143138,
+        "harmonic_fraction": 0.0,
+        "name": "event_017",
+        "waveform_sha256": "56fbf38b7a967e18ea45fb78cfc14805a5cb7f7c2ae3002cf893f658f1a03d6c"
+      },
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 2.1030455471654355,
+        "detected": true,
+        "fall": 0.06965788495641767,
+        "harmonic_fraction": 0.6,
+        "name": "event_018",
+        "waveform_sha256": "a8c89d87d0811dcde6698bc319fdeec727ff186d739d52ae67cf9b5f1331a6f6"
+      }
+    ],
+    [
+      {
+        "continuity": 1.0,
+        "curve_quality": 5.050338001440815,
+        "detected": true,
+        "fall": 0.22889453830444517,
+        "harmonic_fraction": 0.0,
+        "name": "event_019",
+        "waveform_sha256": "0a56c5fcc75a8f3a3e963ac9305ecf56a860074b268b00f4a4f41899159ed095"
+      },
+      {
+        "continuity": 1.0,
+        "curve_quality": 5.68690900451834,
+        "detected": true,
+        "fall": 0.33498520928175324,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_020",
+        "waveform_sha256": "87e3f824e670323e734963f76bbdf7ce75a3462444f87218265bdc40dfae1191"
+      }
+    ],
+    [
+      {
+        "continuity": 1.0,
+        "curve_quality": 4.941793264334567,
+        "detected": true,
+        "fall": 0.2655747833315091,
+        "harmonic_fraction": 0.18666666666666668,
+        "name": "event_021",
+        "waveform_sha256": "6bb5aef31905dbcfb43e4791e198327e70445d6de749e2c0282bd1b192e1ab10"
+      },
+      {
+        "continuity": 1.0,
+        "curve_quality": 4.495941827913392,
+        "detected": true,
+        "fall": 0.25489236990833786,
+        "harmonic_fraction": 0.0,
+        "name": "event_022",
+        "waveform_sha256": "3d2c244708ae3a6b90f84dd0cbc0408a2945dde34d35ef6003bc29783b58845d"
+      }
+    ],
+    [
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 2.0100191286450757,
+        "detected": true,
+        "fall": 0.24405452986415,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_023",
+        "waveform_sha256": "6ef5e7c2503df3bbd7d9324b2d2d19da8f9125ae38b2f9d4524329849979a96f"
+      },
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 1.932646382344908,
+        "detected": false,
+        "fall": 0.17031940684883773,
+        "harmonic_fraction": 0.0,
+        "name": "event_024",
+        "waveform_sha256": "e47724188de62500e1612bff52447155f138a8a7d0ff25973b989545fe9b09f9"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.1677713963210695,
+        "detected": false,
+        "fall": 0.3734415852619326,
+        "harmonic_fraction": 0.0,
+        "name": "event_025",
+        "waveform_sha256": "200e3f5a225ebbea0d1746a92a8c54d6038baebfaf7c75eeb38f01a486299a0e"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.171146127415476,
+        "detected": false,
+        "fall": 0.5081061739576476,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_026",
+        "waveform_sha256": "9b0a554cbc63c7cb1ebc9c4a4ea4dbfafa4de5730284eec65ffefda08fd086d4"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.6761967919278091,
+        "detected": false,
+        "fall": 0.5115963682390003,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_027",
+        "waveform_sha256": "13cb8b2d9e49534311d93b3bc291739df567cb9794544ffc2776a583f224ba60"
+      },
+      {
+        "continuity": 1.0,
+        "curve_quality": 4.274626713752661,
+        "detected": true,
+        "fall": 0.3117820583481281,
+        "harmonic_fraction": 0.41333333333333333,
+        "name": "event_028",
+        "waveform_sha256": "4b742e6f6d1ca4f1710263c80958190c5bbfc1eff2aabad3f2274b65ba5f3a31"
+      }
+    ],
+    [
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 1.470876813710331,
+        "detected": false,
+        "fall": 0.331374244729602,
+        "harmonic_fraction": 0.0,
+        "name": "event_029",
+        "waveform_sha256": "ce64de2f948c8c9888aedc7f3d8dfcedb0178278d2ee9642d03f76567cd3c0bf"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 1.048925355174458,
+        "detected": false,
+        "fall": 0.21200957744605653,
+        "harmonic_fraction": 0.05333333333333334,
+        "name": "event_030",
+        "waveform_sha256": "4fef336337681444e93e2968b526a75ad5be495d36fa8b9375fff128df988206"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.5819679985095398,
+        "detected": false,
+        "fall": 0.15853178267830415,
+        "harmonic_fraction": 0.0,
+        "name": "event_031",
+        "waveform_sha256": "53c18d472ac162a457bd8b49f4b4082612216ad21081fec4cbdb475eab08ad84"
+      },
+      {
+        "continuity": 1.0,
+        "curve_quality": 1.2694899990986659,
+        "detected": false,
+        "fall": 0.3846500225949957,
+        "harmonic_fraction": 0.02666666666666667,
+        "name": "event_032",
+        "waveform_sha256": "700ca6a184bcc953c284c874535e38215d354a568e36be79276f17c590483d35"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 1.4742901113210298,
+        "detected": false,
+        "fall": 0.19038248384098888,
+        "harmonic_fraction": 0.4,
+        "name": "event_033",
+        "waveform_sha256": "a5d54a3ca49135058273091f4a422b90d3ad80c0e58328aff1f710536e2dffa7"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.6591220735930815,
+        "detected": false,
+        "fall": 0.14224006658557886,
+        "harmonic_fraction": 0.0,
+        "name": "event_034",
+        "waveform_sha256": "faa4531b21f1d7132787c385755d473f696f4ef64cd0ee5ce55e696c9513ba4c"
+      }
+    ],
+    [
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.21160190359039124,
+        "detected": false,
+        "fall": 0.38460091931506224,
+        "harmonic_fraction": 0.04,
+        "name": "event_035",
+        "waveform_sha256": "a71bec89c43665e3c648989d9bbdd5f7687e9ae3d7f0d228de1f0f33b772eabf"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.30148412619775483,
+        "detected": false,
+        "fall": 0.2233067902610496,
+        "harmonic_fraction": 0.0,
+        "name": "event_036",
+        "waveform_sha256": "f18457e96e8cf144562497419327942f6552cdde1f3a7381839d7776aa897c95"
+      }
+    ],
+    [
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.39996324491829505,
+        "detected": false,
+        "fall": 0.3117820146227349,
+        "harmonic_fraction": 0.09333333333333334,
+        "name": "event_037",
+        "waveform_sha256": "0a5273df32edc03047136a876c7de8487ff06f67e8ec3d0f703404122a97be3d"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.2997282652253341,
+        "detected": false,
+        "fall": 0.5722229653053634,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_038",
+        "waveform_sha256": "eef6f002632a81ee04c1a5db3b9a520454e9884fdfc2912f2f55e9200140c2cc"
+      }
+    ],
+    [
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.12406496881861359,
+        "detected": false,
+        "fall": 0.02840036310235372,
+        "harmonic_fraction": 0.0,
+        "name": "event_039",
+        "waveform_sha256": "eca52cf527aee0cf071cb2ef14e8116e5ce57eb49e90b0570ccaa16929360102"
+      },
+      {
+        "continuity": 0.3333333333333333,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.46815768326165474,
+        "harmonic_fraction": 0.05333333333333334,
+        "name": "event_040",
+        "waveform_sha256": "1f17d18287321738598895c1fa1da370ffbd2b0897e18c6f04ed1cb8a7e60493"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.5488977222920514,
+        "detected": false,
+        "fall": 0.1995350395295118,
+        "harmonic_fraction": 0.0,
+        "name": "event_041",
+        "waveform_sha256": "72eb4672ee9a958f9ffc5cef77d786b33d9a60e74b8876d685cde52a7cde51a6"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.5224543820136432,
+        "detected": false,
+        "fall": 0.47026845282035223,
+        "harmonic_fraction": 0.0,
+        "name": "event_042",
+        "waveform_sha256": "d47fedbe42212028aa63d72f8f32e27e647b56cf6c73c7668141133cf62411cc"
+      }
+    ],
+    [
+      {
+        "continuity": 0.3333333333333333,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.3790710545130215,
+        "harmonic_fraction": 0.08,
+        "name": "event_043",
+        "waveform_sha256": "4e14179105975e3e812dd85323989e2a30b9225f831a6ebfaaad518a957fd2f3"
+      },
+      {
+        "continuity": 0.3333333333333333,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.551322731249223,
+        "harmonic_fraction": 0.0,
+        "name": "event_044",
+        "waveform_sha256": "e1745ccf3bd47760ba0272867fa55abcc646f790fff62456e2a33f2cd215a398"
+      }
+    ],
+    [
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 1.9320614354421008,
+        "detected": false,
+        "fall": 0.27597841900994113,
+        "harmonic_fraction": 0.09333333333333334,
+        "name": "event_045",
+        "waveform_sha256": "807e8cdcf13608cfcd83b10ed447858459b0c8ee42f049f52deb46245ed3ab4d"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 1.0561979892340443,
+        "detected": false,
+        "fall": 0.3167332037616517,
+        "harmonic_fraction": 0.05333333333333334,
+        "name": "event_046",
+        "waveform_sha256": "6b3ff2abf369073ef907ab6cc357a10a821ee00dbbd7ee03d7b808e290635c4f"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.38141373780089305,
+        "detected": false,
+        "fall": 0.6458078666797739,
+        "harmonic_fraction": 0.06666666666666667,
+        "name": "event_047",
+        "waveform_sha256": "e4acdec70ef920ba4e0ff83d402d53f9b31a1125900b91c1bf28aeacc91b54bd"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.75684518730326,
+        "detected": false,
+        "fall": 0.22190363680865366,
+        "harmonic_fraction": 0.0,
+        "name": "event_048",
+        "waveform_sha256": "c5e59d9605c36dba9846669b94f6bb4a464a042c533cf8d966ed75ba7f44cb16"
+      }
+    ],
+    [
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 2.11770355159024,
+        "detected": true,
+        "fall": 0.10910122525710175,
+        "harmonic_fraction": 0.18666666666666668,
+        "name": "event_049",
+        "waveform_sha256": "13b3286a3653d3a0ce560a7153e8311499333b0c943cbe2ef63a90afcca2bb66"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 1.974303605284966,
+        "detected": false,
+        "fall": 0.13133302717306827,
+        "harmonic_fraction": 0.30666666666666664,
+        "name": "event_050",
+        "waveform_sha256": "332f99eabd2359dadf44ac5f2b4025db251c5b240b0c89ee3f1f4454ed015526"
+      }
+    ],
+    [
+      {
+        "continuity": 0.16666666666666666,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.38130869375985155,
+        "harmonic_fraction": 0.0,
+        "name": "event_051",
+        "waveform_sha256": "75e9ef5109f8b30cf07caf520ea963edea3df034c7c9a86bab2b5490efd36b6e"
+      },
+      {
+        "continuity": 0.16666666666666666,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.27871876030391907,
+        "harmonic_fraction": 0.0,
+        "name": "event_052",
+        "waveform_sha256": "657c7252a4312e168060f20eb94a5dc1033211c50d5abd033f63ee398f079ead"
+      }
+    ],
+    [
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 1.1150782045160914,
+        "detected": false,
+        "fall": 0.2199094232052593,
+        "harmonic_fraction": 0.0,
+        "name": "event_053",
+        "waveform_sha256": "eb78c7b0e86408901708ad0ab9a6f02e67988d7a939a602380103baa1031ef53"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.951534744729118,
+        "detected": false,
+        "fall": 0.07967940100105697,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_054",
+        "waveform_sha256": "a0495aa2fd5a2c6ad4c6393ea36a4952c22c58a0124d21544ce09b7c7049bd12"
+      }
+    ],
+    [
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 3.4154342401410394,
+        "detected": true,
+        "fall": 0.17695829490659531,
+        "harmonic_fraction": 0.0,
+        "name": "event_055",
+        "waveform_sha256": "c5b8cfa031a5860d5fd0fd3da6a3e23da1a0e6e2995bf9d71252881984223036"
+      },
+      {
+        "continuity": 1.0,
+        "curve_quality": 3.531957478820428,
+        "detected": true,
+        "fall": 0.27479627446023946,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_056",
+        "waveform_sha256": "36f8c223d2797e834b86e522bf205d188a5e37431350a776da8d1e4804645053"
+      }
+    ],
+    [
+      {
+        "continuity": 1.0,
+        "curve_quality": 2.615580430363268,
+        "detected": true,
+        "fall": 0.17712231320391292,
+        "harmonic_fraction": 0.21333333333333335,
+        "name": "event_057",
+        "waveform_sha256": "567dca9862473069ecbd0c1491c00e54199f6af11616824aeb966f7f05d1d1d1"
+      },
+      {
+        "continuity": 0.8333333333333334,
+        "curve_quality": 2.516189505087041,
+        "detected": true,
+        "fall": 0.1363439328907109,
+        "harmonic_fraction": 0.38666666666666666,
+        "name": "event_058",
+        "waveform_sha256": "46b9a900c2965bff3479684a4ed4a796571dc37f1d682b5ddd006ddf02e6be98"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.6035959764520188,
+        "detected": false,
+        "fall": 0.20486549455837422,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_059",
+        "waveform_sha256": "0d7ad9a1781500846dc6ba0b6147edaad6239c55d8de3e08ddcbc91e62b26054"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 1.2439645814121751,
+        "detected": false,
+        "fall": 0.13270754264914153,
+        "harmonic_fraction": 0.0,
+        "name": "event_060",
+        "waveform_sha256": "cc0d065ba675f7b6692ad07e1e0571d96a7b7f9ac9d8268c5e164d9d89923f11"
+      }
+    ],
+    [
+      {
+        "continuity": 0.3333333333333333,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.5055391566614322,
+        "harmonic_fraction": 0.0,
+        "name": "event_061",
+        "waveform_sha256": "46430bbc980774ef6a55ee203595f3ea87e030d251732a7b7ef27bc6dcd27ff8"
+      },
+      {
+        "continuity": 0.3333333333333333,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.1443626989517789,
+        "harmonic_fraction": 0.0,
+        "name": "event_062",
+        "waveform_sha256": "157910fcb85c5c90160894e78b87bc447c896e19cb4e2743691f735c45160eba"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.582685759174348,
+        "detected": false,
+        "fall": 0.21058591443755792,
+        "harmonic_fraction": 0.0,
+        "name": "event_063",
+        "waveform_sha256": "13113108f8e98b5841a8e91551768f2964bc8e82d897be45f8869c059bcac9b1"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.5550579014318694,
+        "detected": false,
+        "fall": 0.5295777688241323,
+        "harmonic_fraction": 0.0,
+        "name": "event_064",
+        "waveform_sha256": "a03f920e3f6ca94146e52fff0f6b2ed4ef700a45e7a9bf37937e2dd3006e546b"
+      }
+    ],
+    [
+      {
+        "continuity": 0.3333333333333333,
+        "curve_quality": 0.0,
+        "detected": false,
+        "fall": 0.6079378706612534,
+        "harmonic_fraction": 0.0,
+        "name": "event_065",
+        "waveform_sha256": "fce8f167a28b81ab5eeac5f2a066fe83cafc319cdbc091fd9cbb8c715d164c3e"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.03576889553348306,
+        "detected": false,
+        "fall": 0.10426378991863583,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_066",
+        "waveform_sha256": "439e0c865acea5535ef8e4438db7211b2c68b55060af223fc5f40f3b48297cf4"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.15505299787487659,
+        "detected": false,
+        "fall": 0.6327874149963212,
+        "harmonic_fraction": 0.05333333333333334,
+        "name": "event_067",
+        "waveform_sha256": "65fed722d9ea4744ae4f732ca1933e6f0c8d43a917b2ec70d430ec1557eaa87d"
+      },
+      {
+        "continuity": 0.6666666666666666,
+        "curve_quality": 0.42685986566346684,
+        "detected": false,
+        "fall": 0.5067219847663096,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_068",
+        "waveform_sha256": "b98943dd40e123fc6db26172c502e7f47dcc4879c59dfe6585f69d3706579b12"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.5351658250762312,
+        "detected": false,
+        "fall": 0.6656871011244916,
+        "harmonic_fraction": 0.0,
+        "name": "event_069",
+        "waveform_sha256": "4769c0309a0b4a54a2dbac2bd6dbe49c9286c291b2e125d4898a77c283e2735c"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.49244978164547903,
+        "detected": false,
+        "fall": 0.448775956653346,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_070",
+        "waveform_sha256": "31de3e5238f0c6228d4a536401a7117ca2653af4a647aa043c4a021187ee29e8"
+      }
+    ],
+    [
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.1005534492311131,
+        "detected": false,
+        "fall": 0.41286228641256717,
+        "harmonic_fraction": 0.013333333333333334,
+        "name": "event_071",
+        "waveform_sha256": "5a41836f2ce78b0597286ce773a65756feffef1630698960195932734b479acb"
+      },
+      {
+        "continuity": 0.5,
+        "curve_quality": 0.1497209292863148,
+        "detected": false,
+        "fall": 0.41708631923423223,
+        "harmonic_fraction": 0.0,
+        "name": "event_072",
+        "waveform_sha256": "026834b35c10349e117f91021d0fbe6223ec5f5b800f762eceb3cf57d0d6e8a3"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "schema": "dopgeo.telemetry-summary/1",
+  "start": "2026-12-13T12:57:00Z",
+  "stop": "2026-12-13T13:01:00Z",
+  "nodes": [
+    {
+      "cores": 12,
+      "ram_gib": 83.5,
+      "gpu": "NVIDIA A100-SXM4-40GB",
+      "vram_gib": 40.0,
+      "download_mbps": 1105.5,
+      "upload_mbps": 307.0,
+      "history": {
+        "samples": 9089,
+        "duration_s": 18603.0,
+        "longest_gap_s": 2.4,
+        "mean_cpu_pct": 39.7,
+        "max_ram_gib": 28.7,
+        "median_gpu_pct": 11,
+        "gpu_samples": 9089,
+        "gpu_at_least_80_pct": 38.2,
+        "max_vram_gib": 19.69,
+        "peak_receive_mbps": 7134.431,
+        "peak_send_mbps": 319.827
+      },
+      "interval": {
+        "samples": 117,
+        "duration_s": 236.6,
+        "longest_gap_s": 2.3,
+        "mean_cpu_pct": 36.0,
+        "max_ram_gib": 9.5,
+        "median_gpu_pct": 100,
+        "gpu_samples": 117,
+        "gpu_at_least_80_pct": 88.0,
+        "max_vram_gib": 6.45,
+        "peak_receive_mbps": 0.413,
+        "peak_send_mbps": 0.524
+      }
+    },
+    {
+      "cores": 12,
+      "ram_gib": 53.0,
+      "gpu": "NVIDIA L4",
+      "vram_gib": 22.49,
+      "download_mbps": 1901.2,
+      "upload_mbps": 184.9,
+      "history": {
+        "samples": 7488,
+        "duration_s": 15265.2,
+        "longest_gap_s": 34.3,
+        "mean_cpu_pct": 17.9,
+        "max_ram_gib": 14.5,
+        "median_gpu_pct": 0.0,
+        "gpu_samples": 7488,
+        "gpu_at_least_80_pct": 33.4,
+        "max_vram_gib": 8.62,
+        "peak_receive_mbps": 700.909,
+        "peak_send_mbps": 201.15
+      },
+      "interval": {
+        "samples": 118,
+        "duration_s": 238.1,
+        "longest_gap_s": 2.1,
+        "mean_cpu_pct": 26.1,
+        "max_ram_gib": 7.2,
+        "median_gpu_pct": 99.0,
+        "gpu_samples": 118,
+        "gpu_at_least_80_pct": 73.7,
+        "max_vram_gib": 4.38,
+        "peak_receive_mbps": 0.846,
+        "peak_send_mbps": 0.526
+      }
+    },
+    {
+      "cores": 8,
+      "ram_gib": 51.0,
+      "gpu": null,
+      "vram_gib": 0.0,
+      "download_mbps": 1947.9,
+      "upload_mbps": 307.8,
+      "history": {
+        "samples": 4294,
+        "duration_s": 8653.0,
+        "longest_gap_s": 2.4,
+        "mean_cpu_pct": 37.5,
+        "max_ram_gib": 41.1,
+        "median_gpu_pct": null,
+        "gpu_samples": 0,
+        "gpu_at_least_80_pct": null,
+        "max_vram_gib": null,
+        "peak_receive_mbps": 934.253,
+        "peak_send_mbps": 700.243
+      },
+      "interval": {
+        "samples": 120,
+        "duration_s": 238.9,
+        "longest_gap_s": 2.0,
+        "mean_cpu_pct": 15.9,
+        "max_ram_gib": 1.8,
+        "median_gpu_pct": null,
+        "gpu_samples": 0,
+        "gpu_at_least_80_pct": null,
+        "max_vram_gib": null,
+        "peak_receive_mbps": 21.12,
+        "peak_send_mbps": 0.537
+      }
+    },
+    {
+      "cores": 8,
+      "ram_gib": 51.0,
+      "gpu": null,
+      "vram_gib": 0.0,
+      "download_mbps": 2350.8,
+      "upload_mbps": 441.4,
+      "history": {
+        "samples": 4263,
+        "duration_s": 8578.4,
+        "longest_gap_s": 2.4,
+        "mean_cpu_pct": 32.0,
+        "max_ram_gib": 39.0,
+        "median_gpu_pct": null,
+        "gpu_samples": 0,
+        "gpu_at_least_80_pct": null,
+        "max_vram_gib": null,
+        "peak_receive_mbps": 5692.798,
+        "peak_send_mbps": 500.379
+      },
+      "interval": {
+        "samples": 120,
+        "duration_s": 238.8,
+        "longest_gap_s": 2.0,
+        "mean_cpu_pct": 6.5,
+        "max_ram_gib": 1.9,
+        "median_gpu_pct": null,
+        "gpu_samples": 0,
+        "gpu_at_least_80_pct": null,
+        "max_vram_gib": null,
+        "peak_receive_mbps": 1593.619,
+        "peak_send_mbps": 5.372
+      }
+    }
+  ]
+}

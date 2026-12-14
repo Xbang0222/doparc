@@ -1,0 +1,2574 @@
+{
+  "summary": {
+    "clean": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 4,
+      "passed": 1,
+      "wrong_pass": 0,
+      "within_1km": 5,
+      "both_aircraft": 4,
+      "joint_1km": 4
+    },
+    "telephone": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 2,
+      "passed": 1,
+      "wrong_pass": 0,
+      "within_1km": 6,
+      "both_aircraft": 6,
+      "joint_1km": 6
+    },
+    "aac_video": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 3,
+      "passed": 2,
+      "wrong_pass": 0,
+      "within_1km": 5,
+      "both_aircraft": 4,
+      "joint_1km": 4
+    },
+    "opus12": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 3,
+      "passed": 1,
+      "wrong_pass": 0,
+      "within_1km": 3,
+      "both_aircraft": 3,
+      "joint_1km": 3
+    },
+    "pink0": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 1,
+      "passed": 0,
+      "wrong_pass": 0,
+      "within_1km": 2,
+      "both_aircraft": 2,
+      "joint_1km": 2
+    },
+    "pink_minus10": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 0,
+      "passed": 0,
+      "wrong_pass": 0,
+      "within_1km": 2,
+      "both_aircraft": 2,
+      "joint_1km": 2
+    },
+    "speech": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 2,
+      "passed": 0,
+      "wrong_pass": 0,
+      "within_1km": 1,
+      "both_aircraft": 1,
+      "joint_1km": 1
+    },
+    "overlap": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 2,
+      "passed": 0,
+      "wrong_pass": 0,
+      "within_1km": 3,
+      "both_aircraft": 3,
+      "joint_1km": 3
+    },
+    "speech_only": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 0,
+      "passed": 0,
+      "wrong_pass": 0
+    },
+    "pink_only": {
+      "n": 20,
+      "same_site": 19,
+      "supported_both": 0,
+      "passed": 0,
+      "wrong_pass": 0
+    }
+  },
+  "rows": {
+    "clean": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3860792.1216133945,
+        "best_20_m": 2164711.319001295,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2302575.198500392,
+        "best_20_m": 1165097.059039344,
+        "matched": 0,
+        "supported": 2
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3297405.5213264767,
+        "best_20_m": 3297405.5213264767,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 3964736.2599460203,
+        "best_20_m": 1144627.7114176268,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 896435.1642596297,
+        "best_20_m": 896435.1642596297,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 4112176.9776700926,
+        "best_20_m": 4110885.5662580165,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 42.78999413088926,
+        "best_20_m": 42.78999413088926,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 661104.4590844361,
+        "best_20_m": 660893.3025624048,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": true,
+        "reasons": [],
+        "same_site": true,
+        "error_m": 91.55001289806842,
+        "best_20_m": 91.55001289806842,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 27.23930301123151,
+        "best_20_m": 27.23930301123151,
+        "matched": 1,
+        "supported": 1
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 4318899.465123819,
+        "best_20_m": 4318899.465123819,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1513208.511598742,
+        "best_20_m": 20018.986152274323,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 3947268.869620552,
+        "best_20_m": 3947268.869620552,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3888443.227637285,
+        "best_20_m": 3888443.227637285,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 73.54244059022001,
+        "best_20_m": 73.54244059022001,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 551.8652419429583,
+        "best_20_m": 551.8652419429583,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3564369.3674435257,
+        "best_20_m": 684715.7156512126,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2347131.390218239,
+        "best_20_m": 45.869274542923215,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2942274.6818620693,
+        "best_20_m": 1049276.8521209627,
+        "matched": 0,
+        "supported": 1
+      }
+    ],
+    "telephone": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3860790.8375591454,
+        "best_20_m": 2164711.319001295,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 2343347.5177966803,
+        "best_20_m": 1075766.5103203438,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3797957.3388137105,
+        "best_20_m": 1286959.7370316854,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 1490013.7799198923,
+        "best_20_m": 1490013.7799198923,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 706063.3588350661,
+        "best_20_m": 706063.3588350661,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 7,
+        "accepted": true,
+        "reasons": [],
+        "same_site": true,
+        "error_m": 80.37998636978891,
+        "best_20_m": 80.37998636978891,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 54560.05008043058,
+        "best_20_m": 45822.271827212266,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3081862.4115697755,
+        "best_20_m": 453256.76269237837,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 74.23298835703304,
+        "best_20_m": 74.23298835703304,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 45488.85811532145,
+        "best_20_m": 45488.85811532145,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 1146073.2645575083,
+        "best_20_m": 1146073.2645575083,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 234.77844468127833,
+        "best_20_m": 234.77844468127833,
+        "matched": 2,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 130.50184845459984,
+        "best_20_m": 130.50184845459984,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3847467.14659087,
+        "best_20_m": 71241.83352479893,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3279268.676345736,
+        "best_20_m": 987970.4245312363,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 588.6728499763178,
+        "best_20_m": 588.6728499763178,
+        "matched": 2,
+        "supported": 0
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2909080.976868379,
+        "best_20_m": 1517944.2402185886,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2317846.0273712915,
+        "best_20_m": 2317843.565014184,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 61.97521831032063,
+        "best_20_m": 61.97521831032063,
+        "matched": 2,
+        "supported": 1
+      }
+    ],
+    "aac_video": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1133147.7408066907,
+        "best_20_m": 113018.84127176645,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1165103.2690657782,
+        "best_20_m": 1165103.2690657782,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3297355.3550728187,
+        "best_20_m": 3297355.3550728187,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 3964732.4557392495,
+        "best_20_m": 1144606.990214375,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 4276355.888446593,
+        "best_20_m": 4033283.3527760613,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 4112183.7513990086,
+        "best_20_m": 4110942.927530358,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 42.78909145449178,
+        "best_20_m": 42.78909145449178,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3081872.129616385,
+        "best_20_m": 453256.76269237837,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": true,
+        "reasons": [],
+        "same_site": true,
+        "error_m": 81.65946123247632,
+        "best_20_m": 81.65946123247632,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 27.23930301123151,
+        "best_20_m": 27.23930301123151,
+        "matched": 1,
+        "supported": 1
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 4318897.595669724,
+        "best_20_m": 4318897.595669724,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 1513190.4464747591,
+        "best_20_m": 19996.593552906837,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 3947302.827207262,
+        "best_20_m": 3947302.827207262,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3888500.9873219067,
+        "best_20_m": 3888500.9873219067,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 16,
+        "accepted": true,
+        "reasons": [],
+        "same_site": true,
+        "error_m": 72.77108996138557,
+        "best_20_m": 72.77108996138557,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 473.30946333605215,
+        "best_20_m": 473.30946333605215,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3564379.3435599213,
+        "best_20_m": 684715.7156512126,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2486012.041171767,
+        "best_20_m": 811331.480111486,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 2370932.8072341224,
+        "best_20_m": 2298650.08485783,
+        "matched": 0,
+        "supported": 1
+      }
+    ],
+    "opus12": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1133178.789677399,
+        "best_20_m": 72594.19342496587,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 2302562.326770602,
+        "best_20_m": 1165097.059039344,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3910992.795641711,
+        "best_20_m": 2739578.7305138484,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": true,
+        "reasons": [],
+        "same_site": true,
+        "error_m": 118.81942252299629,
+        "best_20_m": 118.81942252299629,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 4112631.7853663275,
+        "best_20_m": 4112631.7853663275,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 4112206.0903066704,
+        "best_20_m": 1074652.3264556217,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 54531.91483489903,
+        "best_20_m": 54531.91483489903,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 660786.9868051165,
+        "best_20_m": 660786.187648287,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 2489573.309713722,
+        "best_20_m": 230.76877452186906,
+        "matched": 0,
+        "supported": 2
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1492129.3527275703,
+        "best_20_m": 1492129.3527275703,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 4318861.563216186,
+        "best_20_m": 4318861.563216186,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 1513220.3858788398,
+        "best_20_m": 19987.690244784655,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3947291.9281288823,
+        "best_20_m": 2459580.31227774,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3888434.4207692896,
+        "best_20_m": 3888434.4207692896,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 52.77213459269514,
+        "best_20_m": 52.77213459269514,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 447.00538806395394,
+        "best_20_m": 447.00538806395394,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3564393.3299611234,
+        "best_20_m": 981535.7248815927,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2347131.390218239,
+        "best_20_m": 811340.9829366149,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3984430.77423092,
+        "best_20_m": 1102598.905471021,
+        "matched": 0,
+        "supported": 1
+      }
+    ],
+    "pink0": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2501743.33964614,
+        "best_20_m": 2501743.33964614,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 2605690.8545907307,
+        "best_20_m": 1187533.428033252,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1463767.3036508411,
+        "best_20_m": 1463767.3036508411,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3875449.9164835424,
+        "best_20_m": 1517139.417887686,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3839103.934287593,
+        "best_20_m": 2918310.6929632826,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 4112194.753186248,
+        "best_20_m": 1074681.7438351144,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3837596.8415136393,
+        "best_20_m": 3837596.8415136393,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 2354179.6117838644,
+        "best_20_m": 2354179.6117838644,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 2489563.4596446813,
+        "best_20_m": 260.6706551513007,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 1498695.6405943204,
+        "best_20_m": 607885.5715006316,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 4318853.609062557,
+        "best_20_m": 4318853.609062557,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 1513202.9536010807,
+        "best_20_m": 25174.591617082115,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3947356.1503230073,
+        "best_20_m": 3947356.1503230073,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3888358.5345684914,
+        "best_20_m": 3888358.5345684914,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 73.36787069738887,
+        "best_20_m": 73.36787069738887,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 479.62094189549606,
+        "best_20_m": 479.62094189549606,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1509040.7886358295,
+        "best_20_m": 684760.880766019,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3063369.060370346,
+        "best_20_m": 611788.5236554726,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2290674.0545977177,
+        "best_20_m": 2290674.0545977177,
+        "matched": 0,
+        "supported": 1
+      }
+    ],
+    "pink_minus10": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 3781225.4398929826,
+        "best_20_m": 502248.1585162699,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 626900.394866606,
+        "best_20_m": 626900.394866606,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 4000701.31872169,
+        "best_20_m": 4000701.31872169,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3308608.4980367487,
+        "best_20_m": 3308608.4980367487,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 4315465.809314324,
+        "best_20_m": 4315417.19264857,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 1049174.3883480397,
+        "best_20_m": 1049174.3883480397,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 54504.86165952044,
+        "best_20_m": 54504.86165952044,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 546214.6703705346,
+        "best_20_m": 546214.6703705346,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 516402.156528855,
+        "best_20_m": 516402.156528855,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 4033308.122004765,
+        "best_20_m": 4033303.384438358,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1128002.9682891218,
+        "best_20_m": 1127997.5551855504,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1023481.8154558506,
+        "best_20_m": 1023481.8154558506,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1508403.8284227431,
+        "best_20_m": 1508403.8284227431,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 4271981.390385042,
+        "best_20_m": 3888084.958130008,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 53.59177438320247,
+        "best_20_m": 53.59177438320247,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 698.1239111824019,
+        "best_20_m": 698.1239111824019,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3364183.8834664836,
+        "best_20_m": 3364183.8834664836,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 909824.7476159206,
+        "best_20_m": 909824.7476159206,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 2370995.3090895773,
+        "best_20_m": 50199.32714578009,
+        "matched": 0,
+        "supported": 0
+      }
+    ],
+    "speech": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 4281630.667952468,
+        "best_20_m": 4281630.667952468,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3962660.4970467878,
+        "best_20_m": 3962660.4970467878,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3552053.321033334,
+        "best_20_m": 3552053.321033334,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3850542.8461801144,
+        "best_20_m": 2125414.4333327846,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 4112380.9768853593,
+        "best_20_m": 2351766.6964114597,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2908781.0327968826,
+        "best_20_m": 125.03128625109211,
+        "matched": 0,
+        "supported": 2
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 54544.373912749084,
+        "best_20_m": 54544.373912749084,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2897992.73106503,
+        "best_20_m": 2897992.73106503,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 509160.5918840637,
+        "best_20_m": 171.1322852036709,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2891518.0042763613,
+        "best_20_m": 2891518.0042763613,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 34702.690203853614,
+        "best_20_m": 34702.690203853614,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3597663.8784425706,
+        "best_20_m": 3597663.8784425706,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 3365687.710264559,
+        "best_20_m": 3365687.710264559,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 4093974.325730761,
+        "best_20_m": 3888349.214026248,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 65.68578894049388,
+        "best_20_m": 65.68578894049388,
+        "matched": 2,
+        "supported": 1
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2927469.9327250076,
+        "best_20_m": 443.3180266904972,
+        "matched": 0,
+        "supported": 2
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1509079.9827704001,
+        "best_20_m": 684712.0081412438,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3063367.794780617,
+        "best_20_m": 682533.6976018156,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 2370928.2323966334,
+        "best_20_m": 2290683.4772506873,
+        "matched": 0,
+        "supported": 1
+      }
+    ],
+    "overlap": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3024973.650392417,
+        "best_20_m": 57868.11844861704,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": false,
+        "error_m": null,
+        "best_20_m": null,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3964396.9571411703,
+        "best_20_m": 3964396.9571411703,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3909653.9832082368,
+        "best_20_m": 3554030.6088537346,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2227792.8829846126,
+        "best_20_m": 2227792.8829846126,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 624986.1908321556,
+        "best_20_m": 624984.7522902321,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 552486.6419317966,
+        "best_20_m": 552486.6419317966,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1503778.2202080723,
+        "best_20_m": 1503778.2202080723,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 2910189.9435894154,
+        "best_20_m": 2300223.8197210287,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3848501.9398920913,
+        "best_20_m": 57073.06109893457,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 1099465.2462942635,
+        "best_20_m": 1099465.2462942635,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2981754.69637415,
+        "best_20_m": 2981754.69637415,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 1513172.3813584049,
+        "best_20_m": 491396.4542583786,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 2309100.369356759,
+        "best_20_m": 2309100.369356759,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 3888506.588819166,
+        "best_20_m": 3888506.588819166,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 45.47029789737118,
+        "best_20_m": 45.47029789737118,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "error_m": 406.9515082169306,
+        "best_20_m": 406.9515082169306,
+        "matched": 2,
+        "supported": 2
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 2408975.6344776005,
+        "best_20_m": 2408975.6344776005,
+        "matched": 0,
+        "supported": 0
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "error_m": 4066609.8180478183,
+        "best_20_m": 4066609.8180478183,
+        "matched": 0,
+        "supported": 1
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "error_m": 39.69977568967376,
+        "best_20_m": 39.69977568967376,
+        "matched": 2,
+        "supported": 1
+      }
+    ],
+    "speech_only": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": false,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      }
+    ],
+    "pink_only": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 2,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": false,
+        "supported": 0
+      },
+      {
+        "pair": 3,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 6,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      }
+    ]
+  }
+}

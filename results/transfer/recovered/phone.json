@@ -1,0 +1,21 @@
+{
+  "input_count": 40,
+  "minimum_classifier": 0.5,
+  "minimum_curve": 2.0,
+  "parent": "aba98faef9a16523b53977b6367ce2f57ee7403dfb74bc1b311b065f22170c7f",
+  "results": {
+    "adjacent": 37,
+    "both": 37,
+    "curve": 39,
+    "n": 40,
+    "selected": 39
+  },
+  "schema": "dopgeo.passage-selection/1",
+  "seal": {
+    "detector": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+    "group": "phone",
+    "predictions": "375add879d58867a549b79385307cf1d512ee202452b8e991ec3c9ec473a5192",
+    "recover_short": true
+  },
+  "source": "10.5281/zenodo.24075029"
+}

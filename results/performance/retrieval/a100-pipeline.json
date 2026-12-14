@@ -1,0 +1,73 @@
+{
+  "device": "NVIDIA A100-SXM4-40GB",
+  "first": 1,
+  "last": 20,
+  "predictions": 40,
+  "inputs": "precomputed track banks and anonymous waveform files",
+  "included": [
+    "process startup",
+    "backend probe",
+    "waveform preprocessing",
+    "grid",
+    "ranking",
+    "output"
+  ],
+  "excluded": [
+    "remote provisioning",
+    "archive download",
+    "bank building",
+    "cross-machine sync",
+    "grading"
+  ],
+  "serial_seconds": [
+    88.173,
+    86.623
+  ],
+  "overlapped_seconds": [
+    67.4,
+    65.787
+  ],
+  "speedup": 1.3124103703814936,
+  "prediction_sha256": {
+    "utc/01.json": "b29a80e535c9b5dfaa7917f03796ae0c1d34827a127f12e799bf37e0bb51d3ff",
+    "utc/02.json": "831520ddac8b5177b92e9d80926d9b4f564632c3226d02559775340d21454746",
+    "utc/03.json": "140d1789c7c89752ad392a0af4707d455cbc639d52f97889699bb18dbd23366a",
+    "utc/04.json": "5e2603a9e588632597f680f56740928dd65e07e0fb48096205f98e5ef05cf3b9",
+    "utc/05.json": "d8173002c21db3e397d7f1de970dac97b9e7d4f81f88a7176938a68ebf42e0be",
+    "utc/06.json": "f2805671c4f59f584efd955648ecdc6428e96766102de566478a9ffc05abdd3a",
+    "utc/07.json": "f09010d47d9e765a0e26ea4879c0dd139b1f7bf1420561dcba748778b8b34649",
+    "utc/08.json": "e45b83272d52f1aeeefe95bb1b911e2a4e97ac5d0dda8c5ac66bbc98ecee0536",
+    "utc/09.json": "a0491b7e12deef4991e0a55d108c982cf6e497a0e35d0e813e754dbf79da6e82",
+    "utc/10.json": "d78f8d6a40c0bff959c51ebb58db666d53c830f9508ce7cd33d3c7b7077eaa73",
+    "utc/11.json": "9fceaca82d624711c4b06f3c2ae25576409296c8520a193ebec810faa57b6c89",
+    "utc/12.json": "edac4ac0e021a765a57d176c45e336e350600b2efacfcc0582a34728a96f2578",
+    "utc/13.json": "b167e7d600cc4346c621d7214f3640a5d6f3945dc1aff9be22ff776efc79817a",
+    "utc/14.json": "22d6ffc0d9aa47271882dbf11c0ff8d5f57a11648483aa41ce51bca5f344ebca",
+    "utc/15.json": "d72ea85d43e3367011ae67601a025506b03b9cd1564159c89c7ba26c91ff4cf1",
+    "utc/16.json": "ef060daeeec5b95e085e9a40390ee3c3ea7ba62f2fbb02f7c965e3b7bbc47790",
+    "utc/17.json": "74c1dc555c054570fb241cfdeeb0dcec6f13f2b1dd7feb0e5cdd987672438c12",
+    "utc/18.json": "6a7699e00d3248a1c286d2b48a3ffe457fdcddf2d4e2abe2ff12cac77d979ba3",
+    "utc/19.json": "b8e6ed34647d281259ceb788a51d0779e820db2317dd0df086ca4659fc3d314b",
+    "utc/20.json": "2eb7f9fad512353d7783f0e1e7cd05ab9ab642b69cd1f57aa7ec7aa253fd6845",
+    "control/01.json": "eafad5e74526a17499f06970d209fe746b554d6b78ed83e53bf5f175a0743712",
+    "control/02.json": "32e046fbe67d6e44164df6c5404b63a22f51f02e783fbe05d075b62aff78adfa",
+    "control/03.json": "5b29d9bf0af265ae43d826ad0ed077062935da86d9530b6472cca46c65e6b184",
+    "control/04.json": "c72a513b76784bbd8dcf1a421b6b725d7b4b94e457a66e2e53c7a5b26495fe85",
+    "control/05.json": "7abef88c32d61d15c7a0827fa2d39676adf7e3e01029ab613f80f5597e6484bd",
+    "control/06.json": "edd0493c82ba6681063876246875ae5837fc5c3474e78a318b4a4106b8eb1fc8",
+    "control/07.json": "98d6b9f16131aee8f9ecca203f6e041358b67e0a21698030e159090328d380e4",
+    "control/08.json": "17cf112e0435d79ff9d3744409eb50e25d365e999f0d07b526d08e117799c667",
+    "control/09.json": "bf91fddd8ccea208261aef34d86f7665bebd011b569e3d55804e3aed9318898a",
+    "control/10.json": "a08e8b5709cabd40ec4ae227f8c3c8ac558456ba87dac4609de626f34fc3659d",
+    "control/11.json": "0ecd91193824de13aeb5f78d67111a3150028e2a1a1eda7e9d3a73ca166a3c5c",
+    "control/12.json": "e178593db4c3d3e198144d10d0061ffd7104f3138155010b7628b9655745f156",
+    "control/13.json": "bde417525a56bd6719631bc3561bdf75df54b742d55470323fbaa3196b16e22f",
+    "control/14.json": "c20a2baedb8ba58ddc2b4c652d5ff36cb7ca2ee86d9d15dae970f6b99ae49206",
+    "control/15.json": "e4ed20aa551b1f046212ed61b1e1cae86973a60e4c5c614432749db320cc2810",
+    "control/16.json": "179b87d8f854dd00ee2d9889d11de017aa7e41b27684efa535b440fe1fe4876a",
+    "control/17.json": "b405f01a4854db153c251d02d661f1f40da362ec068b9f15efe6f1f64ded758f",
+    "control/18.json": "8407c24acf7b046262ba697408bc7e08f6a2f568b09314e40b7f9dbfbfef8910",
+    "control/19.json": "be6fc21df6fe563c5add608398e9f24d5d5db4082075991a0dd9e7efafdc1a82",
+    "control/20.json": "58fd84102ffd3f68fdfbae26f21032cf8c6ee81a257cf5c84c8668d855727d6b"
+  }
+}

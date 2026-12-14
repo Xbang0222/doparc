@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.csv text eol=lf
+uv.lock linguist-generated=true
+native/Cargo.lock linguist-generated=true
+results/overview/** linguist-generated=true
+results/**/*.json linguist-generated=true

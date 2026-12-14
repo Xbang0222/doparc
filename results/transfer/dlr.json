@@ -1,0 +1,46 @@
+{
+  "dataset": "10.5281/zenodo.20494053",
+  "md5": "1fb08d67965550d26d5b35abaf71f3f3",
+  "microphones": 231,
+  "sample_rate_hz": 48192.0,
+  "independent_flights": 1,
+  "disjoint_pairs": 109,
+  "angles": [
+    60,
+    90,
+    120
+  ],
+  "sound_speed_m_s": 339.8900146484375,
+  "matched": {
+    "median_abs_ms": 0.06400717073432007,
+    "within_half_ms": 312,
+    "n": 327
+  },
+  "reversed": {
+    "median_abs_ms": 2.4910748196284174,
+    "within_half_ms": 115,
+    "n": 327
+  },
+  "zero_lag": {
+    "median_abs_ms": 1.3487715803452855,
+    "within_half_ms": 117,
+    "n": 327
+  },
+  "by_angle": [
+    {
+      "median_abs_ms": 0.046900646971190056,
+      "within_half_ms": 105,
+      "n": 109
+    },
+    {
+      "median_abs_ms": 0.09036209161955584,
+      "within_half_ms": 105,
+      "n": 109
+    },
+    {
+      "median_abs_ms": 0.08344221038355301,
+      "within_half_ms": 102,
+      "n": 109
+    }
+  ]
+}

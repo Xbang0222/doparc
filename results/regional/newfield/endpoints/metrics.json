@@ -1,0 +1,3662 @@
+{
+  "parent": "bbb4eb58cf12cf3f82d0181a06bac093beb2e63fcef4beaea4ab00b67106111b",
+  "phone": {
+    "carrier-fine": "89cedf16ece99eeadb7213670ea3a1d87abe22fbcff811b1a25daec49eb9fe86",
+    "v1": "7bf0339c4721ec985625df6292c3bfcc6268af916c86322b660ab3da0827ec90"
+  },
+  "primary_hz": 2,
+  "rows": {
+    "control": {
+      "dense": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "drift": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "knots": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "minus15": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "minus5": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "mix": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "original": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 9
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 10
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "phase": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "phone-carrier-fine": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 9
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 10
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": true,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 17
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 18
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 19
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 20
+        }
+      ],
+      "phone-v1": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 9
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 10
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 17
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 18
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 19
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 20
+        }
+      ]
+    },
+    "utc": {
+      "dense": [
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 16
+        }
+      ],
+      "drift": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "knots": [
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 16
+        }
+      ],
+      "minus15": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 16
+        }
+      ],
+      "minus5": [
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 16
+        }
+      ],
+      "mix": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": true,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 16
+        }
+      ],
+      "original": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 9
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 10
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "phase": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 16
+        }
+      ],
+      "phone-carrier-fine": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 9
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 10
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 16
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": true,
+            "4": true,
+            "legacy": true
+          },
+          "correct": true,
+          "number": 17
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 18
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 19
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 20
+        }
+      ],
+      "phone-v1": [
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 1
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 2
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 3
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 4
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 5
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 6
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 7
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 8
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 9
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 10
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 11
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 12
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 13
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 14
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": false,
+          "number": 15
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 16
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 17
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 18
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 19
+        },
+        {
+          "acceptance": {
+            "1": false,
+            "2": false,
+            "4": false,
+            "legacy": false
+          },
+          "correct": true,
+          "number": 20
+        }
+      ]
+    }
+  },
+  "schema": "dopgeo.endpoint-audit/1",
+  "seals": "cfd7dc055351fbf63e92fff9bbe325d42b4e46c2bc53288cd7b31235f7a1cef5",
+  "summary": {
+    "control": {
+      "dense": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 5,
+            "correct": 0,
+            "wrong": 5
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "drift": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "knots": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 5,
+            "correct": 0,
+            "wrong": 5
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "minus15": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 2,
+            "correct": 0,
+            "wrong": 2
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "minus5": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 6,
+            "correct": 0,
+            "wrong": 6
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "mix": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "original": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "hit": 0,
+        "n": 16
+      },
+      "phase": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "phone-carrier-fine": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 1,
+            "correct": 0,
+            "wrong": 1
+          },
+          "legacy": {
+            "accepted": 1,
+            "correct": 0,
+            "wrong": 1
+          }
+        },
+        "hit": 0,
+        "n": 20
+      },
+      "phone-v1": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 1,
+            "correct": 0,
+            "wrong": 1
+          }
+        },
+        "hit": 0,
+        "n": 20
+      }
+    },
+    "utc": {
+      "dense": {
+        "gates": {
+          "1": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          }
+        },
+        "hit": 14,
+        "n": 14
+      },
+      "drift": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        },
+        "hit": 9,
+        "n": 14
+      },
+      "knots": {
+        "gates": {
+          "1": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          }
+        },
+        "hit": 14,
+        "n": 14
+      },
+      "minus15": {
+        "gates": {
+          "1": {
+            "accepted": 3,
+            "correct": 3,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 5,
+            "correct": 5,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 5,
+            "correct": 5,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 8,
+            "correct": 8,
+            "wrong": 0
+          }
+        },
+        "hit": 13,
+        "n": 14
+      },
+      "minus5": {
+        "gates": {
+          "1": {
+            "accepted": 11,
+            "correct": 11,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 11,
+            "correct": 11,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 13,
+            "correct": 13,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 14,
+            "correct": 14,
+            "wrong": 0
+          }
+        },
+        "hit": 14,
+        "n": 14
+      },
+      "mix": {
+        "gates": {
+          "1": {
+            "accepted": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 2,
+            "correct": 2,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 3,
+            "correct": 3,
+            "wrong": 0
+          }
+        },
+        "hit": 6,
+        "n": 14
+      },
+      "original": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "hit": 0,
+        "n": 16
+      },
+      "phase": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "hit": 0,
+        "n": 14
+      },
+      "phone-carrier-fine": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 1,
+            "correct": 1,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 2,
+            "correct": 2,
+            "wrong": 0
+          }
+        },
+        "hit": 3,
+        "n": 20
+      },
+      "phone-v1": {
+        "gates": {
+          "1": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "2": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "4": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          },
+          "legacy": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0
+          }
+        },
+        "hit": 12,
+        "n": 20
+      }
+    }
+  }
+}

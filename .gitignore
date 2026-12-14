@@ -1,0 +1,81 @@
+# 大文件和中间结果不进仓库
+data/
+/runs/
+/SOURCE.json
+# 合成基准（dopgeo bench make 的输出：每题约 10 MB 录音 + 搜索结果）
+bench/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+# 运行日志（结果以 summary.json 为准）
+*.log
+# 本地临时
+.ruff_cache/
+.mypy_cache/
+# 测试 / 覆盖率 / 构建产物
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+dist/
+logs_colab/
+# 私有录音、研究者工作目录与候选排名不得进入公开结果
+artifacts/
+*.[wW][aA][vV]
+*.[fF][lL][aA][cC]
+*.[mM]4[aA]
+*.[mM][pP]4
+*.[mM][pP]3
+*.[mM][oO][vV]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[wW][eE][bB][mM]
+*.[aA][aA][cC]
+*.[mM][kK][vV]
+*.pcm
+*.aiff
+*.amr
+*.m4v
+private-ranking.json
+**/study.json
+**/.env
+**/.env.*
+**/*.partial
+**/node_modules/
+# Native wheel build directories and temporary research outputs
+/native/target/
+/native/.venv/
+*.whl
+*.pyo
+*.dylib
+*.so
+*.pyd
+*.part
+*.pem
+*.key
+*.p12
+.cache/
+# 数据、安装目录、研究包及本地身份文件
+.wheel-env/
+.private/
+*.parquet
+*.npy
+*.npz
+*.h5
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.incomplete
+*.caf
+*.avi
+id_ed25519
+id_rsa
+credentials.json
+cookies.txt

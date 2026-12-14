@@ -1,0 +1,168 @@
+{
+  "input_count": 6,
+  "minimum_classifier": 0.5,
+  "minimum_curve": 2.0,
+  "results": {
+    "30": {
+      "hours": [
+        {
+          "negative": 0,
+          "number": 1,
+          "positive": 4,
+          "recommended": 4,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 2,
+          "positive": 4,
+          "recommended": 4,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 3,
+          "positive": 4,
+          "recommended": 4,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 4,
+          "positive": 4,
+          "recommended": 4,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 5,
+          "positive": 4,
+          "recommended": 4,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 6,
+          "positive": 4,
+          "recommended": 4,
+          "unclear": 0
+        }
+      ],
+      "negative": {
+        "adjacent": 26,
+        "both": 1,
+        "curve": 1,
+        "n": 456,
+        "selected": 0
+      },
+      "one_or_more_blocks": {
+        "adjacent": 143,
+        "both": 43,
+        "curve": 45,
+        "n": 187,
+        "selected": 24
+      },
+      "positive": {
+        "adjacent": 130,
+        "both": 43,
+        "curve": 45,
+        "n": 153,
+        "selected": 24
+      },
+      "recommended": 24,
+      "seconds": 30,
+      "two_or_more": 6,
+      "unclear": {
+        "adjacent": 15,
+        "both": 0,
+        "curve": 0,
+        "n": 111,
+        "selected": 0
+      }
+    },
+    "90": {
+      "hours": [
+        {
+          "negative": 0,
+          "number": 1,
+          "positive": 0,
+          "recommended": 0,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 2,
+          "positive": 1,
+          "recommended": 1,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 3,
+          "positive": 2,
+          "recommended": 2,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 4,
+          "positive": 3,
+          "recommended": 3,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 5,
+          "positive": 1,
+          "recommended": 1,
+          "unclear": 0
+        },
+        {
+          "negative": 0,
+          "number": 6,
+          "positive": 1,
+          "recommended": 1,
+          "unclear": 0
+        }
+      ],
+      "negative": {
+        "adjacent": 17,
+        "both": 0,
+        "curve": 0,
+        "n": 115,
+        "selected": 0
+      },
+      "one_or_more_blocks": {
+        "adjacent": 80,
+        "both": 8,
+        "curve": 8,
+        "n": 105,
+        "selected": 8
+      },
+      "positive": {
+        "adjacent": 77,
+        "both": 8,
+        "curve": 8,
+        "n": 94,
+        "selected": 8
+      },
+      "recommended": 8,
+      "seconds": 90,
+      "two_or_more": 2,
+      "unclear": {
+        "adjacent": 4,
+        "both": 0,
+        "curve": 0,
+        "n": 31,
+        "selected": 0
+      }
+    }
+  },
+  "schema": "dopgeo.passage-selection/1",
+  "seal": {
+    "detector": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+    "group": "stream",
+    "predictions": "267e1f383c062cee5bb1cbd5e0b2256bcf8356441de00cf0b3bf0fe85ba07a7d"
+  },
+  "source": "10.5281/zenodo.8371595"
+}

@@ -1,0 +1,283 @@
+{
+  "runs": [
+    {
+      "args": {
+        "arm": "us50",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-01",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "a80b0966b6dec672a238a385173daf627bac384de1b555b309fdd436802175b6",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 18096663,
+      "seconds": 63.7067387529969,
+      "size": 443367281
+    },
+    {
+      "args": {
+        "arm": "world",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-01",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "a80b0966b6dec672a238a385173daf627bac384de1b555b309fdd436802175b6",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 46158328,
+      "seconds": 71.99558137300119,
+      "size": 1144027797
+    },
+    {
+      "args": {
+        "arm": "world_z6",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-01",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "a80b0966b6dec672a238a385173daf627bac384de1b555b309fdd436802175b6",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 46158328,
+      "seconds": 94.29974560399933,
+      "size": 1001563726
+    },
+    {
+      "args": {
+        "arm": "dopplerprint",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-01",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "a80b0966b6dec672a238a385173daf627bac384de1b555b309fdd436802175b6",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 46096568,
+      "seconds": 88.92047389100117,
+      "size": 1114688493
+    },
+    {
+      "args": {
+        "arm": "world",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-02",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "4bed58ab2e978e5e64f3c848d700ef2982725b0b969e039d795b24d7e0fc6fc1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 50885279,
+      "seconds": 79.4174564269997,
+      "size": 1261536011
+    },
+    {
+      "args": {
+        "arm": "world_z6",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-02",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "4bed58ab2e978e5e64f3c848d700ef2982725b0b969e039d795b24d7e0fc6fc1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 50885279,
+      "seconds": 106.85825949999708,
+      "size": 1104312927
+    },
+    {
+      "args": {
+        "arm": "dopplerprint",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-02",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "4bed58ab2e978e5e64f3c848d700ef2982725b0b969e039d795b24d7e0fc6fc1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 50815427,
+      "seconds": 92.25116719699872,
+      "size": 1215282700
+    },
+    {
+      "args": {
+        "arm": "us50",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-02",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "4bed58ab2e978e5e64f3c848d700ef2982725b0b969e039d795b24d7e0fc6fc1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 22568414,
+      "seconds": 65.47797342599733,
+      "size": 551472866
+    },
+    {
+      "args": {
+        "arm": "world_z6",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-03",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f6d40088cd5525c17822787b3ca792ef941fdf82ea2ee72bd0635cc212faa9c1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 53320898,
+      "seconds": 117.24259226899812,
+      "size": 1154860980
+    },
+    {
+      "args": {
+        "arm": "dopplerprint",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-03",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f6d40088cd5525c17822787b3ca792ef941fdf82ea2ee72bd0635cc212faa9c1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 53242861,
+      "seconds": 99.0329988880003,
+      "size": 1247501566
+    },
+    {
+      "args": {
+        "arm": "us50",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-03",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f6d40088cd5525c17822787b3ca792ef941fdf82ea2ee72bd0635cc212faa9c1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 24318668,
+      "seconds": 65.74926252200021,
+      "size": 591302786
+    },
+    {
+      "args": {
+        "arm": "world",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-03",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f6d40088cd5525c17822787b3ca792ef941fdf82ea2ee72bd0635cc212faa9c1",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 53320898,
+      "seconds": 83.4376469029994,
+      "size": 1317705465
+    },
+    {
+      "args": {
+        "arm": "dopplerprint",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-04",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f9faeadae6d4963a6e7db5a797f31b9928267f9e827438128d50217c69618b35",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 54650598,
+      "seconds": 101.56972861800023,
+      "size": 1261004564
+    },
+    {
+      "args": {
+        "arm": "us50",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-04",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f9faeadae6d4963a6e7db5a797f31b9928267f9e827438128d50217c69618b35",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 25576313,
+      "seconds": 68.51893374300198,
+      "size": 619442763
+    },
+    {
+      "args": {
+        "arm": "world",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-04",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f9faeadae6d4963a6e7db5a797f31b9928267f9e827438128d50217c69618b35",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 54734694,
+      "seconds": 112.15069573599976,
+      "size": 1351574145
+    },
+    {
+      "args": {
+        "arm": "world_z6",
+        "arrow": "26.0.1",
+        "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+        "day": "2024-09-04",
+        "orjson": "3.13.0",
+        "python": "3.12.3",
+        "source": "f9faeadae6d4963a6e7db5a797f31b9928267f9e827438128d50217c69618b35",
+        "types": "cdfd0205f9925302b1a6cd6c266f5409cfd387a2eda2a3a9e51fb86bc2801514",
+        "workers": 7
+      },
+      "points": 54734694,
+      "seconds": 113.55613352599903,
+      "size": 1184419353
+    }
+  ],
+  "schema": "dopgeo.index-scope/1",
+  "totals": {
+    "dopplerprint": {
+      "points": 204805454,
+      "seconds": 381.7743685940004,
+      "size": 4838477323
+    },
+    "us50": {
+      "points": 90560058,
+      "seconds": 263.4529084439964,
+      "size": 2205585696
+    },
+    "world": {
+      "points": 205099199,
+      "seconds": 347.00138043900006,
+      "size": 5074843418
+    },
+    "world_z6": {
+      "points": 205099199,
+      "seconds": 431.95673089899356,
+      "size": 4445156986
+    }
+  }
+}

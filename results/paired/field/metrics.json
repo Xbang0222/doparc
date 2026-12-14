@@ -1,0 +1,618 @@
+{
+  "dataset": "field",
+  "n": 10,
+  "paired": {
+    "both": 0,
+    "dopgeo": 0,
+    "dopplerprint": 0,
+    "neither": 10
+  },
+  "results": {
+    "control": {
+      "dopgeo": {
+        "rows": [
+          {
+            "checks": 0,
+            "error_m": 1554246.3109712116,
+            "events": 4,
+            "group": 1,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 2,
+            "used": 2
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 2,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 3,
+            "error_m": 1465732.068592994,
+            "events": 8,
+            "group": 3,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 4,
+            "used": 4
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 4,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 2,
+            "group": 5,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 6,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 2,
+            "error_m": 54585.47553858691,
+            "events": 3,
+            "group": 7,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 2,
+            "used": 2
+          },
+          {
+            "checks": 1,
+            "error_m": 908893.6201190285,
+            "events": 4,
+            "group": 8,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 4,
+            "used": 4
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 9,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 10,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          }
+        ],
+        "summary": {
+          "accepted_hit": 0,
+          "at_least_two": 5,
+          "declined_hit": 0,
+          "detected": 10,
+          "median_m": 1187312.8443560111,
+          "n": 10,
+          "passed": 0,
+          "positioned": 4,
+          "primary": 0,
+          "reported": 0,
+          "selected_two": 4,
+          "states": {
+            "inconclusive": 4,
+            "not_searched": 6
+          },
+          "visible_hit": 0,
+          "within_1000m": 0,
+          "within_100m": 0,
+          "within_250m": 0,
+          "within_500m": 0,
+          "wrong_pass": 0
+        }
+      },
+      "dopplerprint": {
+        "rows": [
+          {
+            "error_m": null,
+            "events": 15,
+            "group": 1,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 4,
+            "group": 2,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": 1384434.9061656941,
+            "events": 25,
+            "group": 3,
+            "passed": true,
+            "reported": true,
+            "status": "found",
+            "tracks": 2,
+            "unexplained": 1,
+            "used": 3
+          },
+          {
+            "error_m": null,
+            "events": 8,
+            "group": 4,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 26,
+            "group": 5,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 19,
+            "group": 6,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 17,
+            "group": 7,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 33,
+            "group": 8,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 6,
+            "group": 9,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 4,
+            "group": 10,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          }
+        ],
+        "summary": {
+          "accepted_hit": 0,
+          "at_least_two": 10,
+          "declined_hit": 0,
+          "detected": 10,
+          "median_m": 1384434.9061656941,
+          "n": 10,
+          "passed": 1,
+          "positioned": 1,
+          "primary": 0,
+          "reported": 1,
+          "selected_two": 1,
+          "states": {
+            "found": 1,
+            "needs_input": 9
+          },
+          "visible_hit": 0,
+          "within_1000m": 0,
+          "within_100m": 0,
+          "within_250m": 0,
+          "within_500m": 0,
+          "wrong_pass": 1
+        }
+      }
+    },
+    "utc": {
+      "dopgeo": {
+        "rows": [
+          {
+            "checks": 0,
+            "error_m": 3279901.596596495,
+            "events": 4,
+            "group": 1,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 2,
+            "used": 2
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 2,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 2,
+            "error_m": 1483068.7323504935,
+            "events": 8,
+            "group": 3,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 4,
+            "used": 4
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 4,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 2,
+            "group": 5,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 6,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 2,
+            "error_m": 395808.0912057338,
+            "events": 3,
+            "group": 7,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 2,
+            "used": 2
+          },
+          {
+            "checks": 1,
+            "error_m": 489017.2887472597,
+            "events": 4,
+            "group": 8,
+            "passed": false,
+            "reported": false,
+            "status": "inconclusive",
+            "tracks": 4,
+            "used": 4
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 9,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          },
+          {
+            "checks": 0,
+            "error_m": null,
+            "events": 1,
+            "group": 10,
+            "passed": false,
+            "reported": false,
+            "status": "not_searched",
+            "tracks": 0,
+            "used": 1
+          }
+        ],
+        "summary": {
+          "accepted_hit": 0,
+          "at_least_two": 5,
+          "declined_hit": 0,
+          "detected": 10,
+          "median_m": 986043.0105488766,
+          "n": 10,
+          "passed": 0,
+          "positioned": 4,
+          "primary": 0,
+          "reported": 0,
+          "selected_two": 4,
+          "states": {
+            "inconclusive": 4,
+            "not_searched": 6
+          },
+          "visible_hit": 0,
+          "within_1000m": 0,
+          "within_100m": 0,
+          "within_250m": 0,
+          "within_500m": 0,
+          "wrong_pass": 0
+        }
+      },
+      "dopplerprint": {
+        "rows": [
+          {
+            "error_m": null,
+            "events": 15,
+            "group": 1,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 4,
+            "group": 2,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": 1951488.9601234095,
+            "events": 25,
+            "group": 3,
+            "passed": false,
+            "reported": true,
+            "status": "inconclusive",
+            "tracks": 3,
+            "unexplained": 0,
+            "used": 3
+          },
+          {
+            "error_m": null,
+            "events": 8,
+            "group": 4,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 26,
+            "group": 5,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": 2830405.790521624,
+            "events": 19,
+            "group": 6,
+            "passed": false,
+            "reported": true,
+            "status": "inconclusive",
+            "tracks": 2,
+            "unexplained": 0,
+            "used": 2
+          },
+          {
+            "error_m": null,
+            "events": 17,
+            "group": 7,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": 537663.8884097259,
+            "events": 33,
+            "group": 8,
+            "passed": true,
+            "reported": true,
+            "status": "found",
+            "tracks": 3,
+            "unexplained": 0,
+            "used": 3
+          },
+          {
+            "error_m": null,
+            "events": 6,
+            "group": 9,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          },
+          {
+            "error_m": null,
+            "events": 4,
+            "group": 10,
+            "passed": false,
+            "reported": false,
+            "status": "needs_input",
+            "tracks": 0,
+            "unexplained": 0,
+            "used": 0
+          }
+        ],
+        "summary": {
+          "accepted_hit": 0,
+          "at_least_two": 10,
+          "declined_hit": 0,
+          "detected": 10,
+          "median_m": 1951488.9601234095,
+          "n": 10,
+          "passed": 1,
+          "positioned": 3,
+          "primary": 0,
+          "reported": 3,
+          "selected_two": 3,
+          "states": {
+            "found": 1,
+            "inconclusive": 2,
+            "needs_input": 7
+          },
+          "visible_hit": 0,
+          "within_1000m": 0,
+          "within_100m": 0,
+          "within_250m": 0,
+          "within_500m": 0,
+          "wrong_pass": 1
+        }
+      }
+    }
+  },
+  "schema": "dopgeo.paired/1",
+  "seal_sha256": "37c9465a96c8fd9b69a58d042c894ae7e72401a96a2c2268cb0eef81b4474829",
+  "source": {
+    "counts": {
+      "jets": 1,
+      "props": 9
+    },
+    "credits": [
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.20820914"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.20841514"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.20990631"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.21504701"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.21712174"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.21743960"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.21775033"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.21802296"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.21890486"
+      },
+      {
+        "creators": "Winter, Henry; Severino, MaryKay; Volunteer Scientist",
+        "doi": "10.5281/zenodo.22059635"
+      }
+    ],
+    "license": "CC BY 4.0",
+    "selection": "50c2862e9a8ef51d9e87c9ee2ab5ef7cbdee9db0cbcb35461f8ddafb6dba44d0",
+    "source": "Eclipse Soundscapes"
+  }
+}

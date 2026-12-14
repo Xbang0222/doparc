@@ -1,0 +1,49 @@
+{
+  "clock": {
+    "fine": 1,
+    "high": 30,
+    "low": -30,
+    "peaks": 2,
+    "step": 5
+  },
+  "count": 18,
+  "dataset": "park",
+  "inputs": {
+    "original": "dc7d3cfd8b5451aa7fd91ce4d9788636fc090854ba0156fb23d523af7934c33c",
+    "wrong": "c1af1062a6803f52c47d97999cc89bbd77c0b5feb4b43a8264a212ab21eb1d89"
+  },
+  "modes": [
+    "original",
+    "wrong"
+  ],
+  "plan": {
+    "batch": 131072,
+    "boundary_retries": 0,
+    "grid": {
+      "radius": 15000,
+      "spacing": 1000
+    },
+    "harmonic_weight": 0.0,
+    "high_hz": 1250,
+    "low_hz": 80,
+    "motion": "reported",
+    "observer_height": 2.0,
+    "stages": [
+      [
+        384,
+        1000,
+        200
+      ],
+      [
+        96,
+        240,
+        40
+      ],
+      [
+        32,
+        60,
+        10
+      ]
+    ]
+  }
+}

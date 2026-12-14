@@ -1,0 +1,21 @@
+# 输入描线是 t,f 两列，单位为相对于本段第一个样本的秒和 Hz。
+[time]
+day = "2026-05-17"
+delta_s = 390.0
+
+[adsb]
+parquet = "../data/days/2026-05-17.parquet"
+
+[dem]
+cache = "../data/terrain"
+
+[search]
+backend = "auto"
+full = true
+workers = 1  # 新启动的 Linux 进程可并行做首级准备
+
+[[event]]
+trace = "../data/example/a.csv"
+
+[[event]]
+trace = "../data/example/b.csv"

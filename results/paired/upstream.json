@@ -1,0 +1,108 @@
+{
+  "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+  "config": "2b86444db0fbb71ef724e2400055d6a4ba5514a3328fae922bc1059decf833d2",
+  "counts": {
+    "held": 12,
+    "identical_wav": 40,
+    "recalled": 38
+  },
+  "origin": "10.5281/zenodo.23424278",
+  "results": {
+    "discovered": {
+      "all": {
+        "contains": 35,
+        "correct": 34,
+        "gpu": 39,
+        "median_m": 418.2857648255897,
+        "n": 40,
+        "official_correct": 31,
+        "official_known": 35,
+        "returned": 39,
+        "upper_median_m": 418.2857648255897,
+        "within_100m": 5,
+        "within_1km": 29,
+        "within_250m": 14,
+        "within_500m": 25
+      },
+      "dev": {
+        "contains": 24,
+        "correct": 23,
+        "gpu": 28,
+        "median_m": 428.2467067806723,
+        "n": 28,
+        "official_correct": 22,
+        "official_known": 25,
+        "returned": 28,
+        "upper_median_m": 428.3430372781104,
+        "within_100m": 2,
+        "within_1km": 20,
+        "within_250m": 10,
+        "within_500m": 17
+      },
+      "test": {
+        "contains": 11,
+        "correct": 11,
+        "gpu": 11,
+        "median_m": 367.0528704775371,
+        "n": 12,
+        "official_correct": 9,
+        "official_known": 10,
+        "returned": 11,
+        "upper_median_m": 367.0528704775371,
+        "within_100m": 3,
+        "within_1km": 9,
+        "within_250m": 4,
+        "within_500m": 8
+      }
+    },
+    "oracle": {
+      "all": {
+        "contains": 34,
+        "correct": 34,
+        "gpu": 40,
+        "median_m": 201.18777102302772,
+        "n": 40,
+        "official_correct": 34,
+        "official_known": 40,
+        "returned": 40,
+        "upper_median_m": 206.90312349503031,
+        "within_100m": 7,
+        "within_1km": 29,
+        "within_250m": 22,
+        "within_500m": 27
+      },
+      "dev": {
+        "contains": 23,
+        "correct": 23,
+        "gpu": 28,
+        "median_m": 254.85591361964325,
+        "n": 28,
+        "official_correct": 23,
+        "official_known": 28,
+        "returned": 28,
+        "upper_median_m": 299.91351942927236,
+        "within_100m": 5,
+        "within_1km": 19,
+        "within_250m": 14,
+        "within_500m": 17
+      },
+      "test": {
+        "contains": 11,
+        "correct": 11,
+        "gpu": 12,
+        "median_m": 186.44254520322062,
+        "n": 12,
+        "official_correct": 11,
+        "official_known": 12,
+        "returned": 12,
+        "upper_median_m": 195.47241855102516,
+        "within_100m": 2,
+        "within_1km": 10,
+        "within_250m": 8,
+        "within_500m": 10
+      }
+    }
+  },
+  "revision": "c271b82c683ee1c86f7198a3c27ebafdad93a90a",
+  "schema": "dopgeo.upstream/1"
+}

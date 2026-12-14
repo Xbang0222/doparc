@@ -1,0 +1,972 @@
+{
+  "base": "f7f4db8f723377c01c006c59b0de21d90f43d62000a217576d7a793fcaf92a2f",
+  "choices": {
+    "00/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          2
+        ],
+        "recovered": [
+          2
+        ],
+        "strongest_three": [
+          0,
+          2,
+          3
+        ],
+        "strongest_two": [
+          2,
+          3
+        ]
+      },
+      "neighbors": 2
+    },
+    "00/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          2
+        ],
+        "recovered": [
+          2
+        ],
+        "strongest_three": [
+          0,
+          2,
+          3
+        ],
+        "strongest_two": [
+          2,
+          3
+        ]
+      },
+      "neighbors": 1
+    },
+    "01/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          1
+        ],
+        "recovered": [
+          0,
+          1
+        ],
+        "strongest_three": [
+          0,
+          1,
+          3
+        ],
+        "strongest_two": [
+          0,
+          1
+        ]
+      },
+      "neighbors": 0
+    },
+    "01/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          1
+        ],
+        "recovered": [
+          0,
+          1
+        ],
+        "strongest_three": [
+          0,
+          1,
+          3
+        ],
+        "strongest_two": [
+          0,
+          1
+        ]
+      },
+      "neighbors": 2
+    },
+    "02/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "recovered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          0,
+          1,
+          2
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 1
+    },
+    "02/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "recovered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          0,
+          1,
+          2
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 0
+    },
+    "03/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          1,
+          2
+        ],
+        "recovered": [
+          1,
+          2
+        ],
+        "strongest_three": [
+          0,
+          1,
+          2
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 0
+    },
+    "03/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          1,
+          2
+        ],
+        "recovered": [
+          1,
+          2
+        ],
+        "strongest_three": [
+          0,
+          1,
+          2
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 0
+    },
+    "04/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          2
+        ],
+        "recovered": [
+          1,
+          2
+        ],
+        "strongest_three": [
+          1,
+          2,
+          3
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 0
+    },
+    "04/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          2
+        ],
+        "recovered": [
+          1,
+          2
+        ],
+        "strongest_three": [
+          1,
+          2,
+          3
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 1
+    },
+    "05/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [],
+        "recovered": [],
+        "strongest_three": [
+          0,
+          1,
+          3
+        ],
+        "strongest_two": [
+          1,
+          3
+        ]
+      },
+      "neighbors": 0
+    },
+    "05/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [],
+        "recovered": [],
+        "strongest_three": [
+          0,
+          1,
+          3
+        ],
+        "strongest_two": [
+          1,
+          3
+        ]
+      },
+      "neighbors": 2
+    },
+    "06/control": {
+      "masks": {
+        "agreement": [
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [],
+        "recovered": [],
+        "strongest_three": [
+          0,
+          1,
+          2
+        ],
+        "strongest_two": [
+          0,
+          1
+        ]
+      },
+      "neighbors": 1
+    },
+    "06/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [],
+        "recovered": [],
+        "strongest_three": [
+          0,
+          1,
+          2
+        ],
+        "strongest_two": [
+          0,
+          1
+        ]
+      },
+      "neighbors": 1
+    },
+    "07/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          2
+        ],
+        "recovered": [
+          0,
+          2
+        ],
+        "strongest_three": [
+          0,
+          2,
+          3
+        ],
+        "strongest_two": [
+          0,
+          2
+        ]
+      },
+      "neighbors": 0
+    },
+    "07/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          2
+        ],
+        "recovered": [
+          0,
+          2
+        ],
+        "strongest_three": [
+          0,
+          2,
+          3
+        ],
+        "strongest_two": [
+          0,
+          2
+        ]
+      },
+      "neighbors": 0
+    },
+    "08/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          3
+        ],
+        "recovered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          0,
+          1,
+          3
+        ],
+        "strongest_two": [
+          0,
+          3
+        ]
+      },
+      "neighbors": 1
+    },
+    "08/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          3
+        ],
+        "recovered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          0,
+          1,
+          3
+        ],
+        "strongest_two": [
+          0,
+          3
+        ]
+      },
+      "neighbors": 3
+    },
+    "09/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          3
+        ],
+        "recovered": [
+          3
+        ],
+        "strongest_three": [
+          0,
+          2,
+          3
+        ],
+        "strongest_two": [
+          2,
+          3
+        ]
+      },
+      "neighbors": 0
+    },
+    "09/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          3
+        ],
+        "recovered": [
+          3
+        ],
+        "strongest_three": [
+          0,
+          2,
+          3
+        ],
+        "strongest_two": [
+          2,
+          3
+        ]
+      },
+      "neighbors": 1
+    },
+    "10/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "recovered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          1,
+          2,
+          3
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 0
+    },
+    "10/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "recovered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          1,
+          2,
+          3
+        ],
+        "strongest_two": [
+          1,
+          2
+        ]
+      },
+      "neighbors": 2
+    },
+    "11/control": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          1,
+          2,
+          3
+        ],
+        "recovered": [
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          1,
+          2,
+          3
+        ],
+        "strongest_two": [
+          2,
+          3
+        ]
+      },
+      "neighbors": 0
+    },
+    "11/utc": {
+      "masks": {
+        "agreement": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "all": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "original": [
+          1,
+          2,
+          3
+        ],
+        "recovered": [
+          1,
+          2,
+          3
+        ],
+        "strongest_three": [
+          1,
+          2,
+          3
+        ],
+        "strongest_two": [
+          2,
+          3
+        ]
+      },
+      "neighbors": 0
+    }
+  },
+  "manifest": {
+    "files": {
+      "00/control-012": "e87cd944d110a6e778ea890268377b2932f972712e9e8b05ec4ac05d9b779299",
+      "00/control-0123": "f15244e37f16a92e8903c42ee50d03e2ba7a65a3958e29ae876e50dc238f3b43",
+      "00/control-013": "53f7f468cd728e1c3a280e34b932842f397d4e4e498053c11e4ddf0fc7bc7f96",
+      "00/control-023": "f67a999b45824a22238b156f1f03ca85bf03388d222740ad99fdf485d560f759",
+      "00/control-123": "2077303c50d20f4a7c972137627d3b9cad320617f7094f03221ee2a1db13c1a8",
+      "00/control-23": "cfb40a42a3627f69c711fb6973d9484906f314cc89a3392b3de90389e5ee3c0a",
+      "00/screen": "79287cf35254993b1317d21e3017f19af3b22f7cbd56b89ed51c4dc0ce946c47",
+      "00/utc-012": "d5c64bcf66e10c75f542901c5b2db1a09d404b25a4956bc62b5212b8665d2e08",
+      "00/utc-0123": "524bc47c61ae8b8dfaf7434dc50278fcb72239c872120cb176d16db2a39468fc",
+      "00/utc-013": "62608f982bc18e6cd2e4c34b5449ea4e37ff5682024d65f72ebab6b6445339af",
+      "00/utc-023": "baeb2c869cfcb0e626bfe4dee32e74b59a95ed0c436d0ddc5b4960c17934eaf7",
+      "00/utc-123": "006b489363b4e106346d74aae06d8c150a4eb460659d56b730ee7a6acfe09bfd",
+      "00/utc-23": "da0d2192f3f7f694b6502f75d008e22a1635dd9a6a42bab4aab3be44d5fcdb65",
+      "01/control-01": "f491a5ae33dcd750089baf69aa3450da750304d2e3dad256e6ecaaf76296bc5e",
+      "01/control-012": "f67b233bec062310e678225c66e17c61f12ee2b687823f9946ab4b7cc1fa79db",
+      "01/control-0123": "5deb1907dc8c1c9a19f99376a6a5046bfe9139e93346ce3c96e3a82edc8a84ae",
+      "01/control-013": "04e8c3ee762b02fd8008538aea45d91cedaa4021306fb38375215ccda6aaa12f",
+      "01/control-023": "e1d74aa2376efcf72869c05885d342a6f8a0a21f9d1432b0a51cd69f7e527a39",
+      "01/control-123": "28f09da1540f6b2c39d97229f0582054548f98b07599a1eb7b683e7eafe41b90",
+      "01/screen": "bd6cc32c74754cb19b6a8892f3836d7070caf6ed4c86a051fd06bcec0657bfa7",
+      "01/utc-01": "28d1180e04cfbc73e039d397d35604c0e024a3c7da8c7443c3ea1eee0e0e6385",
+      "01/utc-012": "a9304313fb2a2c922dd70cd9b602cf29f5ee4249366af49d8a4ad6f4d8f150f1",
+      "01/utc-0123": "1f1ff29e72ce17881a46deae844a7f7f116f05d7bf997eeb8c69a4fa366d9172",
+      "01/utc-013": "fe47292348e31b46da87d5726989335f7fcaa75a00bccae135e27dd2668decc2",
+      "01/utc-023": "5b7881f79664cd5ca74f2a3e97b155681ec1b52193cea46bc5c12519f4497238",
+      "01/utc-123": "c4215408931b0021309c795aef974ef6ba39890219e91713b1aeb5318688ec84",
+      "02/control-012": "454665d1b9c0a1b094292efdea97f912931832a2c9387894c3d64bfe14812801",
+      "02/control-0123": "97f3e21dab9e721291a6c16087e72a20ed2529b10ab03ac74f55c333dc2b8cba",
+      "02/control-013": "347eab0c17c99c75886ac1b8356e482d9d2b90f74e422cfae6a1d614c608a980",
+      "02/control-023": "d5f895fdc012632e48b7fb7a8dd766225d8686914ecda0ce7ec390db9dc7b954",
+      "02/control-12": "cf8f34f4300bace817ffbaa7e5df0ccbc1e04fb666a0b7f8a87403093ae30032",
+      "02/control-123": "4e3809ee45841b4be70e391d8916e4bb341dd2326a97c63e23e69c5a213f8efe",
+      "02/screen": "76153939289be62e4f88b9fc19f390ca179532c30d5191cc711349ec7dbdf24e",
+      "02/utc-012": "3bcf7d20d5f2fd4698161bdc99710abb90164bba831993a107942821da0f2748",
+      "02/utc-0123": "50c72111b89825be1c86386af389153906fc7d76ca466350a8fab4366b1f4b39",
+      "02/utc-013": "3d47d56fa0ac43872b59f3762bae5e933cefded8ad303f328ecb4467bc356298",
+      "02/utc-023": "cea180ec06aa0bdaa9173d8a9360415ea3abc4f622f7e0d57619756817c8ed92",
+      "02/utc-12": "bab27b2bcbca14dac41192e72f44dc69dd08b6ed719c57143a59559104a3c999",
+      "02/utc-123": "2784b8c46b8c389ec666c13b116b84855a4f71d91987d5147ac9d8a1c56c36b1",
+      "03/control-012": "dc6b68a1c6e8de0ef8f2c6db1ac300c79105e3c00ef91c0fd8405857f33427d5",
+      "03/control-0123": "17c8486d492f551d54478c3d85c4de223e522d9fe13ad8264878d8ac6780090f",
+      "03/control-013": "88d1e29e1fe5bb2f799f5826e0d490813230153504aa29fc44d320f38cd577ea",
+      "03/control-023": "c631657de4e8709a63d50ee9100b6848c73d23cfb5b44fc5215eb2ffeadb457c",
+      "03/control-12": "a784a386f734e80e7c979f8a85baf670b4f08f79260c8cdb999d3a941cc52504",
+      "03/control-123": "85f34419bff90ae5b9e94a67637a5d0a2cbe354b73319ecee1f8ec9c8f311f58",
+      "03/screen": "84388c3eba92ed64ec138cc5daaf3da3c75844b3d478e58b6be2290f1f8fc3d8",
+      "03/utc-012": "7a9370dd439aaf56b46d1ad0dc339f246368b8997f718a9f642c4ce6eb2b07fb",
+      "03/utc-0123": "8450d8d263f5f1506f54ca55345391282aeda851e23bd526b65db8c8b780d3db",
+      "03/utc-013": "bf01251eec0ff0cc48e9e58b95cab51313e7ef11ad4df553718cdd747faac59b",
+      "03/utc-023": "4eabdcb92b4849d26ed5fa8544969e62b305eaa549489769f66c03e590c9b5a6",
+      "03/utc-12": "d96cb6d515f472c745811084a830992bbff9180d29093a10c350a486b12669c4",
+      "03/utc-123": "63fcede79015b47e30ba1a1b13097388f8daa3fd09b95c64e46a9012173c5518",
+      "04/control-012": "5eaef5a74078ae0e8e102943c36e876a5dc7c1b4a3161f311aac69f168133bdc",
+      "04/control-0123": "f48b6cee7e702e0e4840bae4dacc4e8df6a4e4e2ed75901383345736cc534b7d",
+      "04/control-013": "cc8caf466a530c0332601adde6eb8a1873f986ccd7dadc250ff866c7613ec8f1",
+      "04/control-023": "7d8712f5bb9312f4bf68717d25fde2dd2cb66add339b5b51cb1d5549f4f4a662",
+      "04/control-12": "544a0c2eb6fb2c5eb43041c2104b0ad918a7c2bfefafb6f593d9cc785ac1336e",
+      "04/control-123": "91424200248ac08f4a1ff1a1d9092a1ea461786da98cad55d4d441b4645a71f3",
+      "04/screen": "4ed14ca3e298852602cbe034d5245b4bd67bbe5d7f140eda547e81c5b53b53b0",
+      "04/utc-012": "eb081dd92fc5bb580067f40729d06d78075aaea0b9dc9b8dec3ceb4d9d0e25bc",
+      "04/utc-0123": "70e481e9cc673acd41a0bcb5562ef5bc2609f30922583e57d95a60ed2fe9e427",
+      "04/utc-013": "cb2a4ee88150aad63659fece8ff6d22b636e5271e69b94c991992511ed692923",
+      "04/utc-023": "183f1c8b37aa90906598fb62218a69d351d3efc235f41048cf14609d8e405ef0",
+      "04/utc-12": "bfc14840b820cd98b150e9b0b93fd0e5b15d2e6c341ac2731ab606e10b03979a",
+      "04/utc-123": "2251eafe83f21b59bc662478dba476736b942199d380a4a5bdbb603f1ccae186",
+      "05/control-012": "7dcb0d6ad2059df92e6277245df46c40ff9f7c2ff82ee8745d64fb257d8fef36",
+      "05/control-0123": "e5a74ea3e38b1a905a6a6d90f68129f434e882b71580dd5d8eba7dcf032040d9",
+      "05/control-013": "d03bf83e1e11647106abec1d6537fb91a615697e713ce614b8d94411b004f96e",
+      "05/control-023": "3576eb4f9b462fd103aacacb63b73a3b6ef5537780875b97f83f64a4b2e61d0c",
+      "05/control-123": "1e7ee16971ddec41fba2f649f8ae3b9b2f2ad02e145202fe60e1e968555af4a8",
+      "05/control-13": "8c32c413f53cfdd6d496e73948f566f4fc11e7b7e3a0d2ecc2f474cc44249504",
+      "05/screen": "58bfecf17e760ed562af46df0395d52dd5b3aedb99da5ed316ed2ac0cf1ee6bf",
+      "05/utc-012": "13bcf94e0e56802fc1f4f4c57f22fa44985049c244af456fd0d56d7fed66011b",
+      "05/utc-0123": "e4a1d8787bf72041a0297c249a85c08267677ccd51f3fb1f74d789c61c81f12a",
+      "05/utc-013": "32e78e9b3184db1b919aadf24c194e1cfc67a106e2816849b2cefa609e57a3dc",
+      "05/utc-023": "cb4dca6f2c491977f5e5dddd49d9ea487fc0d118b99c4cfe8201c57fdb1ea686",
+      "05/utc-123": "30d337d6a0ff214b7d2ebeeec674c807ef583fa2ca18eb1da93c3987828bcbb4",
+      "05/utc-13": "8d225597cac6bb7a06be6004697090f7ec5344a78ee627cbfc6761040cbf606d",
+      "06/control-01": "910d3700df35af95e18589d12b325ac64849206d84a7f35719c82ab522ae6219",
+      "06/control-012": "c2bcdb1bdb91872cbd1124286c692d13b0cc2068923e18c1c0bb663ef84f2958",
+      "06/control-0123": "9e85bbef58749f30946528f260778dbe52af6a1f123a62148dabc1dc7ac67ffc",
+      "06/control-013": "041a4768076d69320d8370a324aca4a2f5b2424e28689fe539815d5f0cc4511e",
+      "06/control-023": "ac857beb2795407d268cfdaee2a9533e45a0daecdece6946a4a6ad51518af6f3",
+      "06/control-123": "6c916d30032e040b4c6538586323146212dc86ed4df23d26165253414d3ee827",
+      "06/screen": "ee2033100ed7af190db7009b2d683dbc17bad4984588ec8f6caba24052e5bd06",
+      "06/utc-01": "b930d447a476422e5daae94ab9f3d641ca0900748e599f1e4e5032b38f6d3ebf",
+      "06/utc-012": "0f623f2e0fb41b12f912738d4c830f2977b6b5b6944314aa75c09efb8b90b043",
+      "06/utc-0123": "1ad3b785d0b4d1f9df1cbe7f26b727ede9009dfd4a96ec55c1361ddc7c72fb9c",
+      "06/utc-013": "5ea09b2615955a14eb62c4dfa77eb5ab3031dc637bf27e050b3c2a08929a60e6",
+      "06/utc-023": "01214903190c173cb25cf7967358db3738951df1c9743c4f32b23a53c9d1b2b3",
+      "06/utc-123": "abf1ba942af89f727a22268f2d140af691245f9d9f10f1730932769671a38361",
+      "07/control-012": "805c39df9724e193a6ac43aea07b7ed30cfb6c61c9ae0557364dbbe95995c5fe",
+      "07/control-0123": "d920d241c5c7b67703e6cbab2324d3aa93ec8df425798c66a585c56115b8b847",
+      "07/control-013": "9fd2e4f56e2ee660e464b421ec0ac3c2c2503ad18c94721db5c30e5f88bff5bf",
+      "07/control-02": "05799952f945b20cee39f5ec1c37c95850fb988c5f802565afa3ea32cb102429",
+      "07/control-023": "c89754bdd39d1d23d1fd91b9f5b5b6fd2c53a9c91f6b19153f58cdd4a44b7cfd",
+      "07/control-123": "d8e1e88d7cc52340f66bb8dcd648d661ebf267bb6d290b59bd896043a9433413",
+      "07/screen": "dd9655d47e83096aba366a5ef83ee9644f13b3b4baf2f3dec7bcf6d6959423ef",
+      "07/utc-012": "0e99a001456158c96c80b293e15df5a6225135c3da4c3b676b934218c1a75acc",
+      "07/utc-0123": "13d56f077e9642e8cba2353f5723be8bc0576011ce5e4b2de1e349271065c556",
+      "07/utc-013": "e1e3c7c62587d47fe90d8a42a73a1efa7ee1699a6fcd2614b84e6577f4d63853",
+      "07/utc-02": "e5ecc95a0b3538c74ad3b7d5eb4bf0d7d01655f2a303f0893d45aeeb81331fba",
+      "07/utc-023": "ec9c2ab2a593ec565a785ab78b2d467ea89a9d751dbe6508ff1c517b7a677f2d",
+      "07/utc-123": "41689b0b1c673d32e3429f5faff09d27ef7df89841085b7076e5b8ecd614e55a",
+      "08/control-012": "4276c589448068bc8475f9d9a97793e12f02be7e354e636e60e193cfa7b7c250",
+      "08/control-0123": "efca226263f7ab0956a49cfad75a9992bebb83d937d76a4dddfa567e3a5417a8",
+      "08/control-013": "de1c0f73b9e5be8feed7a7a9ab50fe79f29f99803be7eef27e8f6ca0ab52bb19",
+      "08/control-023": "c138dcd3322928a421af54e9c150729ed60f078ad521e48e0e1c503333f40377",
+      "08/control-03": "0b281006d919f027b24963684f7fe9aa75bc9962afe4dc2e709fedb0b15c3cc4",
+      "08/control-123": "931abd088fcaee2be4643dcd9b5861c60bf56834edbcf3086d336e3a7008ee35",
+      "08/screen": "b15c56e966bf33266d3cb2bc00d83e381a3af9224c79ed225385e922b3622339",
+      "08/utc-012": "f6fe092d1ea929dc728b8c2929eac9f783399f53c12fb427f41d0888f36e1dc8",
+      "08/utc-0123": "a33c08bd8f0a98d2654324e8d017a3f1ac383bf24eab3ac240ce191017e0c642",
+      "08/utc-013": "552c625f1057c6ace4dd3acc70240f2549f08ab71e0920efe43242cf07adac54",
+      "08/utc-023": "010b5d1848856ea0e69a7b6a9ea5b7bd905bd2d6861c1c872a2f0b4e17f4145c",
+      "08/utc-03": "a858e585b796a5cc9f98824477545838bcbf49473e5f0eaeb92ccfe86e57360a",
+      "08/utc-123": "348cd37d64f07d1fd137c2851713019d283e500d5136a85b7c5e514819ad3e68",
+      "09/control-012": "6c171cc11c890f75d1c589f80a56c9e06e04c1c73e48a1dc8d64942b8f82c4d9",
+      "09/control-0123": "fa2aa0375f62945c058a41f03c8feb87965e8643578e840312a0585c8549cc5f",
+      "09/control-013": "7ded55ad7f46db4e7728da727256661f5858422744f0513d53422ad68918af75",
+      "09/control-023": "7f0074848ec297fc0ba75870e11c3c7022a23b97f3382641d288d9bf56bed4fe",
+      "09/control-123": "69edaa706d1f86e723c66c6325b82c4ded1bbb194e60bf8ad3f149d5d53455fc",
+      "09/control-23": "215304cea23ad21cbe7cd8f6b39f07b88a99372d7cff54688160cd724fc99f95",
+      "09/screen": "63eaee725e0eb44e0350c467d283d35b56dd04168b2705fcb69fcdf274dc7225",
+      "09/utc-012": "b4867c1997191c731bcc69ceecddd754f1ce39acedc166fe64daaa9483f6684d",
+      "09/utc-0123": "90063ebd7dd1fd433cea4704b78c03ca52b607d5c7a1301357c8491965737c2c",
+      "09/utc-013": "cb7df75251c18e72c9eb57a124b99c5ce3179c113af36f8fb06b5aa6cfab1f64",
+      "09/utc-023": "62e92d07f4478f440e271772f4ef28c1969b0d272756cc35e7332187eac0fe9c",
+      "09/utc-123": "9b0df5b6c842ce7728f7a6bb647549a1c87f57a3745a1f1a667ee01d422fd294",
+      "09/utc-23": "9dccf47fd5bb0aa11b6e51db817f509086cf8325c0c4c18946eea91909e84617",
+      "10/control-012": "c2685ee1c49b63414aa581a2640bf629d43289b022007ecb33b90087d87b16f9",
+      "10/control-0123": "a1cf25831fa36ef92e396d4206fea56b5584bb9e90d67b95ce6fe7a533d62bfd",
+      "10/control-013": "54669677eedd7268cbb96c0e16a18c0d8f4bca740785cc458a9d760fe3e6b940",
+      "10/control-023": "d4894c406fc4e50b052a9a00ffc3dd9b2b96fa0dbb4b205ae33fb083f770233b",
+      "10/control-12": "785f24b48d21e057a645570d123543779f73bf5b5970adc00fe20cdeaad0a98e",
+      "10/control-123": "ba1b2c8ac3b02fc486362cace5202b8d83474533e3dfc7eccc9864218926192b",
+      "10/screen": "684906b2b24911db42e299d2548ff541d9a8e56759e4ea6053478bc4b03de816",
+      "10/utc-012": "ae96c6bc7b2f995097dbd5ba725d65ce24b5cf242366ba5bd724683c7dcf0754",
+      "10/utc-0123": "678eb17f518a2be3e36904d44fbd6c73cce4e4bdc4eb951ebc419aef4c74e8ce",
+      "10/utc-013": "d15ddf1ed77199308589898847b18ddb5cabb2c970157701d8d6a02f76b2ee28",
+      "10/utc-023": "7245dcca1878dc1ad5e51cc3e9292fac584718c2742529c9dbbda11be1315860",
+      "10/utc-12": "0035781af59c0d37fe6c9325673c926b8aeeb92dc1e26f1c5d00ac90a4255257",
+      "10/utc-123": "9a8a1235b7b4375175d1b6dbe4546474bace0b6406ad7c37f5cd9d78c33095e9",
+      "11/control-012": "d207e65cd4c1888d27be707463013fc096464b8e77b646efe743777c3434353c",
+      "11/control-0123": "b62c42c5362c800c7de26477dbc04bac0afddd132e45a079b3e64497436811d0",
+      "11/control-013": "5b50aab96841a02ea5f44cf69c4318e38293f65d6f260647921a6e793e649ac2",
+      "11/control-023": "269e2e2681ae74940695372264408425665b41c3204ffc9032431506c094b948",
+      "11/control-123": "d763a19de376d0dd8e9597e548985b9febb63f0d1dde422ee6c9f218a5be567d",
+      "11/control-23": "4c01111ff218501beb477b49ef2b7138467a11d563748938e66cc9b916e2e4d3",
+      "11/screen": "dc78a5d9c09e16107d72490bc6b765b154daf6bc34a025233c8e35c34a499a96",
+      "11/utc-012": "56182879e0333af7b122b47ee77c5510ad3e0ea51daf053df7ac5f651bb569af",
+      "11/utc-0123": "fd62d45d05a237d53b1f01f782b387af1ca640c60d0e10fb263323c58115d851",
+      "11/utc-013": "c40f27b44c5d3a6fbfd7dc78e3538f9063630004b63475e8ebfe99ccdec78879",
+      "11/utc-023": "c4eb26691398cc6fb7205c28229a06c61350772fafa61d6d7c3742f1074e574a",
+      "11/utc-123": "c910097ef2b3ab4f3f79b5ab10a19ea34106525393fec5fb486aaa06e90a2238",
+      "11/utc-23": "a32475ab882be10ad001a565dfa95746b9635521e4b626f82cd8080d4ab227b5"
+    },
+    "inputs": "c0c5e1e41ca27e01d74a5f3912108507b901623e78ec48b1f4d55ecc29f6798d"
+  },
+  "schema": "dopgeo.subsets/1"
+}

@@ -1,0 +1,149 @@
+{
+  "excluded": {
+    "license": 393,
+    "overlap": 152,
+    "short": 3591
+  },
+  "features": "15a721a13551a7b74ec6dacc5475fdd21309d4dc720e0acce4674b10f292b38b",
+  "heads": "1c8a143fa920661f9986c7d2f1bfcfac5fbf1b2d63cf78b5211d4165cd6fbce2",
+  "licenses": {
+    "CC BY 3.0": 2174,
+    "CC BY-NC 3.0": 1041,
+    "CC0": 2880
+  },
+  "n": 6095,
+  "pool": 10231,
+  "primary": "C",
+  "results": {
+    "A": {
+      "aircraft": {
+        "auc": 0.7154970711015352,
+        "balanced_accuracy": 0.6646337614462698,
+        "f1": 0.041760359781561195,
+        "fn": 14,
+        "fp": 2969,
+        "n": 6095,
+        "precision": 0.02142386288727752,
+        "recall": 0.8227848101265823,
+        "tn": 3047,
+        "tp": 65
+      },
+      "fixed": {
+        "auc": 0.6963584911779969,
+        "balanced_accuracy": 0.6434852588220031,
+        "f1": 0.0210387902695595,
+        "fn": 9,
+        "fp": 2969,
+        "n": 6057,
+        "precision": 0.010663112295901367,
+        "recall": 0.7804878048780488,
+        "tn": 3047,
+        "tp": 32
+      }
+    },
+    "B": {
+      "aircraft": {
+        "auc": 0.8742593590088877,
+        "balanced_accuracy": 0.7977734480204686,
+        "f1": 0.11946446961894953,
+        "fn": 21,
+        "fp": 834,
+        "n": 6095,
+        "precision": 0.06502242152466367,
+        "recall": 0.7341772151898734,
+        "tn": 5182,
+        "tp": 58
+      },
+      "checks": {
+        "at_least_half_reduction": true,
+        "continuous_recall": true,
+        "external_recall": false,
+        "phone_adjacent": false
+      },
+      "eligible": false,
+      "fixed": {
+        "auc": 0.8738810326933055,
+        "balanced_accuracy": 0.7965384989621173,
+        "f1": 0.06629834254143646,
+        "fn": 11,
+        "fp": 834,
+        "n": 6057,
+        "precision": 0.034722222222222224,
+        "recall": 0.7317073170731707,
+        "tn": 5182,
+        "tp": 30
+      }
+    },
+    "C": {
+      "aircraft": {
+        "auc": 0.8598063392135739,
+        "balanced_accuracy": 0.6990462143145705,
+        "f1": 0.11255411255411256,
+        "fn": 40,
+        "fp": 575,
+        "n": 6095,
+        "precision": 0.06351791530944625,
+        "recall": 0.4936708860759494,
+        "tn": 5441,
+        "tp": 39
+      },
+      "checks": {
+        "at_least_half_reduction": true,
+        "continuous_recall": true,
+        "external_recall": false,
+        "phone_adjacent": true
+      },
+      "eligible": false,
+      "fixed": {
+        "auc": 0.8723647509081474,
+        "balanced_accuracy": 0.671722966398547,
+        "f1": 0.056782334384858045,
+        "fn": 23,
+        "fp": 575,
+        "n": 6057,
+        "precision": 0.03035413153456998,
+        "recall": 0.43902439024390244,
+        "tn": 5441,
+        "tp": 18
+      }
+    },
+    "D": {
+      "aircraft": {
+        "auc": 0.8861285517102073,
+        "balanced_accuracy": 0.73192583490439,
+        "f1": 0.1419141914191419,
+        "fn": 36,
+        "fp": 484,
+        "n": 6095,
+        "precision": 0.08159392789373814,
+        "recall": 0.5443037974683544,
+        "tn": 5532,
+        "tp": 43
+      },
+      "checks": {
+        "at_least_half_reduction": true,
+        "continuous_recall": true,
+        "external_recall": false,
+        "phone_adjacent": true
+      },
+      "eligible": false,
+      "fixed": {
+        "auc": 0.8851396276595745,
+        "balanced_accuracy": 0.703676375194603,
+        "f1": 0.07339449541284404,
+        "fn": 21,
+        "fp": 484,
+        "n": 6057,
+        "precision": 0.03968253968253968,
+        "recall": 0.4878048780487805,
+        "tn": 5532,
+        "tp": 20
+      }
+    }
+  },
+  "schema": "dopgeo.external-5s/1",
+  "seal": "cd4bd9da07f074ff45da83599794102593c1dfd8be12dae3c3e70e52a2933f2e",
+  "selection": "a712f81e7fe2907a980679e68e8bbb9eeb76c6ff60111aa0b3c625aea36ffe9a",
+  "source": "Fonseca et al., FSD50K, Zenodo 4060432",
+  "threshold": 0.5
+}

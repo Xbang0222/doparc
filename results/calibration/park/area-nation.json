@@ -1,0 +1,2702 @@
+{
+  "exploratory": true,
+  "initial_square_m": null,
+  "packet": "72102644970e708eab963a4037bec205e28ee1b9cd451520444011820833e83f",
+  "results": {
+    "power-arrival": {
+      "control": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 281532,
+              "error_m": 1173581.240768911,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 607903,
+              "error_m": 1632110.8235465346,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513940,
+              "error_m": 3584576.744827875,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 393217,
+              "error_m": 3920161.7792058955,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 314933,
+              "error_m": 1305828.674385923,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 541296,
+              "error_m": 2664863.6068476974,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 838780,
+              "error_m": 1030204.9423215265,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 475830,
+              "error_m": 3429393.3456548345,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 499793,
+              "error_m": 1143688.4647083054,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 602348,
+              "error_m": 121092.90907204483,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650779,
+              "error_m": 1485609.3994360322,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 357143,
+              "error_m": 1793480.4528296178,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "grid_boundary": 3,
+              "insufficient_distinct_tracks": 4,
+              "spatially_ambiguous": 12
+            },
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 281532,
+              "error_m": 1847052.1761003854,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 607903,
+              "error_m": 1634671.8719523693,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513940,
+              "error_m": 4034451.4963826844,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 393217,
+              "error_m": 18651.263953801194,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 314933,
+              "error_m": 2544526.034529392,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 541296,
+              "error_m": 3234847.792692332,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 838780,
+              "error_m": 4010040.301829561,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 475830,
+              "error_m": 180205.61160234103,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 499793,
+              "error_m": 90519.51590621381,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 602348,
+              "error_m": 2538010.2726088637,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650779,
+              "error_m": 585551.1616559605,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 357143,
+              "error_m": 1147129.342430239,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "grid_boundary": 2,
+              "insufficient_distinct_tracks": 7,
+              "spatially_ambiguous": 12
+            },
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 281532,
+              "error_m": 4063478.983313081,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 607903,
+              "error_m": 3076325.395320723,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513940,
+              "error_m": 1415899.1253636559,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 393217,
+              "error_m": 1242790.9387364716,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 314933,
+              "error_m": 718195.9262808866,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 541296,
+              "error_m": 911173.3624864044,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 838780,
+              "error_m": 4160097.1316308226,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 475830,
+              "error_m": 2825467.407062633,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 499793,
+              "error_m": 89960.1387104204,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 602348,
+              "error_m": 3902320.8286092016,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650779,
+              "error_m": 584796.063787821,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 357143,
+              "error_m": 3709678.596924716,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "insufficient_distinct_tracks": 12,
+              "spatially_ambiguous": 12
+            },
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 281532,
+              "error_m": 1581338.1320381286,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 607903,
+              "error_m": 3214725.933948668,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513940,
+              "error_m": 873451.8497101618,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 393217,
+              "error_m": 1245079.1454454435,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 314933,
+              "error_m": 908480.3433839123,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 541296,
+              "error_m": 1696713.7958800923,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 838780,
+              "error_m": 56694.23025028087,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 475830,
+              "error_m": 1318604.9695091662,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 499793,
+              "error_m": 291091.1526300564,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 602348,
+              "error_m": 3128608.8366133682,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650779,
+              "error_m": 2070770.9646274883,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 357143,
+              "error_m": 4037244.412946774,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "grid_boundary": 3,
+              "insufficient_distinct_tracks": 12,
+              "spatially_ambiguous": 10
+            },
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 281532,
+              "error_m": 1173359.9990916224,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 607903,
+              "error_m": 3076329.205786758,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513940,
+              "error_m": 168923.61022014494,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 393217,
+              "error_m": 3920394.337822785,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 314933,
+              "error_m": 3406940.339547972,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 541296,
+              "error_m": 4270971.76348516,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 838780,
+              "error_m": 4160032.941417951,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 475830,
+              "error_m": 885519.5486956933,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 499793,
+              "error_m": 90519.51590621381,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 602348,
+              "error_m": 3902289.974721646,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650779,
+              "error_m": 1485747.0130851741,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 357143,
+              "error_m": 2649693.638941944,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "grid_boundary": 2,
+              "insufficient_distinct_tracks": 7,
+              "spatially_ambiguous": 11
+            },
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus30": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 281532,
+              "error_m": 1559062.5955382402,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 607903,
+              "error_m": 3076350.4547997424,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513940,
+              "error_m": 2350455.20831517,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 393217,
+              "error_m": 117900.28972918782,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 314933,
+              "error_m": 3405031.750866662,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 541296,
+              "error_m": 911173.3624864044,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 838780,
+              "error_m": 4160078.4225789523,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 475830,
+              "error_m": 2825457.4211094854,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 499793,
+              "error_m": 89960.1387104204,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 602348,
+              "error_m": 3902284.712323541,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650779,
+              "error_m": 584907.0189442266,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 357143,
+              "error_m": 3709678.596924716,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "insufficient_distinct_tracks": 10,
+              "spatially_ambiguous": 10
+            },
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 281532,
+              "error_m": 1173580.246981937,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 607903,
+              "error_m": 1589771.0066153752,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513940,
+              "error_m": 3584488.1572015877,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 393217,
+              "error_m": 3920488.254392891,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 314933,
+              "error_m": 1319316.7999062513,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 541296,
+              "error_m": 4271016.73135195,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 838780,
+              "error_m": 2289650.4950530767,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 475830,
+              "error_m": 3429334.8491611495,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 499793,
+              "error_m": 3030664.8712463886,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 602348,
+              "error_m": 3902289.974721646,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650779,
+              "error_m": 1485773.0148104678,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 357143,
+              "error_m": 3810022.874042238,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "insufficient_distinct_tracks": 6,
+              "spatially_ambiguous": 11
+            },
+            "wrong_pass": 0
+          }
+        }
+      },
+      "utc": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 344498,
+              "error_m": 51.39938071747723,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 620370,
+              "error_m": 3255913.5197908822,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "cells": 503026,
+              "error_m": 52.09266287785762,
+              "joint": true,
+              "near": true,
+              "pair": 15,
+              "reasons": [],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 450757,
+              "error_m": 27.044577545012977,
+              "joint": true,
+              "near": true,
+              "pair": 16,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 276237,
+              "error_m": 3211447.4287640494,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 513115,
+              "error_m": 2488279.489099653,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 785429,
+              "error_m": 4213251.029558748,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 445482,
+              "error_m": 989828.564393372,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 488344,
+              "error_m": 193592.82777709133,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 650924,
+              "error_m": 2961707.2104229154,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 623927,
+              "error_m": 2250522.1010040487,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 333487,
+              "error_m": 1552508.6602028196,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 1,
+            "both": 3,
+            "joint": 3,
+            "n": 12,
+            "near": 3,
+            "reasons": {
+              "grid_boundary": 2,
+              "insufficient_distinct_tracks": 1,
+              "spatially_ambiguous": 11
+            },
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 344498,
+              "error_m": 1563181.565279743,
+              "joint": false,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 620370,
+              "error_m": 1263680.8677894718,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 503026,
+              "error_m": 87.93829560341575,
+              "joint": true,
+              "near": true,
+              "pair": 15,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 450757,
+              "error_m": 3454786.895047578,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 276237,
+              "error_m": 1330035.716447707,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 513115,
+              "error_m": 2859609.6626501963,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 785429,
+              "error_m": 2305034.4007313657,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 445482,
+              "error_m": 145750.90815883977,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 488344,
+              "error_m": 245675.9419327142,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 650924,
+              "error_m": 4418110.485573955,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 623927,
+              "error_m": 1568451.2332432007,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 333487,
+              "error_m": 1833882.1446005092,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 1,
+            "joint": 1,
+            "n": 12,
+            "near": 1,
+            "reasons": {
+              "insufficient_distinct_tracks": 5,
+              "spatially_ambiguous": 11
+            },
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 344498,
+              "error_m": 1165840.7223574547,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 620370,
+              "error_m": 4133833.7128027217,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 503026,
+              "error_m": 1039602.8506291892,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 450757,
+              "error_m": 3816227.0685299505,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 276237,
+              "error_m": 2467182.600233519,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513115,
+              "error_m": 1599222.7649000352,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 785429,
+              "error_m": 2830072.0276055816,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 445482,
+              "error_m": 2512202.0079795383,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 488344,
+              "error_m": 1221373.2162632348,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650924,
+              "error_m": 1658949.0292406157,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 623927,
+              "error_m": 1412134.8355015954,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 333487,
+              "error_m": 3604299.833381,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "grid_boundary": 2,
+              "insufficient_distinct_tracks": 12,
+              "spatially_ambiguous": 11
+            },
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 344498,
+              "error_m": 3277515.6385828177,
+              "joint": null,
+              "near": false,
+              "pair": 13,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 620370,
+              "error_m": 3116742.1086030705,
+              "joint": null,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 503026,
+              "error_m": 242063.9191056861,
+              "joint": null,
+              "near": false,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 450757,
+              "error_m": 3817637.153373104,
+              "joint": null,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 276237,
+              "error_m": 87495.38331352675,
+              "joint": null,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 513115,
+              "error_m": 1788150.9235535879,
+              "joint": null,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 785429,
+              "error_m": 598184.381166778,
+              "joint": null,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 445482,
+              "error_m": 2839990.196710988,
+              "joint": null,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 488344,
+              "error_m": 977573.8830013052,
+              "joint": null,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 650924,
+              "error_m": 1727867.5596909742,
+              "joint": null,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 623927,
+              "error_m": 1472953.2240709115,
+              "joint": null,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "cells": 333487,
+              "error_m": 3604394.220891399,
+              "joint": null,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 12,
+            "near": 0,
+            "reasons": {
+              "grid_boundary": 1,
+              "insufficient_distinct_tracks": 12,
+              "spatially_ambiguous": 11
+            },
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 344498,
+              "error_m": 46.33000256047386,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 620370,
+              "error_m": 15.028040437847189,
+              "joint": true,
+              "near": true,
+              "pair": 14,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "cells": 503026,
+              "error_m": 17.26685748326037,
+              "joint": true,
+              "near": true,
+              "pair": 15,
+              "reasons": [],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "cells": 450757,
+              "error_m": 11.294258962910414,
+              "joint": true,
+              "near": true,
+              "pair": 16,
+              "reasons": [],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 276237,
+              "error_m": 3048438.0118767926,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 513115,
+              "error_m": 3508861.073850145,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 785429,
+              "error_m": 2829991.03997251,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 445482,
+              "error_m": 1317313.8364561968,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 488344,
+              "error_m": 975242.5892429824,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 650924,
+              "error_m": 1660223.6362897374,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 623927,
+              "error_m": 2206464.117782989,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 333487,
+              "error_m": 1833279.9907462723,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 2,
+            "both": 4,
+            "joint": 4,
+            "n": 12,
+            "near": 4,
+            "reasons": {
+              "insufficient_distinct_tracks": 4,
+              "spatially_ambiguous": 8
+            },
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus30": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 344498,
+              "error_m": 187.41561424465314,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous",
+                "grid_boundary"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 620370,
+              "error_m": 4133734.0862950096,
+              "joint": false,
+              "near": false,
+              "pair": 14,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 503026,
+              "error_m": 263.6041322042946,
+              "joint": true,
+              "near": true,
+              "pair": 15,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 450757,
+              "error_m": 1151636.949628154,
+              "joint": false,
+              "near": false,
+              "pair": 16,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 276237,
+              "error_m": 3048275.224603421,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 513115,
+              "error_m": 1599222.7622496577,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 785429,
+              "error_m": 2830072.0276055816,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "grid_boundary"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 445482,
+              "error_m": 1303924.2994545188,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 488344,
+              "error_m": 1221373.2162632348,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 650924,
+              "error_m": 1660223.6362897374,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 623927,
+              "error_m": 1568299.5412544538,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 333487,
+              "error_m": 3604299.833381,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 2,
+            "joint": 2,
+            "n": 12,
+            "near": 2,
+            "reasons": {
+              "grid_boundary": 2,
+              "insufficient_distinct_tracks": 10,
+              "spatially_ambiguous": 10
+            },
+            "wrong_pass": 0
+          }
+        },
+        "snr_minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 344498,
+              "error_m": 100.13419328899747,
+              "joint": true,
+              "near": true,
+              "pair": 13,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 620370,
+              "error_m": 23.905214760420705,
+              "joint": true,
+              "near": true,
+              "pair": 14,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "cells": 503026,
+              "error_m": 17.26685748326037,
+              "joint": true,
+              "near": true,
+              "pair": 15,
+              "reasons": [],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "cells": 450757,
+              "error_m": 121.64186474242422,
+              "joint": true,
+              "near": true,
+              "pair": 16,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 276237,
+              "error_m": 3048489.3662788183,
+              "joint": false,
+              "near": false,
+              "pair": 17,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 513115,
+              "error_m": 3508880.6455279496,
+              "joint": false,
+              "near": false,
+              "pair": 18,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 785429,
+              "error_m": 809533.8703861446,
+              "joint": false,
+              "near": false,
+              "pair": 19,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 445482,
+              "error_m": 610266.807509173,
+              "joint": false,
+              "near": false,
+              "pair": 20,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 488344,
+              "error_m": 975242.5892429824,
+              "joint": false,
+              "near": false,
+              "pair": 21,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 650924,
+              "error_m": 1725635.8122861271,
+              "joint": false,
+              "near": false,
+              "pair": 22,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 623927,
+              "error_m": 2206631.4570472906,
+              "joint": false,
+              "near": false,
+              "pair": 23,
+              "reasons": [
+                "insufficient_distinct_tracks",
+                "spatially_ambiguous"
+              ],
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "cells": 333487,
+              "error_m": 4031135.29532518,
+              "joint": false,
+              "near": false,
+              "pair": 24,
+              "reasons": [
+                "spatially_ambiguous"
+              ],
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 1,
+            "both": 4,
+            "joint": 4,
+            "n": 12,
+            "near": 4,
+            "reasons": {
+              "insufficient_distinct_tracks": 3,
+              "spatially_ambiguous": 11
+            },
+            "wrong_pass": 0
+          }
+        }
+      }
+    }
+  },
+  "schema": "dopgeo.regional-ablation/1",
+  "scope": "nation",
+  "seal": "af5927f2d05cb619250783bb35d14282003d4181d60216a862e3ef3107faf12d",
+  "seed": null
+}

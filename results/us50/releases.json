@@ -1,0 +1,65 @@
+{
+  "files": [
+    {
+      "file": "v2026.05.09-planes-readsb-prod-0.tar.ab",
+      "bytes": 1175415296,
+      "sha256": "4282758ad361e6b03e14af7662798d5cd88018df10320cc29816917b288087bd"
+    },
+    {
+      "file": "v2026.05.17-planes-readsb-prod-0.tar.ab",
+      "bytes": 1252543488,
+      "sha256": "a2d2d8295c55ab559bc855cf87409b757989913cdc1e28311d43a49c26546dc6"
+    },
+    {
+      "file": "v2026.05.12-planes-readsb-prod-0.tar.ab",
+      "bytes": 1475538944,
+      "sha256": "f690b75b1bb7411e372002727a1cf7c258ab51b42e4ba2a07293a08420b5bd44"
+    },
+    {
+      "file": "v2026.05.13-planes-readsb-prod-0.tar.ab",
+      "bytes": 1426702848,
+      "sha256": "094f58f568cab427b6733b4737e7205cd1c8d83673a07ff1358c166d39dec2ef"
+    },
+    {
+      "file": "v2026.05.09-planes-readsb-prod-0.tar.aa",
+      "bytes": 2000000000,
+      "sha256": "214905371ce6ba603ad363a81bdf1ab2e481a6bdf334e7c90bb043cd82c00a8b"
+    },
+    {
+      "file": "v2026.05.12-planes-readsb-prod-0.tar.aa",
+      "bytes": 2000000000,
+      "sha256": "a17213b78e69a28af79973cf961cb93756c4e8b4340c2f438dbdc32dd86cf808"
+    },
+    {
+      "file": "v2026.05.13-planes-readsb-prod-0.tar.aa",
+      "bytes": 2000000000,
+      "sha256": "2d6c64c67ccc82d5548d1e59cabc976717f57a9d70a47721bbc03f183f1b2939"
+    },
+    {
+      "file": "v2026.05.17-planes-readsb-prod-0.tar.aa",
+      "bytes": 2000000000,
+      "sha256": "bc4862d33229b6aabe65a1cfb5d0ea99703d71a5d4efa5d1734ffb3f948c056b"
+    },
+    {
+      "file": "v2026.05.16-planes-readsb-prod-0.tar.ab",
+      "bytes": 1222527488,
+      "sha256": "4e8d11a288fa8d9642559d6efa67d619242efff72e36dfd03972757ccb56d887"
+    },
+    {
+      "file": "v2026.05.14-planes-readsb-prod-0.tar.aa",
+      "bytes": 2000000000,
+      "sha256": "415e75ccb80249dccb138641727d833b01fdf21d17c26119f3d4527e48dfc289"
+    },
+    {
+      "file": "v2026.05.14-planes-readsb-prod-0.tar.ab",
+      "bytes": 1557545472,
+      "sha256": "21f69c6784528632aff5cfbf4b700261ee0cf16e26aeb2e99d46e7bdc60e797f"
+    },
+    {
+      "file": "v2026.05.16-planes-readsb-prod-0.tar.aa",
+      "bytes": 2000000000,
+      "sha256": "5c6e59f04f9db026faa48858d69ee033d64d6e056ee377b85da8e9ec6a790169"
+    }
+  ],
+  "elapsed": 276.660098154
+}

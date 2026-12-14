@@ -1,0 +1,664 @@
+{
+  "credits": "xeno-canto · CC BY-NC-SA 4.0 · mono 8 kHz excerpts · see individual credits",
+  "extra": {
+    "conditional": true,
+    "detector_sha256": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+    "distinct_days": 12,
+    "files": 24,
+    "index_revision": "9dacbaaa8363a267dd5674429410fb4904f21b1c",
+    "selection": "Two waveform-only selectors per file",
+    "sites": 12,
+    "time_precision_s": 60
+  },
+  "inputs_sha256": "2d92432eec409f20b8b4cd1f31f6cd826aece357e32a237c6213276e4ccd66fb",
+  "windows": [
+    [
+      {
+        "consecutive": 0,
+        "credit": "Greg Irving",
+        "detected": false,
+        "duration_s": 43.49625,
+        "name": "event_001",
+        "original_sha256": "ce857a7adcb92380ee4661d73fc30225bc129abfd1ac740d71b41e147a3836a8",
+        "peak": 3.802301674714162e-12,
+        "source": "XC1022078",
+        "start": 0,
+        "stop": 240000,
+        "waveform_sha256": "5ee61c6fe9f6fc96de215e07faf05f65aa4c2f8f69604c6a3fcc7c4cfa61db8b"
+      },
+      {
+        "consecutive": 13,
+        "credit": "Greg Irving",
+        "detected": true,
+        "duration_s": 68.35,
+        "name": "event_002",
+        "original_sha256": "4decd95399a3a447bd825a05a32325ee72f830708695beef355e5e8c1ba5fc2b",
+        "peak": 0.999956844535491,
+        "source": "XC1022072",
+        "start": 140000,
+        "stop": 380000,
+        "waveform_sha256": "22fa12f6ad9907cfebcefbbb6b57dee1d17d22feb11e0c3e158a3b8e6ede5133"
+      }
+    ],
+    [
+      {
+        "consecutive": 4,
+        "credit": "Greg Irving",
+        "detected": true,
+        "duration_s": 63.5295,
+        "name": "event_003",
+        "original_sha256": "d69fb88af15dec6e75d1fa628da0cc09c46a09d706ead3e22e68e6b688378e52",
+        "peak": 0.8421892436553584,
+        "source": "XC1047654",
+        "start": 120000,
+        "stop": 360000,
+        "waveform_sha256": "867777f7d16d9a89f294e1d716073ef05306eef62ecbe3e9b3c46f2d82081608"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Greg Irving",
+        "detected": false,
+        "duration_s": 72.572125,
+        "name": "event_004",
+        "original_sha256": "b87c783612965974ca4627daa14de45b6b13b7f362897ba7e7d7c46d78a3c05d",
+        "peak": 0.143628046101719,
+        "source": "XC1047655",
+        "start": 220000,
+        "stop": 460000,
+        "waveform_sha256": "42478ed06951812b58804c9cda5b41bf02613a4ebcd5e96c2673b9764134c77b"
+      }
+    ],
+    [
+      {
+        "consecutive": 1,
+        "credit": "Thomas Magarian",
+        "detected": false,
+        "duration_s": 57.493875,
+        "name": "event_005",
+        "original_sha256": "2060ce34e80ff9cc21d887555a723dba839bcd6ec3d08ef747b20f6f7a8c33d6",
+        "peak": 0.6855488407028846,
+        "source": "XC930142",
+        "start": 100000,
+        "stop": 340000,
+        "waveform_sha256": "5696cfea004df260a56fb5f43fdec4b294cb8324d3e96b1da90c806dedde43b1"
+      },
+      {
+        "consecutive": 3,
+        "credit": "Thomas Magarian",
+        "detected": true,
+        "duration_s": 31.262375,
+        "name": "event_006",
+        "original_sha256": "157bdfba17788748d7edf02fc24c92191ceab2e0536a0519b60f1435360f71a4",
+        "peak": 0.9939863180575337,
+        "source": "XC930645",
+        "start": 0,
+        "stop": 240000,
+        "waveform_sha256": "3d9c31a32f8e939eb174ee365ca2d0d36689cef8942ec0866950c35ab5b78825"
+      }
+    ],
+    [
+      {
+        "consecutive": 0,
+        "credit": "Rory Nefdt",
+        "detected": false,
+        "duration_s": 30.836125,
+        "name": "event_007",
+        "original_sha256": "e05a5b84dd8ee0b78cd75cb2d01bd572e1a85fffc018bab6b6c9c6b7865a87ef",
+        "peak": 0.07256611213773438,
+        "source": "XC1001803",
+        "start": 6689,
+        "stop": 246689,
+        "waveform_sha256": "64981375e20e1ec793e2fbd96191cc51372b4dffb81a63f7b0c2790667fc2ea1"
+      },
+      {
+        "consecutive": 1,
+        "credit": "Rory Nefdt",
+        "detected": false,
+        "duration_s": 44.768125,
+        "name": "event_008",
+        "original_sha256": "aa90342ea2260ab2b3f81eb8553df447775decd86679b53593c206274fb492a4",
+        "peak": 0.6816552189713415,
+        "source": "XC1001801",
+        "start": 100000,
+        "stop": 340000,
+        "waveform_sha256": "53262d761079dca08166b04da7903cba55d983238a01990e86db800b88bcb1cb"
+      }
+    ],
+    [
+      {
+        "consecutive": 27,
+        "credit": "Richard E. Webster",
+        "detected": true,
+        "duration_s": 562.848,
+        "name": "event_009",
+        "original_sha256": "c9466986487ae1367c1a55bd6652b393392575d0c0151e912460fb2446291eb1",
+        "peak": 0.9999999979785743,
+        "source": "XC940528",
+        "start": 420000,
+        "stop": 660000,
+        "waveform_sha256": "533b7279da9119c3854fe31aaa5ef766f611d99eeb38e1ce244402c08cb284f3"
+      },
+      {
+        "consecutive": 10,
+        "credit": "Richard E. Webster",
+        "detected": true,
+        "duration_s": 91.392,
+        "name": "event_010",
+        "original_sha256": "19f569b7496e0f5e26918f747c352acaee626dce3a66b7d835c0a55a6d761d58",
+        "peak": 0.9999672688239365,
+        "source": "XC940535",
+        "start": 400000,
+        "stop": 640000,
+        "waveform_sha256": "a59c3b51291fb78cefcdf3c2e94750e6062d94ae1a66d20674e6018788525279"
+      }
+    ],
+    [
+      {
+        "consecutive": 0,
+        "credit": "Daniel Parker",
+        "detected": false,
+        "duration_s": 131.009125,
+        "name": "event_011",
+        "original_sha256": "a6c18d7f6279db5e624306ffd34129d625e2277523020249f744c74534845657",
+        "peak": 0.16063600333339603,
+        "source": "XC898078",
+        "start": 808073,
+        "stop": 1048073,
+        "waveform_sha256": "19f09115b25d215af26ce25a88988c07e7022641d7d86104e493a0308ab82369"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Daniel Parker",
+        "detected": false,
+        "duration_s": 79.360625,
+        "name": "event_012",
+        "original_sha256": "73f24a0bab2c06d371533d8fec49e66687669a01f640242dd5ba899f24e57fc3",
+        "peak": 0.0026591746474819693,
+        "source": "XC898080",
+        "start": 394885,
+        "stop": 634885,
+        "waveform_sha256": "7559faf40f07d3d3383541e82656812dc4a2ac5e7e195ed794899dbab9db2369"
+      }
+    ],
+    [
+      {
+        "consecutive": 6,
+        "credit": "Ed Pandolfino",
+        "detected": true,
+        "duration_s": 31.9075,
+        "name": "event_013",
+        "original_sha256": "37ab73087f5d7532b6a6a08bee56f5232be345c1b4341f20dc5590624fe71e84",
+        "peak": 0.9999980290870342,
+        "source": "XC1089594",
+        "start": 0,
+        "stop": 240000,
+        "waveform_sha256": "91d006cdd58a1ea5c1b49bb4be1eff38c08580fe40f73e054ea106fecc627f5a"
+      },
+      {
+        "consecutive": 47,
+        "credit": "Ed Pandolfino",
+        "detected": true,
+        "duration_s": 236.088125,
+        "name": "event_014",
+        "original_sha256": "d9191eea9a2f55e77970050c5cdceaf188beac3b0491ca2f831fe88b0b1b7371",
+        "peak": 0.9999999994948141,
+        "source": "XC1089598",
+        "start": 820000,
+        "stop": 1060000,
+        "waveform_sha256": "9ff523b406c037ed729c3aba9ede4d4958d0077ae807d317148f70e0d9aa0d0e"
+      }
+    ],
+    [
+      {
+        "consecutive": 0,
+        "credit": "Scott Olmstead",
+        "detected": false,
+        "duration_s": 40.9825,
+        "name": "event_015",
+        "original_sha256": "72219ac0be500cf229b0353f222460bc4fff0c855244584f8de8034bb9ee97e8",
+        "peak": 0.009986931780489037,
+        "source": "XC878007",
+        "start": 87860,
+        "stop": 327860,
+        "waveform_sha256": "f39c543e4b1d5724b393593fdb6b96fe19735a8eb113142d605c05740bbc7284"
+      },
+      {
+        "consecutive": 8,
+        "credit": "Scott Olmstead",
+        "detected": true,
+        "duration_s": 40.744875,
+        "name": "event_016",
+        "original_sha256": "938c1c952fa4ae9133c06355d983a5d00d495cb6852438cf768596ab5edb446e",
+        "peak": 0.9998874416152412,
+        "source": "XC878014",
+        "start": 40000,
+        "stop": 280000,
+        "waveform_sha256": "08bb9312c4db47dd33cb4057612acc93fb74ec4b529c99ce516e3485a31b6e6d"
+      }
+    ],
+    [
+      {
+        "consecutive": 9,
+        "credit": "Thomas Magarian",
+        "detected": true,
+        "duration_s": 48.086125,
+        "name": "event_017",
+        "original_sha256": "8965ba57c42ce2f00daff6dedb6ce394c1fa7d6236d6645f3b1f2c70b8a2889d",
+        "peak": 0.9936158505102222,
+        "source": "XC902664",
+        "start": 60000,
+        "stop": 300000,
+        "waveform_sha256": "8cf534e399b961469937f3b3174420b10be30bba48c0e0edac61752f6ffd11e2"
+      },
+      {
+        "consecutive": 17,
+        "credit": "Thomas Magarian",
+        "detected": true,
+        "duration_s": 122.44125,
+        "name": "event_018",
+        "original_sha256": "758568058151a57e003ca4f56fffa475d4195cbd0b9c64a58132bceaa15a31ae",
+        "peak": 0.9999988666896816,
+        "source": "XC902707",
+        "start": 500000,
+        "stop": 740000,
+        "waveform_sha256": "a8e7e0611fd685e7edc543977a2d0ed11b15c848d962da3f5d74dade2b169cf6"
+      }
+    ],
+    [
+      {
+        "consecutive": 11,
+        "credit": "Greg Irving",
+        "detected": true,
+        "duration_s": 59.91575,
+        "name": "event_019",
+        "original_sha256": "7d72a8078936a0932f6d0b0655e83d5e677a54430e170fe5e37acee3cf76d973",
+        "peak": 0.9500404636140475,
+        "source": "XC1094472",
+        "start": 100000,
+        "stop": 340000,
+        "waveform_sha256": "b506e1fc53c6187d9ce285bbd65b55ec238cee82003cb61e601bac2fffd139b7"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Greg Irving",
+        "detected": false,
+        "duration_s": 56.799125,
+        "name": "event_020",
+        "original_sha256": "8bc326241fcbea409bbd026159adea9322cc2ea0ba7fac0524130661ed4fdc26",
+        "peak": 0.05561356899401355,
+        "source": "XC1094466",
+        "start": 140000,
+        "stop": 380000,
+        "waveform_sha256": "3962e677672ee15360d1da078ccb7be848ab160b4e5bc6379d9ce4dbc3730944"
+      }
+    ],
+    [
+      {
+        "consecutive": 0,
+        "credit": "Greg Irving",
+        "detected": false,
+        "duration_s": 45.894,
+        "name": "event_021",
+        "original_sha256": "8faf0b56e839560360f5aff672e595ba394045e044d0e85f07f488d2c4cb9677",
+        "peak": 0.4744253637668945,
+        "source": "XC1032183",
+        "start": 127152,
+        "stop": 367152,
+        "waveform_sha256": "00df676cbc06eb9aaba18c34dc18252641b10ad3fcf79ad100d8007409eec676"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Greg Irving",
+        "detected": false,
+        "duration_s": 105.94775,
+        "name": "event_022",
+        "original_sha256": "a17703af46f5794c140512471998a7ac836cd67bdba985126f61d1ef4ec5490d",
+        "peak": 0.08444614114767539,
+        "source": "XC1032182",
+        "start": 140000,
+        "stop": 380000,
+        "waveform_sha256": "d75a90834bfd9e86dc5cbac7e34b0cd49f29961c9bf8367d3b651a228d529f5f"
+      }
+    ],
+    [
+      {
+        "consecutive": 2,
+        "credit": "Whitney Neufeld-Kaiser",
+        "detected": true,
+        "duration_s": 52.797125,
+        "name": "event_023",
+        "original_sha256": "dd18b4a5dd834e24f86d4a9d3e3a4d9b1982ff3ce44a530b658dd4e494b5f565",
+        "peak": 0.8708258323429915,
+        "source": "XC878337",
+        "start": 0,
+        "stop": 240000,
+        "waveform_sha256": "8c2d6a567f85cd7647cd0b269ac613349beecf8d12ceb81cbaca0ad5b1689037"
+      },
+      {
+        "consecutive": 0,
+        "credit": "Whitney Neufeld-Kaiser",
+        "detected": false,
+        "duration_s": 115.75875,
+        "name": "event_024",
+        "original_sha256": "d219f23756df58426cd26439ddb757e51279e5a30738d6f3257ab851cef8aaca",
+        "peak": 0.30904328223735933,
+        "source": "XC878338",
+        "start": 0,
+        "stop": 240000,
+        "waveform_sha256": "1e522f69a8a144d11f169b86552af25d83c8e8acf0609a90af920e08097da230"
+      }
+    ],
+    [
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 43.49625,
+        "name": "event_025",
+        "original_sha256": "ce857a7adcb92380ee4661d73fc30225bc129abfd1ac740d71b41e147a3836a8",
+        "quality": 0.0,
+        "source": "XC1022078",
+        "start": 0,
+        "waveform_sha256": "5ee61c6fe9f6fc96de215e07faf05f65aa4c2f8f69604c6a3fcc7c4cfa61db8b"
+      },
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 0.5988747572811371,
+        "detected": false,
+        "duration_s": 68.35,
+        "name": "event_026",
+        "original_sha256": "4decd95399a3a447bd825a05a32325ee72f830708695beef355e5e8c1ba5fc2b",
+        "quality": 0.9416780540943146,
+        "source": "XC1022072",
+        "start": 0,
+        "waveform_sha256": "69d1eb282a30f8aaf02c927857b2e7b45f8072190188e8ab0b638f49d4f6d57d"
+      }
+    ],
+    [
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 1.5499148766466933,
+        "detected": false,
+        "duration_s": 63.5295,
+        "name": "event_027",
+        "original_sha256": "d69fb88af15dec6e75d1fa628da0cc09c46a09d706ead3e22e68e6b688378e52",
+        "quality": 1.9800971190354433,
+        "source": "XC1047654",
+        "start": 240000,
+        "waveform_sha256": "1aa799a09902f65c03c9ac02d91973fae3f2bc60cd10529d3d23802041b3e126"
+      },
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 0.6988543423184618,
+        "detected": false,
+        "duration_s": 72.572125,
+        "name": "event_028",
+        "original_sha256": "b87c783612965974ca4627daa14de45b6b13b7f362897ba7e7d7c46d78a3c05d",
+        "quality": 1.2360245084762573,
+        "source": "XC1047655",
+        "start": 240000,
+        "waveform_sha256": "fe971dbfb38fee874c1c3bdd2b2cb3b6a5fc4bb1e518063729cb82c1f0495558"
+      }
+    ],
+    [
+      {
+        "credit": "Thomas Magarian",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 57.493875,
+        "name": "event_029",
+        "original_sha256": "2060ce34e80ff9cc21d887555a723dba839bcd6ec3d08ef747b20f6f7a8c33d6",
+        "quality": 0.47851828734079993,
+        "source": "XC930142",
+        "start": 0,
+        "waveform_sha256": "e89225b54876cd02a0025c11e3b6349952f1374b58cfd44042e7d9bf4f732429"
+      },
+      {
+        "credit": "Thomas Magarian",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 31.262375,
+        "name": "event_030",
+        "original_sha256": "157bdfba17788748d7edf02fc24c92191ceab2e0536a0519b60f1435360f71a4",
+        "quality": 0.0,
+        "source": "XC930645",
+        "start": 0,
+        "waveform_sha256": "3d9c31a32f8e939eb174ee365ca2d0d36689cef8942ec0866950c35ab5b78825"
+      }
+    ],
+    [
+      {
+        "credit": "Rory Nefdt",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 30.836125,
+        "name": "event_031",
+        "original_sha256": "e05a5b84dd8ee0b78cd75cb2d01bd572e1a85fffc018bab6b6c9c6b7865a87ef",
+        "quality": 0.21263357003529865,
+        "source": "XC1001803",
+        "start": 0,
+        "waveform_sha256": "66d2584c9b909e2f64ff232b298e74b5c244d35c135e31ac86063db7bf3a0c24"
+      },
+      {
+        "credit": "Rory Nefdt",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 44.768125,
+        "name": "event_032",
+        "original_sha256": "aa90342ea2260ab2b3f81eb8553df447775decd86679b53593c206274fb492a4",
+        "quality": 0.5174980185826619,
+        "source": "XC1001801",
+        "start": 0,
+        "waveform_sha256": "7c4ec6567d0ea2480728a6b55569b30b200585e0aa8892a78c9ed283e5faf550"
+      }
+    ],
+    [
+      {
+        "credit": "Richard E. Webster",
+        "curve_quality": 1.6785789017544106,
+        "detected": false,
+        "duration_s": 562.848,
+        "name": "event_033",
+        "original_sha256": "c9466986487ae1367c1a55bd6652b393392575d0c0151e912460fb2446291eb1",
+        "quality": 1.7553360478083293,
+        "source": "XC940528",
+        "start": 1680000,
+        "waveform_sha256": "7486f8a0123cbeecff5d27e5943a9c0278b64f2c5e594ac725442d9d7f780321"
+      },
+      {
+        "credit": "Richard E. Webster",
+        "curve_quality": 1.0463154296767543,
+        "detected": false,
+        "duration_s": 91.392,
+        "name": "event_034",
+        "original_sha256": "19f569b7496e0f5e26918f747c352acaee626dce3a66b7d835c0a55a6d761d58",
+        "quality": 1.5162241554260254,
+        "source": "XC940535",
+        "start": 480000,
+        "waveform_sha256": "8b958eebfb3aa7f4f73bc64e30bb09d5b391d7d081f2514e107145d80b4c8916"
+      }
+    ],
+    [
+      {
+        "credit": "Daniel Parker",
+        "curve_quality": 2.4502871397782124,
+        "detected": true,
+        "duration_s": 131.009125,
+        "name": "event_035",
+        "original_sha256": "a6c18d7f6279db5e624306ffd34129d625e2277523020249f744c74534845657",
+        "quality": 2.5116584698359175,
+        "source": "XC898078",
+        "start": 720000,
+        "waveform_sha256": "f4dc2b318205c6fe9975e11085bf7e9d3358e4195309f1addfa69bab1e1739b3"
+      },
+      {
+        "credit": "Daniel Parker",
+        "curve_quality": 0.06466595210219456,
+        "detected": false,
+        "duration_s": 79.360625,
+        "name": "event_036",
+        "original_sha256": "73f24a0bab2c06d371533d8fec49e66687669a01f640242dd5ba899f24e57fc3",
+        "quality": 1.3939452768961589,
+        "source": "XC898080",
+        "start": 0,
+        "waveform_sha256": "a34ef9335850c74398f17ad3574e771e7e41eb23091425a5f53156e2acfe1782"
+      }
+    ],
+    [
+      {
+        "credit": "Ed Pandolfino",
+        "curve_quality": 0.10553139132853993,
+        "detected": false,
+        "duration_s": 31.9075,
+        "name": "event_037",
+        "original_sha256": "37ab73087f5d7532b6a6a08bee56f5232be345c1b4341f20dc5590624fe71e84",
+        "quality": 0.8584970855712891,
+        "source": "XC1089594",
+        "start": 0,
+        "waveform_sha256": "91d006cdd58a1ea5c1b49bb4be1eff38c08580fe40f73e054ea106fecc627f5a"
+      },
+      {
+        "credit": "Ed Pandolfino",
+        "curve_quality": 5.019885884458631,
+        "detected": true,
+        "duration_s": 236.088125,
+        "name": "event_038",
+        "original_sha256": "d9191eea9a2f55e77970050c5cdceaf188beac3b0491ca2f831fe88b0b1b7371",
+        "quality": 5.564999893188476,
+        "source": "XC1089598",
+        "start": 480000,
+        "waveform_sha256": "56b08fde88add4a7e204aaa6b696e32d4da135bf00908460455e27b4bf9d6df8"
+      }
+    ],
+    [
+      {
+        "credit": "Scott Olmstead",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 40.9825,
+        "name": "event_039",
+        "original_sha256": "72219ac0be500cf229b0353f222460bc4fff0c855244584f8de8034bb9ee97e8",
+        "quality": 0.24615696867307024,
+        "source": "XC878007",
+        "start": 0,
+        "waveform_sha256": "9cbbc8862903bba6e0982913468ffd72a4c151413295cdd76dc17bea94217b42"
+      },
+      {
+        "credit": "Scott Olmstead",
+        "curve_quality": 4.4018056178295915,
+        "detected": true,
+        "duration_s": 40.744875,
+        "name": "event_040",
+        "original_sha256": "938c1c952fa4ae9133c06355d983a5d00d495cb6852438cf768596ab5edb446e",
+        "quality": 6.077268529577541,
+        "source": "XC878014",
+        "start": 0,
+        "waveform_sha256": "4e4affe8621c2a071c8a4d8d1748490c96eedc0b84ab433fde60f6ae42ce764c"
+      }
+    ],
+    [
+      {
+        "credit": "Thomas Magarian",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 48.086125,
+        "name": "event_041",
+        "original_sha256": "8965ba57c42ce2f00daff6dedb6ce394c1fa7d6236d6645f3b1f2c70b8a2889d",
+        "quality": 0.0,
+        "source": "XC902664",
+        "start": 0,
+        "waveform_sha256": "99bc293a289da5a3e7327d9481adcc8575e4b7369095e81694133ce68b9390ea"
+      },
+      {
+        "credit": "Thomas Magarian",
+        "curve_quality": 3.2630323252611166,
+        "detected": true,
+        "duration_s": 122.44125,
+        "name": "event_042",
+        "original_sha256": "758568058151a57e003ca4f56fffa475d4195cbd0b9c64a58132bceaa15a31ae",
+        "quality": 3.347971169477629,
+        "source": "XC902707",
+        "start": 240000,
+        "waveform_sha256": "ab4876695a472f2119e453de11677157552c2a34b20c2a1ed1a98f912b0d2fa0"
+      }
+    ],
+    [
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 59.91575,
+        "name": "event_043",
+        "original_sha256": "7d72a8078936a0932f6d0b0655e83d5e677a54430e170fe5e37acee3cf76d973",
+        "quality": 0.196857750415802,
+        "source": "XC1094472",
+        "start": 0,
+        "waveform_sha256": "9a3dbf8f3f422122191de5d0d17ca44bb50491f108787f6e378939938069384f"
+      },
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 56.799125,
+        "name": "event_044",
+        "original_sha256": "8bc326241fcbea409bbd026159adea9322cc2ea0ba7fac0524130661ed4fdc26",
+        "quality": 0.4781291882197062,
+        "source": "XC1094466",
+        "start": 0,
+        "waveform_sha256": "7397a7565eb7a2294dc0b25a2efe91f9d0b6b12d4ceff70cb878202fed99a018"
+      }
+    ],
+    [
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 1.257937806690405,
+        "detected": false,
+        "duration_s": 45.894,
+        "name": "event_045",
+        "original_sha256": "8faf0b56e839560360f5aff672e595ba394045e044d0e85f07f488d2c4cb9677",
+        "quality": 1.7631734212239583,
+        "source": "XC1032183",
+        "start": 0,
+        "waveform_sha256": "99c1aa6a55e10b347491cd26c1fca988b995bb7ac9e97ed68760a6b4c3fc7791"
+      },
+      {
+        "credit": "Greg Irving",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 105.94775,
+        "name": "event_046",
+        "original_sha256": "a17703af46f5794c140512471998a7ac836cd67bdba985126f61d1ef4ec5490d",
+        "quality": 0.21218653519948322,
+        "source": "XC1032182",
+        "start": 480000,
+        "waveform_sha256": "4ebf1c4ae3c0f865d651abf18b5986418f206018e553bdba4e1a5abb5831751d"
+      }
+    ],
+    [
+      {
+        "credit": "Whitney Neufeld-Kaiser",
+        "curve_quality": 0.0,
+        "detected": false,
+        "duration_s": 52.797125,
+        "name": "event_047",
+        "original_sha256": "dd18b4a5dd834e24f86d4a9d3e3a4d9b1982ff3ce44a530b658dd4e494b5f565",
+        "quality": 0.2318029739061991,
+        "source": "XC878337",
+        "start": 0,
+        "waveform_sha256": "8c2d6a567f85cd7647cd0b269ac613349beecf8d12ceb81cbaca0ad5b1689037"
+      },
+      {
+        "credit": "Whitney Neufeld-Kaiser",
+        "curve_quality": 0.2621170994524726,
+        "detected": false,
+        "duration_s": 115.75875,
+        "name": "event_048",
+        "original_sha256": "d219f23756df58426cd26439ddb757e51279e5a30738d6f3257ab851cef8aaca",
+        "quality": 0.7730978727340698,
+        "source": "XC878338",
+        "start": 240000,
+        "waveform_sha256": "d4daa60d68783a4875a2bcbb02aa43b8873e2a2fb253be9252cd01c01655df33"
+      }
+    ]
+  ]
+}

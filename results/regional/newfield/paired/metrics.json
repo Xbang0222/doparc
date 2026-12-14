@@ -1,0 +1,4287 @@
+{
+  "conditions": [
+    "original",
+    "clean",
+    "phase",
+    "minus5",
+    "minus15",
+    "mix",
+    "drift"
+  ],
+  "min_signal_coverage": 1.0,
+  "packet": "755eeb547214cf217893e81f688472f7f23d2316e43bf59b6a3b70b7927b9946",
+  "results": {
+    "carrier-path": {
+      "control": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2819767.295078121,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 170836.770215041,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3356291.7465235,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 3073217.602456123,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 703978.0982771883,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 430194.3643709363,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 369403.49500735174,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 465091.20681460376,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 2825834.123029378,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 441244.8890967473,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2050001.9777680195,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3196709.0892764926,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1320707.4616416635,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 1185210.9263513158,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": true
+            }
+          ],
+          "summary": {
+            "accepted": 4,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 4
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3447036.564991189,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3024225.724208094,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3511554.751029811,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 809492.7976039083,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1258923.882698861,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 430167.56125890726,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 582278.3399313306,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 784109.5347925307,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3487411.9336841092,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1142545.6170666765,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1405768.5425939055,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2540769.451869591,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 440623.5760358367,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1837841.2870615541,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2819978.7289149403,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 170836.770215041,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3438010.2623896664,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 3073217.6123618963,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 735036.9321651557,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 430194.3643709363,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1251851.434116428,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 465058.6937588998,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2825834.123029378,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 133112.64511033602,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1304027.6175687313,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3015716.213771184,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1320707.4616416635,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 248631.01542906376,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 1,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 1
+          }
+        },
+        "minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2819767.295078121,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 170836.770215041,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3356291.7465235,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 3073217.602456123,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 703978.0982771883,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 430194.3643709363,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 369403.49500735174,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 465091.2115108718,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 2825834.123029378,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 441244.8890967473,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2050001.9777680195,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 923413.7991109317,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1320707.4616416635,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": null,
+              "error_m": 1185210.9263513158,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": true
+            }
+          ],
+          "summary": {
+            "accepted": 3,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 3
+          }
+        },
+        "mix": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1696777.6271133083,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 170836.77003628854,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1466656.5559921863,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 724369.4889566106,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 735098.2556566384,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 627134.4632323775,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 716754.0387167778,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1971888.2007147514,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 322565.0742449783,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1269997.575713028,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1528488.0294987527,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1193014.5429136017,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2511619.217626214,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2399369.851262284,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3426409.2123417854,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2520839.7320499555,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1645023.95904486,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1708905.7176785574,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2444716.9480629773,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3101996.08012091,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 716754.0387167778,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 409135.83747551905,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1354739.157486859,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1269997.575713028,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 300446.3263176589,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1770859.9964767862,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1953612.1240916967,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2341211.8964018477,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3350273.8643109733,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3023552.034766032,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 167536.5047809796,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3185624.6321640927,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1482682.7671244773,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2715590.8904555435,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1664205.4567162208,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1160710.0020180086,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 649106.998859844,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2932051.234829687,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2351313.4916692777,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2521983.537569926,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1693819.6239110471,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1760099.277940725,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        }
+      },
+      "utc": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": true,
+              "both": false,
+              "error_m": 3478957.2453695666,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 11.140965617876121,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1335264.3343869967,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": false,
+              "error_m": 3138343.77551599,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 0.33211126219283976,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 867237.8880820884,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 2.2931403636240484,
+              "joint": true,
+              "near": true,
+              "site": 7,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 3.9421329653453303,
+              "joint": true,
+              "near": true,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3495738.641640537,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 4.801441670554349,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 1.0038352620262412,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 980269.0742480084,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 3.6895347319870018,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": false,
+              "error_m": 9.013804053816797,
+              "joint": false,
+              "near": true,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": true
+            }
+          ],
+          "summary": {
+            "accepted": 6,
+            "both": 7,
+            "joint": 7,
+            "n": 14,
+            "near": 8,
+            "wrong_pass": 3
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1328554.7317752854,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 19.671805107017814,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 604077.235435566,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3254611.0862137824,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 241.66878096021787,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3037876.175138962,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 251.6267589260644,
+              "joint": true,
+              "near": true,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3407872.073069447,
+              "joint": false,
+              "near": false,
+              "site": 8,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3495847.046753176,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 135.9588903088169,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 91.53285678399973,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 980393.4269095892,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 139.1840756609865,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1375782.7664887921,
+              "joint": false,
+              "near": false,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 1,
+            "both": 6,
+            "joint": 6,
+            "n": 14,
+            "near": 6,
+            "wrong_pass": 0
+          }
+        },
+        "minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3502040.819490554,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 11.140965617876121,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2789224.758360559,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3089189.64255531,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 22.177782925631117,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 869573.4233688593,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 9.815367736107268,
+              "joint": true,
+              "near": true,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 9.058569806942828,
+              "joint": true,
+              "near": true,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3495738.641640537,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 4.801441670554349,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 1.0038687836375053,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 980204.690446839,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 3.6895347319870018,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 9.013804053816797,
+              "joint": false,
+              "near": true,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 3,
+            "both": 7,
+            "joint": 7,
+            "n": 14,
+            "near": 8,
+            "wrong_pass": 0
+          }
+        },
+        "minus5": {
+          "rows": [
+            {
+              "accepted": true,
+              "both": false,
+              "error_m": 3478957.2453695666,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 11.481876299725597,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1335264.3343869967,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": false,
+              "error_m": 3138339.166314084,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": true
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 0.33211126219283976,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 867237.8880820884,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 2.2931403636240484,
+              "joint": true,
+              "near": true,
+              "site": 7,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 3.9421329653453303,
+              "joint": true,
+              "near": true,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3495738.641640537,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 4.801441670554349,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 1.0038352620262412,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 980304.0170392372,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 3.6895347319870018,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 9.013804053816797,
+              "joint": false,
+              "near": true,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 6,
+            "both": 7,
+            "joint": 7,
+            "n": 14,
+            "near": 8,
+            "wrong_pass": 2
+          }
+        },
+        "mix": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1669020.9034465316,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 3.4390739339104477,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 787407.5809201569,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 946199.8103131453,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1546139.298530719,
+              "joint": false,
+              "near": false,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 867213.0481975705,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 530880.5885835404,
+              "joint": false,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2216343.0598674063,
+              "joint": false,
+              "near": false,
+              "site": 8,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 578262.7061843754,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2178450.0011677295,
+              "joint": false,
+              "near": false,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 10.066390278540775,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 440284.77007660933,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1830966.705678237,
+              "joint": false,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 9.013804053816797,
+              "joint": false,
+              "near": true,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 1,
+            "both": 2,
+            "joint": 2,
+            "n": 14,
+            "near": 3,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3254162.6142207324,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 507442.711995784,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 412791.4499767908,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3309718.8699888135,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 506007.8136087649,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 169634.99942904102,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 530880.5885835404,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2222173.8674531677,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1998151.904632975,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2178450.0011677295,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 894017.9948757732,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1113244.0186268343,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1161649.0087486578,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1745620.8941078626,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 598419.6038298208,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1174211.3333987228,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2447222.7549776016,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2800711.642331845,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 784984.9798316652,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1383204.4506884515,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3343236.567963772,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 892260.5237796375,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1999068.2441243243,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 276347.00163478387,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2379956.0468206126,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1112639.635323323,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1650758.8302046813,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2270630.6465204107,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        }
+      }
+    },
+    "v1": {
+      "control": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 882479.0884251915,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 386265.91848514753,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3279910.804563588,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3101599.44772313,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 613151.7305033202,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3104378.93260398,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 275661.7600133318,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1660222.426574663,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2880366.7306146477,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1206362.5793200724,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2039766.8370666266,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1292557.0947493687,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1766131.5435521347,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 188920.25810899414,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2825642.6358653028,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2552442.243906547,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3492998.1389423474,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 809282.9665404233,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2836265.4694889667,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 430150.46349544026,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 275582.51276656386,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3112488.1587513606,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3501831.912723062,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1206596.145692149,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2340920.3158484995,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3123263.403105514,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1314263.625713106,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1962894.6200721695,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3489254.8933784054,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2547853.6585335988,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 574823.9082028327,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1771101.4747607925,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 554525.5879892777,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 430186.9621592128,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 959670.0459252024,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1974571.8629855788,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 645158.4252585415,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1206566.1704021553,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1395958.0678992453,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 894807.7135418081,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1437552.9301888545,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1392575.0716305203,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2819991.9646894694,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1251768.7833448409,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 574823.9082028327,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3168277.373618933,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 613271.5054036678,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 627195.8068838966,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 959670.7394432805,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1974626.4372318296,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 645158.4258138266,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1206564.523738142,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1395946.579518893,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 894827.3191447419,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1314153.9536553435,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1392575.0716305203,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "mix": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2819991.9646894694,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2547911.8147298167,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2835773.591141841,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 632361.6067122568,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3202226.0926301936,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 627250.3301948553,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 327823.16554782365,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1974613.6122962534,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3487347.078019183,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1498829.7150698495,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1395946.579518893,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 423594.36382108583,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1320707.4616416635,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1392568.63131161,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3322941.6604232364,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2537015.9768763855,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2835769.400526995,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1529045.0011813364,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 554257.6624475999,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3090789.3212411054,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 4121880.5845636586,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3535847.8212397406,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 677637.333281488,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1498863.3574908976,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 242025.78842056633,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2547270.7380315987,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2514742.8278257665,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2045561.0192878495,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1376185.4497198656,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 921449.1890060193,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 522701.2910517123,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3057467.2798885065,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 713036.1232904171,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2570178.3180563273,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1032699.0729846718,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3237205.259525033,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2556018.8063111254,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 727879.6282247979,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2026520.8205085627,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 421279.95104441687,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1823136.3120766415,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1520298.2089824681,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        }
+      },
+      "utc": {
+        "clean": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 616917.1278479276,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1757505.1240695235,
+              "joint": false,
+              "near": false,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3283294.9696248164,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3142321.4916592822,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 114.0644029002986,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2538010.839199747,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3650698.617188167,
+              "joint": false,
+              "near": false,
+              "site": 7,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1241651.2621497815,
+              "joint": false,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 113.31656018688138,
+              "joint": true,
+              "near": true,
+              "site": 11,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 168.40440920705504,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2720111.5091784555,
+              "joint": false,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 501437.6777860107,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 286.53283284152707,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2135519.2373648738,
+              "joint": false,
+              "near": false,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 4,
+            "joint": 4,
+            "n": 14,
+            "near": 4,
+            "wrong_pass": 0
+          }
+        },
+        "drift": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1678314.5884484672,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 302478.5398723001,
+              "joint": false,
+              "near": false,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1651712.063197507,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1257903.5496360846,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1867010.664401629,
+              "joint": false,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3102469.6772035784,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3650636.867880667,
+              "joint": false,
+              "near": false,
+              "site": 7,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 442664.7245187299,
+              "joint": false,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3495828.849038047,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 150.2257497181543,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1375734.6655221728,
+              "joint": false,
+              "near": false,
+              "site": 13,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1092725.0436764807,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 50.947093006589405,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1366530.9301726012,
+              "joint": false,
+              "near": false,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": 2,
+            "joint": 2,
+            "n": 14,
+            "near": 2,
+            "wrong_pass": 0
+          }
+        },
+        "minus15": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 132801.36899621546,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 74.54125448632627,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1652009.1148414821,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3089219.8945337096,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 80.32906005127217,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3285381.474250638,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 39.164146439627224,
+              "joint": true,
+              "near": true,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 523814.18965180306,
+              "joint": false,
+              "near": false,
+              "site": 8,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2793272.2800711268,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 25.209817378899135,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 13.462088658784136,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1105692.0211002277,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 23.438271194523974,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 279609.09089959477,
+              "joint": false,
+              "near": false,
+              "site": 16,
+              "supported": 1,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 1,
+            "both": 6,
+            "joint": 6,
+            "n": 14,
+            "near": 6,
+            "wrong_pass": 0
+          }
+        },
+        "minus5": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 132808.21085472347,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 74.54125448632627,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1651974.0273474513,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3089226.429931992,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 40.32928273873678,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3285255.4422603035,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 54.6723715103011,
+              "joint": true,
+              "near": true,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 523628.083386898,
+              "joint": false,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2793276.7451424687,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 22.434226982642514,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 13.462088658784136,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1105692.0211002277,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 32.115920705922235,
+              "joint": true,
+              "near": true,
+              "site": 15,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 279609.09089959477,
+              "joint": false,
+              "near": false,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 4,
+            "both": 6,
+            "joint": 6,
+            "n": 14,
+            "near": 6,
+            "wrong_pass": 0
+          }
+        },
+        "mix": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 132808.21085472347,
+              "joint": false,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": true,
+              "both": true,
+              "error_m": 118.9153942447847,
+              "joint": true,
+              "near": true,
+              "site": 2,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 1648160.6980287607,
+              "joint": false,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3089207.172324021,
+              "joint": false,
+              "near": false,
+              "site": 4,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 480.4127846984588,
+              "joint": true,
+              "near": true,
+              "site": 5,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 3285297.100882738,
+              "joint": false,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 113.01123014798821,
+              "joint": true,
+              "near": true,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 523626.4372806082,
+              "joint": false,
+              "near": false,
+              "site": 8,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2793267.803227495,
+              "joint": false,
+              "near": false,
+              "site": 11,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 372.5556266621207,
+              "joint": true,
+              "near": true,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": true,
+              "error_m": 10.064913758212054,
+              "joint": true,
+              "near": true,
+              "site": 13,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2566410.586825288,
+              "joint": false,
+              "near": false,
+              "site": 14,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 547.6660349088536,
+              "joint": false,
+              "near": true,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": false,
+              "error_m": 2114217.4813263966,
+              "joint": false,
+              "near": false,
+              "site": 16,
+              "supported": 2,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 1,
+            "both": 5,
+            "joint": 5,
+            "n": 14,
+            "near": 6,
+            "wrong_pass": 0
+          }
+        },
+        "original": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 535855.4665423392,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2544618.8440554147,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 627737.9865682014,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2792259.9530744837,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 2,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 503554.8922231074,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3168081.4457220915,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1107619.6317971963,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2250128.126862997,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 644062.6201487648,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 372.5556266621207,
+              "joint": null,
+              "near": true,
+              "site": 12,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2816544.0402360368,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1439534.9914410943,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1832989.7848552717,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 1,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1226083.3024289391,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 1,
+            "wrong_pass": 0
+          }
+        },
+        "phase": {
+          "rows": [
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3280715.9226719,
+              "joint": null,
+              "near": false,
+              "site": 1,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1747957.4494063254,
+              "joint": null,
+              "near": false,
+              "site": 2,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1625022.6091080552,
+              "joint": null,
+              "near": false,
+              "site": 3,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 944781.5896490511,
+              "joint": null,
+              "near": false,
+              "site": 4,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2656248.7201768886,
+              "joint": null,
+              "near": false,
+              "site": 5,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 2987427.555560514,
+              "joint": null,
+              "near": false,
+              "site": 6,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1395590.7001120828,
+              "joint": null,
+              "near": false,
+              "site": 7,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3543481.374316085,
+              "joint": null,
+              "near": false,
+              "site": 8,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1991169.6689903287,
+              "joint": null,
+              "near": false,
+              "site": 11,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 704623.5349008547,
+              "joint": null,
+              "near": false,
+              "site": 12,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1590421.5873711314,
+              "joint": null,
+              "near": false,
+              "site": 13,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 3296160.8145818687,
+              "joint": null,
+              "near": false,
+              "site": 14,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 385846.6167792596,
+              "joint": null,
+              "near": false,
+              "site": 15,
+              "supported": 0,
+              "wrong_pass": false
+            },
+            {
+              "accepted": false,
+              "both": null,
+              "error_m": 1365694.8602387425,
+              "joint": null,
+              "near": false,
+              "site": 16,
+              "supported": 0,
+              "wrong_pass": false
+            }
+          ],
+          "summary": {
+            "accepted": 0,
+            "both": null,
+            "joint": null,
+            "n": 14,
+            "near": 0,
+            "wrong_pass": 0
+          }
+        }
+      }
+    }
+  },
+  "schema": "dopgeo.paired/1",
+  "seal": "c8113f97b01a3a95bc05567834fecf1024148293abe9cc231f32851683c01675",
+  "simulated": true,
+  "sites": 14
+}

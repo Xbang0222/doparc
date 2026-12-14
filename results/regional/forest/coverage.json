@@ -1,0 +1,70 @@
+{
+  "by_distance_m": {
+    "10000": {
+      "cut_30s": {
+        "neither": 52
+      },
+      "cut_with_clock_padding": {
+        "neither": 52
+      },
+      "selected_with_detection": {
+        "neither": 52
+      },
+      "whole_600s": {
+        "neither": 50,
+        "one_window": 2
+      }
+    },
+    "15000": {
+      "cut_30s": {
+        "neither": 52
+      },
+      "cut_with_clock_padding": {
+        "neither": 52
+      },
+      "selected_with_detection": {
+        "neither": 52
+      },
+      "whole_600s": {
+        "neither": 50,
+        "one_window": 2
+      }
+    },
+    "3000": {
+      "cut_30s": {
+        "neither": 52
+      },
+      "cut_with_clock_padding": {
+        "neither": 52
+      },
+      "selected_with_detection": {
+        "neither": 52
+      },
+      "whole_600s": {
+        "neither": 52
+      }
+    },
+    "6000": {
+      "cut_30s": {
+        "neither": 52
+      },
+      "cut_with_clock_padding": {
+        "neither": 52
+      },
+      "selected_with_detection": {
+        "neither": 52
+      },
+      "whole_600s": {
+        "neither": 52
+      }
+    }
+  },
+  "description": "Closest published aircraft observation by slant range (m). Raw UTC and +/-30 s sensitivity only. No propagation model. Missing observations are not evidence of silence.",
+  "estimates_audibility": false,
+  "posthoc": true,
+  "published_passes_sha256": "13753887f5547e9252b1735cfedfb3600645926e4da32262c461df5f196febe3",
+  "records_with_published_airborne_observation": 2,
+  "sealed_sha256": "9168ef7443e022b163702abeabdc33b8c49f31a19e0c05b8b69d1ca1f832022e",
+  "total_records": 104,
+  "uses_reference": true
+}

@@ -1,0 +1,157 @@
+{
+  "input_count": 416,
+  "minimum_classifier": 0.5,
+  "minimum_curve": 2.0,
+  "results": {
+    "Piston": {
+      "10": {
+        "curve": 0,
+        "n": 8,
+        "selected": 0
+      },
+      "30": {
+        "adjacent": 7,
+        "both": 6,
+        "curve": 6,
+        "n": 8,
+        "selected": 6
+      },
+      "60": {
+        "adjacent": 7,
+        "both": 5,
+        "curve": 5,
+        "n": 8,
+        "selected": 5
+      },
+      "directions": {
+        "both": 0,
+        "forward_only": 5,
+        "neither": 3,
+        "reverse_only": 0
+      },
+      "reverse": {
+        "adjacent": 7,
+        "both": 0,
+        "curve": 0,
+        "n": 8,
+        "selected": 0
+      }
+    },
+    "Turbofan": {
+      "10": {
+        "curve": 21,
+        "n": 73,
+        "selected": 21
+      },
+      "30": {
+        "adjacent": 73,
+        "both": 32,
+        "curve": 32,
+        "n": 73,
+        "selected": 32
+      },
+      "60": {
+        "adjacent": 73,
+        "both": 16,
+        "curve": 16,
+        "n": 73,
+        "selected": 16
+      },
+      "directions": {
+        "both": 0,
+        "forward_only": 16,
+        "neither": 57,
+        "reverse_only": 0
+      },
+      "reverse": {
+        "adjacent": 73,
+        "both": 0,
+        "curve": 0,
+        "n": 73,
+        "selected": 0
+      }
+    },
+    "Turboprop": {
+      "10": {
+        "curve": 11,
+        "n": 18,
+        "selected": 11
+      },
+      "30": {
+        "adjacent": 18,
+        "both": 16,
+        "curve": 16,
+        "n": 18,
+        "selected": 16
+      },
+      "60": {
+        "adjacent": 18,
+        "both": 16,
+        "curve": 16,
+        "n": 18,
+        "selected": 16
+      },
+      "directions": {
+        "both": 0,
+        "forward_only": 16,
+        "neither": 2,
+        "reverse_only": 0
+      },
+      "reverse": {
+        "adjacent": 18,
+        "both": 0,
+        "curve": 0,
+        "n": 18,
+        "selected": 0
+      }
+    },
+    "negative": {
+      "10": {
+        "curve": 4,
+        "n": 317,
+        "selected": 4
+      }
+    },
+    "positive": {
+      "10": {
+        "curve": 32,
+        "n": 99,
+        "selected": 32
+      },
+      "30": {
+        "adjacent": 98,
+        "both": 54,
+        "curve": 54,
+        "n": 99,
+        "selected": 54
+      },
+      "60": {
+        "adjacent": 98,
+        "both": 37,
+        "curve": 37,
+        "n": 99,
+        "selected": 37
+      },
+      "directions": {
+        "both": 0,
+        "forward_only": 37,
+        "neither": 62,
+        "reverse_only": 0
+      },
+      "reverse": {
+        "adjacent": 98,
+        "both": 0,
+        "curve": 0,
+        "n": 99,
+        "selected": 0
+      }
+    }
+  },
+  "schema": "dopgeo.passage-selection/1",
+  "seal": {
+    "detector": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+    "group": "clips",
+    "predictions": "199d6d537f97632d8538e014a94d6d72f7cc26f735c7097c9ab35c0555185b8a"
+  },
+  "source": "10.5281/zenodo.8371595"
+}

@@ -1,0 +1,34 @@
+{
+  "source": "Blake Downward, AeroSonicDB YPAD-0523 v1.1.1 \u00b7 10.5281/zenodo.8371595 \u00b7 CC BY-NC 4.0",
+  "train_sources": 1479,
+  "train_windows": 7062,
+  "train_sessions": 22,
+  "test_sessions": 7,
+  "test": {
+    "level": {
+      "n": 416,
+      "tp": 96,
+      "tn": 217,
+      "fp": 100,
+      "fn": 3,
+      "precision": 0.4897959183673469,
+      "recall": 0.9696969696969697,
+      "f1": 0.6508474576271186,
+      "balanced_accuracy": 0.8271197782238792,
+      "auc": 0.9141254819488258
+    },
+    "spectrum": {
+      "n": 416,
+      "tp": 98,
+      "tn": 302,
+      "fp": 15,
+      "fn": 1,
+      "precision": 0.8672566371681416,
+      "recall": 0.98989898989899,
+      "f1": 0.9245283018867925,
+      "balanced_accuracy": 0.9712901889558041,
+      "auc": 0.9963993244750342
+    }
+  },
+  "threshold": 0.5
+}

@@ -1,0 +1,19 @@
+{
+  "input_count": 40,
+  "minimum_classifier": 0.5,
+  "minimum_curve": 2.0,
+  "results": {
+    "adjacent": 37,
+    "both": 27,
+    "curve": 29,
+    "n": 40,
+    "selected": 29
+  },
+  "schema": "dopgeo.passage-selection/1",
+  "seal": {
+    "detector": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+    "group": "phone",
+    "predictions": "aba98faef9a16523b53977b6367ce2f57ee7403dfb74bc1b311b065f22170c7f"
+  },
+  "source": "10.5281/zenodo.24075029"
+}

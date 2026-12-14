@@ -1,0 +1,24 @@
+# 路径相对于这个 TOML。相同长录音可复用文件与 start_utc，设置不同的 offset_s。
+[adsb]
+parquet = "../data/days/2026-05-17.parquet"
+
+[dem]
+cache = "../data/terrain"
+
+[search]
+backend = "auto"
+profile = "v1"
+c = 340.0
+max_range_m = 25000.0
+speeds = [20.0, 180.0]
+
+[[event]]
+audio = "../data/example/a.wav"
+start_utc = "2026-05-17T12:00:00Z"
+
+[[event]]
+audio = "../data/example/b.wav"
+start_utc = "2026-05-17T12:06:30Z"
+# 可在本段指定另一天的 parquet。offset_s 从音频文件第一个样本算起。
+# offset_s = 60.0
+# duration_s = 120.0

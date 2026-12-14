@@ -1,0 +1,646 @@
+{
+  "dataset": "10.5281/zenodo.24075029",
+  "groups": 10,
+  "original_wav": true,
+  "results": {
+    "aac_control": {
+      "rows": [
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 1,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": false,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 2,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": false,
+          "error_m": 4105283.9237834266,
+          "group": 3,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 2
+        },
+        {
+          "accepted": false,
+          "error_m": 3389745.423251313,
+          "group": 4,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 4009128.702685239,
+          "group": 5,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 6,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": false,
+          "error_m": 2889281.8523705313,
+          "group": 7,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 1519797.0386168316,
+          "group": 8,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "grid_boundary",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 2908601.741120076,
+          "group": 9,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 1284028.4277238657,
+          "group": 10,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 2
+        }
+      ],
+      "summary": {
+        "accepted": 0,
+        "joint": 0,
+        "planned": 10,
+        "public_candidate": 0,
+        "same": 9,
+        "searched": 8,
+        "selected": 27,
+        "within_1km": 0,
+        "within_250m": 0,
+        "wrong_pass": 0
+      }
+    },
+    "aac_utc": {
+      "rows": [
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 1,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": false,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 2,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": false,
+          "error_m": 167.30200971069246,
+          "group": 3,
+          "matched": 2,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 2
+        },
+        {
+          "accepted": false,
+          "error_m": 91.65028623210253,
+          "group": 4,
+          "matched": 3,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 70.70922707819625,
+          "group": 5,
+          "matched": 3,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 6,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": false,
+          "error_m": 69.29519988806615,
+          "group": 7,
+          "matched": 4,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 4078439.076544025,
+          "group": 8,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 126.26885283928591,
+          "group": 9,
+          "matched": 3,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 34.45704155868331,
+          "group": 10,
+          "matched": 2,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "grid_boundary",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 2
+        }
+      ],
+      "summary": {
+        "accepted": 0,
+        "joint": 6,
+        "planned": 10,
+        "public_candidate": 0,
+        "same": 9,
+        "searched": 8,
+        "selected": 27,
+        "within_1km": 6,
+        "within_250m": 6,
+        "wrong_pass": 0
+      }
+    },
+    "wav_control": {
+      "rows": [
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 1,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "grid_boundary",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": false,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 2,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": false,
+          "error_m": 986342.1237418546,
+          "group": 3,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 3390137.428151077,
+          "group": 4,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 4125105.823506157,
+          "group": 5,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 6,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": false,
+          "error_m": 3367729.879460683,
+          "group": 7,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 1519797.7553746765,
+          "group": 8,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 2908601.74156795,
+          "group": 9,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 521003.2099599601,
+          "group": 10,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 2
+        }
+      ],
+      "summary": {
+        "accepted": 0,
+        "joint": 0,
+        "planned": 10,
+        "public_candidate": 0,
+        "same": 9,
+        "searched": 8,
+        "selected": 29,
+        "within_1km": 0,
+        "within_250m": 0,
+        "wrong_pass": 0
+      }
+    },
+    "wav_utc": {
+      "rows": [
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 1,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": false,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 2,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": true,
+          "error_m": 153.94972685890383,
+          "group": 3,
+          "matched": 4,
+          "public_candidate": false,
+          "reasons": [
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": true,
+          "error_m": 79.42296333407536,
+          "group": 4,
+          "matched": 4,
+          "public_candidate": false,
+          "reasons": [
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 51.16860807289163,
+          "group": 5,
+          "matched": 3,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": null,
+          "group": 6,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_passages"
+          ],
+          "same_site": true,
+          "searched": false,
+          "selected": 1
+        },
+        {
+          "accepted": false,
+          "error_m": 165.39515563324088,
+          "group": 7,
+          "matched": 3,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 4078468.6775665553,
+          "group": 8,
+          "matched": 0,
+          "public_candidate": false,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 4
+        },
+        {
+          "accepted": false,
+          "error_m": 126.26885283928591,
+          "group": 9,
+          "matched": 3,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 3
+        },
+        {
+          "accepted": false,
+          "error_m": 34.45704155868331,
+          "group": 10,
+          "matched": 2,
+          "public_candidate": false,
+          "reasons": [
+            "spatially_ambiguous",
+            "grid_boundary",
+            "uncalibrated_wide_search"
+          ],
+          "same_site": true,
+          "searched": true,
+          "selected": 2
+        }
+      ],
+      "summary": {
+        "accepted": 2,
+        "joint": 6,
+        "planned": 10,
+        "public_candidate": 0,
+        "same": 9,
+        "searched": 8,
+        "selected": 29,
+        "within_1km": 6,
+        "within_250m": 6,
+        "wrong_pass": 0
+      }
+    }
+  },
+  "seal_sha256": "8ab8a4fae03537898243aba55f1cac4b11bc2647a04c180b17b2ee1db9cd3937",
+  "synthetic_video": true
+}

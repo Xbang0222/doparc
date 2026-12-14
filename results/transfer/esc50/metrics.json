@@ -1,0 +1,639 @@
+{
+  "aircraft": {
+    "auc": 0.7731640625,
+    "balanced_accuracy": 0.7190104166666667,
+    "f1": 0.13859480269489893,
+    "fn": 8,
+    "fp": 887,
+    "n": 2000,
+    "precision": 0.07507820646506778,
+    "recall": 0.9,
+    "tn": 1033,
+    "tp": 72
+  },
+  "audio_sha256": "4a66b8db3206843af88ff2db58e93d54f931c4adb67189c63fbdf2f0dc305f55",
+  "classes": {
+    "airplane": {
+      "n": 40,
+      "per_fold": [
+        6,
+        7,
+        7,
+        8,
+        7
+      ],
+      "positive": 35,
+      "sources": 32
+    },
+    "breathing": {
+      "n": 40,
+      "per_fold": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "positive": 10,
+      "sources": 33
+    },
+    "brushing_teeth": {
+      "n": 40,
+      "per_fold": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "positive": 2,
+      "sources": 29
+    },
+    "can_opening": {
+      "n": 40,
+      "per_fold": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "positive": 1,
+      "sources": 39
+    },
+    "car_horn": {
+      "n": 40,
+      "per_fold": [
+        1,
+        4,
+        5,
+        4,
+        0
+      ],
+      "positive": 14,
+      "sources": 37
+    },
+    "cat": {
+      "n": 40,
+      "per_fold": [
+        1,
+        0,
+        2,
+        1,
+        3
+      ],
+      "positive": 7,
+      "sources": 27
+    },
+    "chainsaw": {
+      "n": 40,
+      "per_fold": [
+        8,
+        6,
+        3,
+        4,
+        7
+      ],
+      "positive": 28,
+      "sources": 22
+    },
+    "chirping_birds": {
+      "n": 40,
+      "per_fold": [
+        5,
+        4,
+        3,
+        3,
+        2
+      ],
+      "positive": 17,
+      "sources": 31
+    },
+    "church_bells": {
+      "n": 40,
+      "per_fold": [
+        6,
+        4,
+        8,
+        7,
+        6
+      ],
+      "positive": 31,
+      "sources": 36
+    },
+    "clapping": {
+      "n": 40,
+      "per_fold": [
+        5,
+        2,
+        5,
+        7,
+        4
+      ],
+      "positive": 23,
+      "sources": 33
+    },
+    "clock_alarm": {
+      "n": 40,
+      "per_fold": [
+        0,
+        2,
+        2,
+        4,
+        3
+      ],
+      "positive": 11,
+      "sources": 36
+    },
+    "clock_tick": {
+      "n": 40,
+      "per_fold": [
+        3,
+        4,
+        1,
+        1,
+        3
+      ],
+      "positive": 12,
+      "sources": 40
+    },
+    "coughing": {
+      "n": 40,
+      "per_fold": [
+        2,
+        4,
+        2,
+        5,
+        3
+      ],
+      "positive": 16,
+      "sources": 39
+    },
+    "cow": {
+      "n": 40,
+      "per_fold": [
+        4,
+        4,
+        8,
+        6,
+        7
+      ],
+      "positive": 29,
+      "sources": 27
+    },
+    "crackling_fire": {
+      "n": 40,
+      "per_fold": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "positive": 6,
+      "sources": 32
+    },
+    "crickets": {
+      "n": 40,
+      "per_fold": [
+        1,
+        3,
+        5,
+        3,
+        4
+      ],
+      "positive": 16,
+      "sources": 38
+    },
+    "crow": {
+      "n": 40,
+      "per_fold": [
+        4,
+        4,
+        1,
+        3,
+        0
+      ],
+      "positive": 12,
+      "sources": 28
+    },
+    "crying_baby": {
+      "n": 40,
+      "per_fold": [
+        1,
+        3,
+        4,
+        6,
+        3
+      ],
+      "positive": 17,
+      "sources": 18
+    },
+    "dog": {
+      "n": 40,
+      "per_fold": [
+        5,
+        4,
+        3,
+        5,
+        5
+      ],
+      "positive": 22,
+      "sources": 38
+    },
+    "door_wood_creaks": {
+      "n": 40,
+      "per_fold": [
+        0,
+        0,
+        5,
+        4,
+        4
+      ],
+      "positive": 13,
+      "sources": 26
+    },
+    "door_wood_knock": {
+      "n": 40,
+      "per_fold": [
+        7,
+        5,
+        7,
+        2,
+        8
+      ],
+      "positive": 29,
+      "sources": 36
+    },
+    "drinking_sipping": {
+      "n": 40,
+      "per_fold": [
+        2,
+        6,
+        4,
+        3,
+        3
+      ],
+      "positive": 18,
+      "sources": 33
+    },
+    "engine": {
+      "n": 40,
+      "per_fold": [
+        1,
+        3,
+        3,
+        1,
+        6
+      ],
+      "positive": 14,
+      "sources": 34
+    },
+    "fireworks": {
+      "n": 40,
+      "per_fold": [
+        5,
+        6,
+        5,
+        6,
+        0
+      ],
+      "positive": 22,
+      "sources": 16
+    },
+    "footsteps": {
+      "n": 40,
+      "per_fold": [
+        6,
+        1,
+        0,
+        3,
+        2
+      ],
+      "positive": 12,
+      "sources": 32
+    },
+    "frog": {
+      "n": 40,
+      "per_fold": [
+        1,
+        1,
+        2,
+        3,
+        0
+      ],
+      "positive": 7,
+      "sources": 21
+    },
+    "glass_breaking": {
+      "n": 40,
+      "per_fold": [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "positive": 3,
+      "sources": 37
+    },
+    "hand_saw": {
+      "n": 40,
+      "per_fold": [
+        4,
+        6,
+        4,
+        8,
+        4
+      ],
+      "positive": 26,
+      "sources": 22
+    },
+    "helicopter": {
+      "n": 40,
+      "per_fold": [
+        6,
+        7,
+        8,
+        8,
+        8
+      ],
+      "positive": 37,
+      "sources": 15
+    },
+    "hen": {
+      "n": 40,
+      "per_fold": [
+        5,
+        3,
+        1,
+        7,
+        2
+      ],
+      "positive": 18,
+      "sources": 28
+    },
+    "insects": {
+      "n": 40,
+      "per_fold": [
+        7,
+        7,
+        6,
+        5,
+        8
+      ],
+      "positive": 33,
+      "sources": 26
+    },
+    "keyboard_typing": {
+      "n": 40,
+      "per_fold": [
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "positive": 3,
+      "sources": 37
+    },
+    "laughing": {
+      "n": 40,
+      "per_fold": [
+        3,
+        5,
+        1,
+        3,
+        6
+      ],
+      "positive": 18,
+      "sources": 36
+    },
+    "mouse_click": {
+      "n": 40,
+      "per_fold": [
+        1,
+        5,
+        2,
+        2,
+        2
+      ],
+      "positive": 12,
+      "sources": 38
+    },
+    "pig": {
+      "n": 40,
+      "per_fold": [
+        5,
+        6,
+        1,
+        2,
+        2
+      ],
+      "positive": 16,
+      "sources": 21
+    },
+    "pouring_water": {
+      "n": 40,
+      "per_fold": [
+        1,
+        5,
+        2,
+        2,
+        2
+      ],
+      "positive": 12,
+      "sources": 31
+    },
+    "rain": {
+      "n": 40,
+      "per_fold": [
+        3,
+        3,
+        4,
+        1,
+        1
+      ],
+      "positive": 12,
+      "sources": 40
+    },
+    "rooster": {
+      "n": 40,
+      "per_fold": [
+        1,
+        2,
+        0,
+        2,
+        5
+      ],
+      "positive": 10,
+      "sources": 33
+    },
+    "sea_waves": {
+      "n": 40,
+      "per_fold": [
+        6,
+        7,
+        8,
+        8,
+        6
+      ],
+      "positive": 35,
+      "sources": 26
+    },
+    "sheep": {
+      "n": 40,
+      "per_fold": [
+        6,
+        5,
+        3,
+        4,
+        5
+      ],
+      "positive": 23,
+      "sources": 20
+    },
+    "siren": {
+      "n": 40,
+      "per_fold": [
+        2,
+        2,
+        4,
+        3,
+        6
+      ],
+      "positive": 17,
+      "sources": 28
+    },
+    "sneezing": {
+      "n": 40,
+      "per_fold": [
+        5,
+        3,
+        3,
+        1,
+        2
+      ],
+      "positive": 14,
+      "sources": 40
+    },
+    "snoring": {
+      "n": 40,
+      "per_fold": [
+        5,
+        4,
+        2,
+        6,
+        7
+      ],
+      "positive": 24,
+      "sources": 33
+    },
+    "thunderstorm": {
+      "n": 40,
+      "per_fold": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "positive": 40,
+      "sources": 23
+    },
+    "toilet_flush": {
+      "n": 40,
+      "per_fold": [
+        5,
+        5,
+        6,
+        4,
+        8
+      ],
+      "positive": 28,
+      "sources": 40
+    },
+    "train": {
+      "n": 40,
+      "per_fold": [
+        7,
+        7,
+        8,
+        8,
+        6
+      ],
+      "positive": 36,
+      "sources": 28
+    },
+    "vacuum_cleaner": {
+      "n": 40,
+      "per_fold": [
+        3,
+        8,
+        6,
+        8,
+        6
+      ],
+      "positive": 31,
+      "sources": 30
+    },
+    "washing_machine": {
+      "n": 40,
+      "per_fold": [
+        7,
+        7,
+        7,
+        6,
+        6
+      ],
+      "positive": 33,
+      "sources": 26
+    },
+    "water_drops": {
+      "n": 40,
+      "per_fold": [
+        5,
+        7,
+        2,
+        2,
+        2
+      ],
+      "positive": 18,
+      "sources": 32
+    },
+    "wind": {
+      "n": 40,
+      "per_fold": [
+        6,
+        8,
+        8,
+        8,
+        6
+      ],
+      "positive": 36,
+      "sources": 25
+    }
+  },
+  "clips": 2000,
+  "cross_fold_sources": 4,
+  "fixed": {
+    "auc": 0.7953255208333333,
+    "balanced_accuracy": 0.7065104166666667,
+    "f1": 0.07276507276507277,
+    "fn": 5,
+    "fp": 887,
+    "n": 1960,
+    "precision": 0.03796095444685466,
+    "recall": 0.875,
+    "tn": 1033,
+    "tp": 35
+  },
+  "metadata_sha256": "ca660da60191a97de289983a05821c9382d852a38a2ba8428980816b68cf6246",
+  "model_sha256": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+  "revision": "33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6",
+  "schema": "dopgeo.esc/1",
+  "seal_sha256": "6be697e41bbec57f57bf419fc8a8d693d72d5f4fe59c438304bf28a7b9d89e36",
+  "source": "Karol J. Piczak, ESC-50 (2015), Freesound, CC BY-NC 3.0",
+  "sources": 1524,
+  "threshold": 0.5
+}

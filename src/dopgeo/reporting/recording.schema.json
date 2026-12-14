@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "dopgeo.recording/1",
+  "description": "Public per-recording audit. A positive internal check is never a verified location.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema", "profile", "status", "candidate", "reasons", "files", "windows", "passages",
+    "selected", "minimum_curve", "clock", "missing_dates", "search"
+  ],
+  "properties": {
+    "schema": {"const": "dopgeo.recording/1"},
+    "profile": {"type": "string", "minLength": 1},
+    "status": {"const": "inconclusive"},
+    "candidate": {"type": "null"},
+    "reasons": {"$ref": "#/$defs/reasons"},
+    "files": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/file"}},
+    "windows": {"type": "array", "items": {"$ref": "#/$defs/window"}},
+    "passages": {
+      "type": "array", "maxItems": 6,
+      "items": {"$ref": "#/$defs/window", "required": ["selected", "chart"]}
+    },
+    "selected": {"type": "integer", "minimum": 0, "maximum": 6},
+    "minimum_curve": {"type": ["number", "null"]},
+    "clock": {
+      "type": "object", "additionalProperties": false,
+      "required": ["low", "high", "step", "fine", "peaks"],
+      "properties": {
+        "low": {"type": "number"}, "high": {"type": "number"},
+        "step": {"type": "number", "exclusiveMinimum": 0},
+        "fine": {"type": "number", "exclusiveMinimum": 0},
+        "peaks": {"type": "integer", "minimum": 1}
+      }
+    },
+    "missing_dates": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"}
+    },
+    "search": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/search"}]},
+    "area_radius_m": {"type": "number", "exclusiveMinimum": 0, "maximum": 25000},
+    "recover_short": {"type": "boolean"}
+  },
+  "$defs": {
+    "reasons": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "file": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file", "duration_s", "clock", "video", "channels", "sample_rate", "codec"],
+      "properties": {
+        "file": {"type": "integer", "minimum": 1},
+        "duration_s": {"type": "number", "exclusiveMinimum": 0},
+        "clock": {"enum": ["unknown", "supplied", "metadata"]},
+        "video": {"type": "boolean"},
+        "channels": {"type": "integer", "minimum": 0},
+        "sample_rate": {"type": "integer", "minimum": 0},
+        "codec": {"type": "string"}
+      }
+    },
+    "window": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file", "start_s", "duration_s", "quality", "detector", "tracks"],
+      "properties": {
+        "file": {"type": "integer", "minimum": 1},
+        "start_s": {"type": "number", "minimum": 0},
+        "duration_s": {"type": "number", "exclusiveMinimum": 0},
+        "quality": {"type": "number"},
+        "detector": {"type": ["number", "null"]},
+        "tracks": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/tone"}},
+        "local": {
+          "type": "object", "additionalProperties": false,
+          "required": ["start_s", "duration_s", "whole_quality"],
+          "properties": {
+            "start_s": {"type": "number", "minimum": 0},
+            "duration_s": {"type": "number", "exclusiveMinimum": 0},
+            "whole_quality": {"type": "number"}
+          }
+        },
+        "selected": {"type": "boolean"},
+        "chart": {"type": ["object", "null"]}
+      }
+    },
+    "tone": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "first_hz", "last_hz", "fall", "supported_frames", "frames", "strength",
+        "continuity", "harmonic_fraction", "quality", "curve_quality", "fit"
+      ],
+      "properties": {
+        "first_hz": {"type": "number"}, "last_hz": {"type": "number"},
+        "fall": {"type": "number"},
+        "supported_frames": {"type": "integer", "minimum": 0},
+        "frames": {"type": "integer", "minimum": 1},
+        "strength": {"type": "number"},
+        "continuity": {"type": "number", "minimum": 0, "maximum": 1},
+        "harmonic_fraction": {"type": "number", "minimum": 0, "maximum": 1},
+        "quality": {"type": "number"}, "curve_quality": {"type": "number"},
+        "fit": {
+          "type": ["object", "null"], "additionalProperties": false,
+          "required": ["pitch_hz", "speed_m_s", "slant_m", "arrival_cpa_s", "relative_rms"],
+          "properties": {
+            "pitch_hz": {"type": "number"}, "speed_m_s": {"type": "number"},
+            "slant_m": {"type": "number"}, "arrival_cpa_s": {"type": "number"},
+            "relative_rms": {"type": "number"}
+          }
+        }
+      }
+    },
+    "search": {
+      "type": "object", "additionalProperties": false,
+      "required": [
+        "accepted", "supported", "checks", "reasons", "clock_trials", "plausible_lags_s", "lag_s",
+        "min_events", "endpoint_hz", "endpoint_gate", "backend", "charts", "stats"
+      ],
+      "properties": {
+        "pair": {"type": "integer"},
+        "accepted": {"type": "boolean"},
+        "supported": {"type": "integer", "minimum": 0},
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["supported", "hz", "endpoint"],
+            "properties": {
+              "hz": {"type": "number"}, "supported": {"type": "boolean"},
+              "train_db": {"type": "number"}, "holdout_excess_db": {"type": "number"},
+              "contrast": {"type": "number"}, "train": {"type": "number"},
+              "holdout": {"type": "number"}, "endpoint": {"type": ["object", "null"]}
+            }
+          }
+        },
+        "reasons": {"$ref": "#/$defs/reasons"},
+        "clock_trials": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["lag_s", "score", "phase"],
+            "properties": {
+              "lag_s": {"type": "number"}, "score": {"type": ["number", "null"]},
+              "phase": {"enum": ["coarse", "fine"]}, "cells": {"type": "integer", "minimum": 0}
+            }
+          }
+        },
+        "plausible_lags_s": {"type": "array", "items": {"type": "number"}},
+        "lag_s": {"type": ["number", "null"]},
+        "time_gap": {"type": ["number", "null"]},
+        "far_gap": {"type": ["number", "null"]},
+        "other_lag_far_gap": {"type": ["number", "null"]},
+        "min_events": {"type": "integer", "minimum": 2},
+        "endpoint_hz": {"type": "number"},
+        "endpoint_gate": {"type": ["boolean", "null"]},
+        "backend": {"enum": ["cpu", "gpu"]},
+        "rivals": {"type": "array", "items": {"type": "object"}},
+        "charts": {"type": "array", "items": {"type": ["object", "null"]}},
+        "stats": {"type": "object"}
+      }
+    }
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "schema": "dopgeo.public_runtime/1",
+  "date": "2026-12-14",
+  "source": "Pathak V2 · 40 WAV · https://zenodo.org/records/24075029",
+  "protocol": "US50 raw full-length consecutive pairs, including one mixed pair. Original clocks and shifted controls. v1. Performance only.",
+  "boundaries": "Controller starts before workers, ends after verified merge. Cold includes preparation from existing daily indices and blind waveforms, relay and shell launch. Excludes source download, daily indexing, machine creation and grading.",
+  "input_sha256": "1a99cadb825e85b6b66a742ca777e05044b4c0c9906c27f799ea2fe2d57d0043",
+  "signatures_sha256": "80cde32b5977e05dd4c9f61285ba58cc46ee4141f7c108b03b493f645872735c",
+  "hardware": {
+    "gpu": "A100-SXM4 40 GiB, L4 23034 MiB, Python 3.13.18, CuPy 14.0.1",
+    "cpu": "Colab CPU high-memory · 8 vCPU · Python 3.12.3. Separate audio and index hosts.",
+    "preparation": "CPU, 8 vCPU, 51 GiB"
+  },
+  "audio_only": {
+    "files": 40,
+    "identical_reports": 10,
+    "median": {
+      "baseline": 4.377205862500091,
+      "candidate": 3.8507015669999873
+    },
+    "native": "on",
+    "python": "3.12.3",
+    "rows": [
+      {
+        "baseline": 3.2748365009999816,
+        "candidate": 2.8224758610000436,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 4.627731855000093,
+        "candidate": 4.076169137999955,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 3.9254866379999385,
+        "candidate": 3.4749108160000333,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 4.126679870000089,
+        "candidate": 3.62523399600002,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 3.976139558,
+        "candidate": 3.424611615999993,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 8.189515465999989,
+        "candidate": 7.587465336000037,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 6.031012604000011,
+        "candidate": 5.43046059400001,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 3.6251151860000164,
+        "candidate": 3.223562756999968,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 5.430179574000022,
+        "candidate": 4.828370834999987,
+        "files": 4,
+        "windows": 4
+      },
+      {
+        "baseline": 5.480031598999972,
+        "candidate": 4.778541490000066,
+        "files": 4,
+        "windows": 4
+      }
+    ],
+    "schema": "dopgeo.runtime/1",
+    "source": "Pathak v2 WAV, chronological, no clock or trajectories",
+    "total": {
+      "baseline": 48.68672885100011,
+      "candidate": 43.27180243900011
+    },
+    "unit": "seconds",
+    "workers": 4,
+    "reference_revision": "b3270fe4338d519d6c190f5b735133260fcb39ba",
+    "description": "Baseline without Rust, candidate with native CPU kernels and deferred imports. Same Python interpreter, alternate order by group. Each group produces one file compared byte-for-byte."
+  },
+  "runs": {
+    "coldpair": {
+      "verification": "sealed_digests",
+      "code": "0b132f4168cf3ce72e85e31bbe50210f68910578c7799223e62ac53b5a941cb0",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 72.0767,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 30,
+          "offline": false,
+          "lanes": 5
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 10,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "coldsolo": {
+      "verification": "sealed_digests",
+      "code": "0b132f4168cf3ce72e85e31bbe50210f68910578c7799223e62ac53b5a941cb0",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 92.2673,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 5
+        }
+      ]
+    },
+    "fast": {
+      "verification": "sealed_digests",
+      "code": "6beb859d1d7966c6dab4af651002261dcf054f49ede950ff3c79f0043cf583e3",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 90.5219,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 5
+        }
+      ]
+    },
+    "freshpair": {
+      "verification": "sealed_digests",
+      "code": "0b132f4168cf3ce72e85e31bbe50210f68910578c7799223e62ac53b5a941cb0",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 71.6034,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 30,
+          "offline": false,
+          "lanes": 5
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 10,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "freshsolo": {
+      "verification": "sealed_digests",
+      "code": "0b132f4168cf3ce72e85e31bbe50210f68910578c7799223e62ac53b5a941cb0",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 92.9629,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 5
+        }
+      ]
+    },
+    "fused": {
+      "verification": "sealed_digests",
+      "code": "d60525103b1b976d0931cab4717d225ee296ba87bb4fc122b1c5fe38ab0c228c",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 108.2355,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "orig": {
+      "verification": "sealed_digests",
+      "code": "ac966d25545dfa3bc66560ae591798481ce31cefb49e9fe95d12614771202b92",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 130.5931,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "recovery": {
+      "verification": "sealed_digests",
+      "code": "86a756a0b6a378833c7c1f971dc24e30ea0f820a1861c96442374f0ac8b46b98",
+      "n": 12,
+      "all_equal": true,
+      "requeued": 3,
+      "cached": 0,
+      "controller_s": 61.0462,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 3,
+          "offline": true,
+          "lanes": 3
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 9,
+          "offline": false,
+          "lanes": 2
+        }
+      ]
+    },
+    "reuse": {
+      "verification": "sealed_digests",
+      "code": "4fb2c215abd239809b7b3dcc1ea1c791830de8374937c339797eb6d52157c744",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 73.8681,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 30,
+          "offline": false,
+          "lanes": 5
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 10,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "steady": {
+      "verification": "sealed_digests",
+      "code": "ac966d25545dfa3bc66560ae591798481ce31cefb49e9fe95d12614771202b92",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 109.2407,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "team1": {
+      "verification": "sealed_digests",
+      "code": "d60525103b1b976d0931cab4717d225ee296ba87bb4fc122b1c5fe38ab0c228c",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 87.5631,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 26,
+          "offline": false,
+          "lanes": 3
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 14,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "team2": {
+      "verification": "sealed_digests",
+      "code": "86a756a0b6a378833c7c1f971dc24e30ea0f820a1861c96442374f0ac8b46b98",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 72.0858,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 30,
+          "offline": false,
+          "lanes": 5
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 10,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "warmfull": {
+      "verification": "sealed_digests",
+      "code": "d60525103b1b976d0931cab4717d225ee296ba87bb4fc122b1c5fe38ab0c228c",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 225.4846,
+      "devices": [
+        {
+          "name": "NVIDIA L4",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    }
+  },
+  "cold": [
+    {
+      "id": "coldsolo",
+      "prep_s": 65.657,
+      "transfer_s": 117.348,
+      "execution_s": 124.55,
+      "between_steps_s": 7.98,
+      "elapsed_s": 315.535,
+      "bytes": 438845440,
+      "sha256": "a974daf4be9345701354c4d9ec1a79194ea93a2c02b2e18fdc7161a579dc49b3",
+      "parts": 14,
+      "controller_s": 92.2673
+    },
+    {
+      "id": "coldpair",
+      "prep_s": 81.912,
+      "transfer_s": 149.166,
+      "execution_s": 83.136,
+      "between_steps_s": 0.003,
+      "elapsed_s": 314.217,
+      "bytes": 438845440,
+      "sha256": "a974daf4be9345701354c4d9ec1a79194ea93a2c02b2e18fdc7161a579dc49b3",
+      "parts": 14,
+      "controller_s": 72.0767
+    }
+  ],
+  "reuse": {
+    "wall_s": 81,
+    "controller_s": 73.8681,
+    "preverified_on_nodes": true,
+    "bounds": "CLI time rounded to seconds. Includes SSH connection, input hashing, process initialization, scoring and merge. Separate from local window-index cache test."
+  },
+  "compact_cache": {
+    "days": 6,
+    "workers": 5,
+    "first_s": 33.082,
+    "repeat_s": 1.576,
+    "source_bytes": 5196298647,
+    "output_tar_sha256": "a974daf4be9345701354c4d9ec1a79194ea93a2c02b2e18fdc7161a579dc49b3"
+  },
+  "speed_mbps": {
+    "a100": {
+      "down": 1863.1,
+      "up": 466.5
+    },
+    "l4": {
+      "down": 2244.9,
+      "up": 415
+    },
+    "preparation": {
+      "down": 1474.2,
+      "up": 299.7
+    },
+    "audio": {
+      "down": 2077.3,
+      "up": 453.2
+    }
+  },
+  "pitch_medians_ms": {
+    "a100": [
+      {
+        "points": 32768,
+        "frames": 81,
+        "pitches": 1171,
+        "median_ms": {
+          "matrix": 9.173983573913574,
+          "warp": 9.165696144104004
+        }
+      },
+      {
+        "points": 32768,
+        "frames": 240,
+        "pitches": 1171,
+        "median_ms": {
+          "matrix": 21.1441593170166,
+          "warp": 21.439424514770508
+        }
+      },
+      {
+        "points": 32768,
+        "frames": 480,
+        "pitches": 1171,
+        "median_ms": {
+          "matrix": 41.858943939208984,
+          "warp": 42.73807907104492
+        }
+      }
+    ],
+    "l4": [
+      {
+        "points": 32768,
+        "frames": 81,
+        "pitches": 1171,
+        "median_ms": {
+          "matrix": 13.786591529846191,
+          "warp": 13.606847763061523
+        }
+      },
+      {
+        "points": 32768,
+        "frames": 240,
+        "pitches": 1171,
+        "median_ms": {
+          "matrix": 40.34400177001953,
+          "warp": 40.53523254394531
+        }
+      },
+      {
+        "points": 32768,
+        "frames": 480,
+        "pitches": 1171,
+        "median_ms": {
+          "matrix": 80.95318603515625,
+          "warp": 82.00899505615234
+        }
+      }
+    ]
+  },
+  "limitations": "Single trials on shared Colab hosts. Transfer speed probe is a three-run median to Cloudflare and not CLI throughput. The pitch microbenchmark predates architecture-specific tuning. No accuracy estimate.",
+  "scheduling": {
+    "orig": "A100 original CUDA loop, first run, input order",
+    "steady": "A100 repeated reference, input order",
+    "fused": "A100 warp reduction, 3 processes, input order",
+    "team1": "A100 + L4, 3 + 3 processes, input order",
+    "warmfull": "L4, 3 processes, part of the input already in the OS cache",
+    "fast": "A100, architecture-tuned, 5 processes, longest input first",
+    "team2": "A100 + L4, tuned, 5 + 3 processes, longest input first",
+    "freshsolo": "A100, staged tar, extracted into an empty directory, native module enabled",
+    "freshpair": "A100 + L4, staged tar, extracted into empty directories, native module enabled",
+    "coldsolo": "A100, CPU preparation and transfer included in cold timings",
+    "coldpair": "A100 + L4, CPU preparation and transfer included in cold timings",
+    "recovery": "First six pairs only. Controller disconnected the A100 worker after the third merged result.",
+    "reuse": "Reused staged input with digest check, new output directory, all jobs recomputed."
+  },
+  "reference_test": {
+    "gpu_sm80": 35,
+    "gpu_sm89": 35,
+    "extension_contract": 16,
+    "driver": "580.82.07"
+  }
+}

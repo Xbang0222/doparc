@@ -1,0 +1,32 @@
+[
+  {
+    "job": "date/01",
+    "groups": 4096,
+    "valid": 3394,
+    "points": 396485,
+    "reference_s": 10.743731686999581,
+    "batch_s": 5.554799339000056,
+    "speedup": 1.9341349761400397,
+    "exact": true
+  },
+  {
+    "job": "shift/04",
+    "groups": 4096,
+    "valid": 2930,
+    "points": 339675,
+    "reference_s": 10.096088474999988,
+    "batch_s": 4.956103617999588,
+    "speedup": 2.0371019763051343,
+    "exact": true
+  },
+  {
+    "job": "date/05",
+    "groups": 4096,
+    "valid": 2946,
+    "points": 342553,
+    "reference_s": 12.08942419799996,
+    "batch_s": 5.7299116980000235,
+    "speedup": 2.109879669213693,
+    "exact": true
+  }
+]

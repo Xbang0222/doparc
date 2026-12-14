@@ -1,0 +1,65 @@
+# 复现博主视频主线：双事件、只知道"9 月 8 日、美国本土"
+# 运行：dopgeo search-pair configs/ref_pair.toml
+
+[audio]
+path = "data/audio/ref_8k.wav"    # 博主的 1 小时原始录音（见 docs/04-数据源.md 下载方法）
+sr = 8000
+win_s = 1.0                       # FFT 窗口 1 秒 → 频率分辨率约 1 Hz
+hop_s = 0.125
+
+[adsb]
+parquet = "data/adsb/2026-09-08_conus.parquet"
+utc_start = "2026-09-08T00:00:00Z"
+utc_end = "2026-09-09T00:00:00Z"
+# bbox = [24, 50, -125.5, -66]    # 不写就是整个美国本土；知道大致州/城市时可以缩小，速度快很多
+
+[dem]
+cache = "data/dem_cache"
+zoom = 10
+
+[search]
+c = 344.0                 # 声速：9 月初美东下午约 22℃ → 331.3 + 0.606×22 ≈ 344
+grid_m = 200              # 候选点网格（视频同款）
+offset_tol_s = 8          # 两事件时间差允许 ±8 秒（CPA 时刻本身有测量误差）
+join_step_s = 4
+exclude_engines = "J"     # 只剔除已知喷气机
+obs_height_m = 3          # 麦克风离地高度（监控摄像头装在杆子上）
+silence = true
+silence_radius_m = 2000   # 两事件之间，2 公里内有飞机飞过就排除
+silence_margin_s = 120
+silence_max_agl_m = 3000
+fine_top_n = 40
+# workers = 3             # 并行进程数。默认 min(3, CPU核数/3)；8 GB 内存的电脑建议写 1
+
+# 第一条曲线（录音第 35:56 左右，带 2 倍谐波）
+# 来自：dopgeo trace … --t0 2089 --t1 2180 … 然后 dopgeo fit
+# 拟合结果：v≈141 m/s [139,143]，d≈6.5 km [6.2,6.8]，f0≈112.5 Hz，CPA@2156.1s
+[[event]]
+name = "event1"
+t_cpa = 2156.1
+f0 = 112.5
+v_range = [115, 165]      # 宁宽勿窄：直线模型对转弯/变速的飞机有偏差
+d_range = [3500, 10000]
+window = [2085, 2185]     # 打分用的录音时间窗口（秒）
+band = [85, 185]          # 打分用的基频频段（Hz）
+harmonics = [1, 2]        # 基频 + 2 倍谐波一起打分
+trace = "runs/ref_pair/event1.csv"   # 描线结果（dopgeo trace 输出）。有它就用"描线误差"做最终排名
+
+# 第二条曲线（录音第 51:15 左右）
+# 拟合结果：v≈108 m/s [101,134]，d≈3.3 km [2.7,5.4]，f0≈130.5 Hz，CPA@3075.5s
+[[event]]
+name = "event2"
+t_cpa = 3075.5
+f0 = 130.5
+v_range = [85, 140]
+d_range = [1500, 7000]
+window = [3040, 3110]
+band = [100, 180]
+harmonics = [1]
+trace = "runs/ref_pair/event2.csv"
+
+[output]
+dir = "runs/ref_pair"
+refine_top = 5            # 对前 5 对航班做 50 米网格细化
+refine_half_m = 600
+refine_step_m = 50

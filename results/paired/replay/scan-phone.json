@@ -1,0 +1,70 @@
+{
+  "dataset": "phone",
+  "identical": 10,
+  "parallel": 38.28658652800095,
+  "rows": [
+    {
+      "parallel": 4.009462195999731,
+      "selected": 2,
+      "serial": 9.626380304000122,
+      "windows": 12
+    },
+    {
+      "parallel": 3.1424811830002,
+      "selected": 2,
+      "serial": 5.933668708999903,
+      "windows": 7
+    },
+    {
+      "parallel": 4.785314593000294,
+      "selected": 1,
+      "serial": 12.617633187000138,
+      "windows": 14
+    },
+    {
+      "parallel": 5.059180435000599,
+      "selected": 2,
+      "serial": 9.54059665099976,
+      "windows": 10
+    },
+    {
+      "parallel": 3.4196310739998808,
+      "selected": 2,
+      "serial": 7.053300300000046,
+      "windows": 8
+    },
+    {
+      "parallel": 2.428604362000442,
+      "selected": 1,
+      "serial": 3.1538111359996037,
+      "windows": 4
+    },
+    {
+      "parallel": 3.629162709999946,
+      "selected": 2,
+      "serial": 7.162024135000138,
+      "windows": 9
+    },
+    {
+      "parallel": 4.138383933999648,
+      "selected": 1,
+      "serial": 7.2013658699997904,
+      "windows": 7
+    },
+    {
+      "parallel": 4.930581165999683,
+      "selected": 1,
+      "serial": 12.027683862999766,
+      "windows": 13
+    },
+    {
+      "parallel": 2.7437848750005287,
+      "selected": 2,
+      "serial": 3.9440811919994303,
+      "windows": 6
+    }
+  ],
+  "schema": "dopgeo.scan-timing/1",
+  "serial": 78.2605453469987,
+  "workers": 4
+}

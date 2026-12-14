@@ -1,0 +1,1260 @@
+{
+  "control": {
+    "rows": [
+      {
+        "accepted": false,
+        "best_20_m": 1168686.849214943,
+        "error_m": 1168691.0255440252,
+        "group": 1,
+        "matched": null,
+        "pairs": [
+          37,
+          73
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 880178.2873022064,
+        "error_m": 1227394.8852744976,
+        "group": 2,
+        "matched": null,
+        "pairs": [
+          38,
+          74
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1273991.7725174616,
+        "error_m": 1274680.6566148512,
+        "group": 3,
+        "matched": null,
+        "pairs": [
+          39,
+          75
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1167407.6200026234,
+        "error_m": 1263935.01984563,
+        "group": 4,
+        "matched": null,
+        "pairs": [
+          40,
+          76
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2937246.0102977394,
+        "error_m": 2937246.0102977394,
+        "group": 5,
+        "matched": null,
+        "pairs": [
+          41,
+          77
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1237894.8870507118,
+        "error_m": 2737506.9891716577,
+        "group": 6,
+        "matched": null,
+        "pairs": [
+          42,
+          78
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 947759.7707649331,
+        "error_m": 1153032.728680986,
+        "group": 7,
+        "matched": null,
+        "pairs": [
+          43,
+          79
+        ],
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1168828.504310097,
+        "error_m": 1168828.504310097,
+        "group": 8,
+        "matched": null,
+        "pairs": [
+          44,
+          80
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2911947.465785135,
+        "error_m": 2911947.465785135,
+        "group": 9,
+        "matched": null,
+        "pairs": [
+          45,
+          81
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 916308.9325137344,
+        "error_m": 1194995.2899091523,
+        "group": 10,
+        "matched": null,
+        "pairs": [
+          46,
+          82
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1410686.543514828,
+        "error_m": 1410686.543514828,
+        "group": 11,
+        "matched": null,
+        "pairs": [
+          47,
+          83
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1155280.8522485434,
+        "error_m": 1155280.8522485434,
+        "group": 12,
+        "matched": null,
+        "pairs": [
+          48,
+          84
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1179337.825243412,
+        "error_m": 1179337.825243412,
+        "group": 13,
+        "matched": null,
+        "pairs": [
+          49,
+          85
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 35347.03482257767,
+        "error_m": 37290.03310403725,
+        "group": 14,
+        "matched": null,
+        "pairs": [
+          50,
+          86
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 28535.60107315467,
+        "error_m": 28535.60107315467,
+        "group": 15,
+        "matched": null,
+        "pairs": [
+          51,
+          87
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 49244.13046513371,
+        "error_m": 49244.13046513371,
+        "group": 16,
+        "matched": null,
+        "pairs": [
+          52,
+          88
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 941067.6757269605,
+        "error_m": 941067.6757269605,
+        "group": 17,
+        "matched": null,
+        "pairs": [
+          53,
+          89
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2763933.209822302,
+        "error_m": 2763933.209822302,
+        "group": 18,
+        "matched": null,
+        "pairs": [
+          54,
+          90
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2309445.614717,
+        "error_m": 2797676.4843323627,
+        "group": 19,
+        "matched": null,
+        "pairs": [
+          55,
+          91
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 46017.81714151562,
+        "error_m": 1222288.7479914676,
+        "group": 20,
+        "matched": null,
+        "pairs": [
+          56,
+          92
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1003414.9038675008,
+        "error_m": 1004833.9057888524,
+        "group": 21,
+        "matched": null,
+        "pairs": [
+          57,
+          93
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 953850.2732669151,
+        "error_m": 1587037.711740402,
+        "group": 22,
+        "matched": null,
+        "pairs": [
+          58,
+          94
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1410640.5476295378,
+        "error_m": 1413904.5755963367,
+        "group": 23,
+        "matched": null,
+        "pairs": [
+          59,
+          95
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1140639.2861238357,
+        "error_m": 1141667.1184999663,
+        "group": 24,
+        "matched": null,
+        "pairs": [
+          60,
+          96
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1121603.2521431118,
+        "error_m": 2764328.126442935,
+        "group": 25,
+        "matched": null,
+        "pairs": [
+          61,
+          97
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1238571.7170141707,
+        "error_m": 1238571.7246926206,
+        "group": 26,
+        "matched": null,
+        "pairs": [
+          62,
+          98
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1410119.7478651318,
+        "error_m": 2773315.49146565,
+        "group": 27,
+        "matched": null,
+        "pairs": [
+          63,
+          99
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2396783.655999317,
+        "error_m": 2396783.655999317,
+        "group": 28,
+        "matched": null,
+        "pairs": [
+          64,
+          100
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1410213.1766565233,
+        "error_m": 2797666.991626661,
+        "group": 29,
+        "matched": null,
+        "pairs": [
+          65,
+          101
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2717924.181175823,
+        "error_m": 2796755.293261745,
+        "group": 30,
+        "matched": null,
+        "pairs": [
+          66,
+          102
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 947371.3947413288,
+        "error_m": 948959.3257414955,
+        "group": 31,
+        "matched": null,
+        "pairs": [
+          67,
+          103
+        ],
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1439543.9375877092,
+        "error_m": 2805985.6978490255,
+        "group": 32,
+        "matched": null,
+        "pairs": [
+          68,
+          104
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1237287.0769508756,
+        "error_m": 1434882.4503294844,
+        "group": 33,
+        "matched": null,
+        "pairs": [
+          69,
+          105
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 41949.68095017016,
+        "error_m": 41949.68095017016,
+        "group": 34,
+        "matched": null,
+        "pairs": [
+          70,
+          106
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 962429.53057127,
+        "error_m": 962494.8789176525,
+        "group": 35,
+        "matched": null,
+        "pairs": [
+          71,
+          107
+        ],
+        "reasons": [
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 47217.40205040934,
+        "error_m": 1172030.580851403,
+        "group": 36,
+        "matched": null,
+        "pairs": [
+          72,
+          108
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      }
+    ],
+    "summary": {
+      "accepted": 0,
+      "joint_1km": null,
+      "planned": 36,
+      "same": 36,
+      "valid": 36,
+      "within_1km": 0,
+      "within_250m": 0,
+      "wrong_pass": 0
+    }
+  },
+  "labels": false,
+  "layout": "site_day",
+  "seal_sha256": "78d034d9d7abcd9d0a938a7c2d2ef4397ae23fe27d696e44612e9f5b6acf8119",
+  "utc": {
+    "rows": [
+      {
+        "accepted": false,
+        "best_20_m": 269.42997932090066,
+        "error_m": 274.52121520002675,
+        "group": 1,
+        "matched": null,
+        "pairs": [
+          37,
+          73
+        ],
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 18320.671523402598,
+        "error_m": 19210.58679251545,
+        "group": 2,
+        "matched": null,
+        "pairs": [
+          38,
+          74
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1417836.6711670458,
+        "error_m": 1456866.2116062709,
+        "group": 3,
+        "matched": null,
+        "pairs": [
+          39,
+          75
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1171550.6800384517,
+        "error_m": 1184424.6810838177,
+        "group": 4,
+        "matched": null,
+        "pairs": [
+          40,
+          76
+        ],
+        "reasons": [
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1175090.3530020248,
+        "error_m": 1175090.3530020248,
+        "group": 5,
+        "matched": null,
+        "pairs": [
+          41,
+          77
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1137427.774176822,
+        "error_m": 1137687.8248165066,
+        "group": 6,
+        "matched": null,
+        "pairs": [
+          42,
+          78
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 43433.98588628264,
+        "error_m": 2941060.702141942,
+        "group": 7,
+        "matched": null,
+        "pairs": [
+          43,
+          79
+        ],
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2814872.4011118575,
+        "error_m": 2815240.738383291,
+        "group": 8,
+        "matched": null,
+        "pairs": [
+          44,
+          80
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2768427.3772516544,
+        "error_m": 2785463.835189024,
+        "group": 9,
+        "matched": null,
+        "pairs": [
+          45,
+          81
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1168583.0750301608,
+        "error_m": 1168583.0750301608,
+        "group": 10,
+        "matched": null,
+        "pairs": [
+          46,
+          82
+        ],
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1102033.6122724698,
+        "error_m": 1191778.4416885537,
+        "group": 11,
+        "matched": null,
+        "pairs": [
+          47,
+          83
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1133557.534508132,
+        "error_m": 2766658.736514535,
+        "group": 12,
+        "matched": null,
+        "pairs": [
+          48,
+          84
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1231486.1645965893,
+        "error_m": 1231486.1645965893,
+        "group": 13,
+        "matched": null,
+        "pairs": [
+          49,
+          85
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 43725.53529170898,
+        "error_m": 957285.5570471066,
+        "group": 14,
+        "matched": null,
+        "pairs": [
+          50,
+          86
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 960249.4140003271,
+        "error_m": 1178544.8025442779,
+        "group": 15,
+        "matched": null,
+        "pairs": [
+          51,
+          87
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 47415.148459585216,
+        "error_m": 1160511.8002328204,
+        "group": 16,
+        "matched": null,
+        "pairs": [
+          52,
+          88
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1190539.8995017912,
+        "error_m": 1197616.8980631956,
+        "group": 17,
+        "matched": null,
+        "pairs": [
+          53,
+          89
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2751698.626878177,
+        "error_m": 2751698.626878177,
+        "group": 18,
+        "matched": null,
+        "pairs": [
+          54,
+          90
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 727316.6139726924,
+        "error_m": 727316.6139726924,
+        "group": 19,
+        "matched": null,
+        "pairs": [
+          55,
+          91
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 945756.6799901084,
+        "error_m": 945756.6799901084,
+        "group": 20,
+        "matched": null,
+        "pairs": [
+          56,
+          92
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 20958.30869970324,
+        "error_m": 26513.433942816093,
+        "group": 21,
+        "matched": null,
+        "pairs": [
+          57,
+          93
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 23339.325054236448,
+        "error_m": 1891694.7050362849,
+        "group": 22,
+        "matched": null,
+        "pairs": [
+          58,
+          94
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 942786.8755843902,
+        "error_m": 942786.8755843902,
+        "group": 23,
+        "matched": null,
+        "pairs": [
+          59,
+          95
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 43884.24536518672,
+        "error_m": 43884.24536518672,
+        "group": 24,
+        "matched": null,
+        "pairs": [
+          60,
+          96
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 2
+      },
+      {
+        "accepted": false,
+        "best_20_m": 59508.234748659896,
+        "error_m": 59508.234748659896,
+        "group": 25,
+        "matched": null,
+        "pairs": [
+          61,
+          97
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1018959.3305938839,
+        "error_m": 1018959.3305938839,
+        "group": 26,
+        "matched": null,
+        "pairs": [
+          62,
+          98
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1203351.7566513873,
+        "error_m": 4583659.650813099,
+        "group": 27,
+        "matched": null,
+        "pairs": [
+          63,
+          99
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 2763275.7899908475,
+        "error_m": 2763275.7899908475,
+        "group": 28,
+        "matched": null,
+        "pairs": [
+          64,
+          100
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 33312.19521858589,
+        "error_m": 2424592.3539519766,
+        "group": 29,
+        "matched": null,
+        "pairs": [
+          65,
+          101
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 46086.98223175509,
+        "error_m": 46086.98223175509,
+        "group": 30,
+        "matched": null,
+        "pairs": [
+          66,
+          102
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous",
+          "grid_boundary"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1267381.806369166,
+        "error_m": 1412350.5071133885,
+        "group": 31,
+        "matched": null,
+        "pairs": [
+          67,
+          103
+        ],
+        "reasons": [
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 3
+      },
+      {
+        "accepted": false,
+        "best_20_m": 21329.147067082515,
+        "error_m": 21739.11065252925,
+        "group": 32,
+        "matched": null,
+        "pairs": [
+          68,
+          104
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 23005.37895486066,
+        "error_m": 23005.37895486066,
+        "group": 33,
+        "matched": null,
+        "pairs": [
+          69,
+          105
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1393240.4070983361,
+        "error_m": 2774370.319045597,
+        "group": 34,
+        "matched": null,
+        "pairs": [
+          70,
+          106
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 0
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1398474.404724111,
+        "error_m": 2379074.3120441483,
+        "group": 35,
+        "matched": null,
+        "pairs": [
+          71,
+          107
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      },
+      {
+        "accepted": false,
+        "best_20_m": 1267.1471405497061,
+        "error_m": 1267.1471405497061,
+        "group": 36,
+        "matched": null,
+        "pairs": [
+          72,
+          108
+        ],
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "spatially_ambiguous"
+        ],
+        "same_site": true,
+        "supported": 1
+      }
+    ],
+    "summary": {
+      "accepted": 0,
+      "joint_1km": null,
+      "planned": 36,
+      "same": 36,
+      "valid": 36,
+      "within_1km": 1,
+      "within_250m": 0,
+      "wrong_pass": 0
+    }
+  }
+}

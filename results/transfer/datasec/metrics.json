@@ -1,0 +1,195 @@
+{
+  "duplicates": 2,
+  "min_classifier": 0.5,
+  "min_curve": 2.0,
+  "results": {
+    "fixed": {
+      "eligible": {
+        "center": 36,
+        "n": 135,
+        "original": 58,
+        "recovered": 59
+      },
+      "files": 153,
+      "five": {
+        "hit": 147,
+        "n": 153
+      },
+      "long": {
+        "center": 6,
+        "n": 21,
+        "original": 12,
+        "recovered": 13
+      },
+      "short": 18
+    },
+    "helicopter": {
+      "eligible": {
+        "center": 12,
+        "n": 51,
+        "original": 23,
+        "recovered": 25
+      },
+      "files": 58,
+      "five": {
+        "hit": 53,
+        "n": 58
+      },
+      "long": {
+        "center": 2,
+        "n": 20,
+        "original": 7,
+        "recovered": 9
+      },
+      "short": 7
+    },
+    "jet": {
+      "eligible": {
+        "center": 14,
+        "n": 95,
+        "original": 26,
+        "recovered": 26
+      },
+      "files": 103,
+      "five": {
+        "hit": 99,
+        "n": 103
+      },
+      "long": {
+        "center": 4,
+        "n": 16,
+        "original": 8,
+        "recovered": 8
+      },
+      "short": 8
+    },
+    "other": {
+      "eligible": {
+        "center": 205,
+        "n": 1496,
+        "original": 152,
+        "recovered": 169
+      },
+      "files": 4081,
+      "five": {
+        "hit": 1324,
+        "n": 2150
+      },
+      "long": {
+        "center": 12,
+        "n": 288,
+        "original": 17,
+        "recovered": 34
+      },
+      "short": 2585
+    },
+    "propeller": {
+      "eligible": {
+        "center": 22,
+        "n": 40,
+        "original": 32,
+        "recovered": 33
+      },
+      "files": 50,
+      "five": {
+        "hit": 48,
+        "n": 50
+      },
+      "long": {
+        "center": 2,
+        "n": 5,
+        "original": 4,
+        "recovered": 5
+      },
+      "short": 10
+    },
+    "rest": {
+      "eligible": {
+        "center": 183,
+        "n": 1334,
+        "original": 137,
+        "recovered": 153
+      },
+      "files": 1897,
+      "five": {
+        "hit": 839,
+        "n": 1565
+      },
+      "long": {
+        "center": 11,
+        "n": 264,
+        "original": 16,
+        "recovered": 32
+      },
+      "short": 563
+    },
+    "train": {
+      "eligible": {
+        "center": 1,
+        "n": 54,
+        "original": 1,
+        "recovered": 2
+      },
+      "files": 67,
+      "five": {
+        "hit": 44,
+        "n": 66
+      },
+      "long": {
+        "center": 0,
+        "n": 15,
+        "original": 0,
+        "recovered": 1
+      },
+      "short": 13
+    },
+    "vehicle": {
+      "eligible": {
+        "center": 8,
+        "n": 41,
+        "original": 7,
+        "recovered": 7
+      },
+      "files": 217,
+      "five": {
+        "hit": 81,
+        "n": 131
+      },
+      "long": {
+        "center": 1,
+        "n": 9,
+        "original": 1,
+        "recovered": 1
+      },
+      "short": 176
+    },
+    "voice": {
+      "eligible": {
+        "center": 13,
+        "n": 67,
+        "original": 7,
+        "recovered": 7
+      },
+      "files": 1900,
+      "five": {
+        "hit": 360,
+        "n": 388
+      },
+      "long": {
+        "center": 0,
+        "n": 0,
+        "original": 0,
+        "recovered": 0
+      },
+      "short": 1833
+    }
+  },
+  "schema": "dopgeo.datasec/1",
+  "seal": {
+    "detector": "41998cda23c42bba91158a83c1af2e97b1652518df79256e573f3efc4b9e5cb9",
+    "predictions": "cdb47e09cbc24d61319dbe9195ce8e8fb0ac8776a859bf180d21bb9bd8776aa1",
+    "source": "11e0ae0098ecf3d982ab5f7375c56844"
+  },
+  "source": "10.5281/zenodo.23097290",
+  "total": 4292
+}

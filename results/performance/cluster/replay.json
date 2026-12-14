@@ -1,0 +1,309 @@
+{
+  "input_sha256": "5f94cfa1453ce8537b077ca381c9176e13d1bed3a52842636e11c55e7cd35511",
+  "reference": {
+    "control/01.json": "d6d636ce63906aa4db9e2464066bccc500af26a28c5d7f4c1409cf92adea949f",
+    "control/02.json": "d89eb2d896e31294fcffefdeb44d9b030687542d06019fa576e43b9ef3ddcc6d",
+    "control/03.json": "0dc0e5a9589ca2c75fc9fc9280d2bdc95cc97ef8a9b415d032f80b31356c6510",
+    "control/04.json": "77284dd85b907ee90db0babac50785279532c3583651b83b81633312d673692e",
+    "control/05.json": "3c13c0c3668bec9cfd32a75e78afd088b4decff0dd35c18e97ffe88ccc3d34fe",
+    "control/06.json": "2d98b13a645ed83d2dc72a22880b78615cc5cab3c85866adc8971f1911d61d82",
+    "control/07.json": "dea92c97283bc9fcc1ba6e68897563ea8c0be886932b20361d3d2d0a36923e09",
+    "control/08.json": "1219595b2c0e8193bfc5ac65fc90d7ffa8bd717105c82c0f7cec380c8c592049",
+    "control/09.json": "42c652323506c7cdbb92da23537cd062405746a09b173676980579b338e904b2",
+    "control/10.json": "39ab13263c85304465ecd54fb14c45db7a997bf5bc784a1b73ad3732295b7730",
+    "control/11.json": "5e0ce45412d9762cd7ff4c00ff63de3a574420100a05750e74f50df9a915f929",
+    "control/12.json": "9a99c97e92899c9a0d98a5208e5d51281ff801a9496875d33b3bebcc4d94cfe2",
+    "control/13.json": "465fde1064cf90eacd1efc604f7903c7a50f038991e3d31c55927b01cc8aec6f",
+    "control/14.json": "812d2d322462467cc6bb3a5c02c8e6517e52084884c04e17c97503c8cc0d6a7d",
+    "control/15.json": "1d8affd8d61159a5ba7eab83fb63e7be391fbf03249641232e8f7027cdddce47",
+    "control/16.json": "55a86810e4fe629e6d15871e18b21c66835af7cfdf6a8583bc6b222e44b10a29",
+    "control/17.json": "bc3959ab9da8865f71fd578863a40e4d11dcedcc1d22bf90a78b18d4334eb87a",
+    "control/18.json": "163e7312fa9ba4e768e8a1980257e00138997afb9ab4b6f78c0de93c870db1be",
+    "control/19.json": "160afddc665ac554d742f0a4a7dc5e434fbcadeb90e24aedee0eaee9c0c872d8",
+    "control/20.json": "4c2de2f259186201e5ecfd3ad0253a32ba88d5dcd2cbcb08c2ec5bfe38b5d378",
+    "control/21.json": "0b4c607d7c7e25decc8cbf4e2ea19fd68b460b094e0a2a29069b6b6524df7700",
+    "control/22.json": "581b8ce20a5a92b44089cca2f8f423f8cb584bcaac77a0229d828288feb2279a",
+    "control/23.json": "b32ac2d5b4d709a4702fca1b5ce1adb8f27bf0cc3b1f0634132176b1e5c4cc7f",
+    "control/24.json": "5e50d6f57bdaa89e4466fe9c7aa55c90de4b59aea8bc9f5a45ad1bc96792d698",
+    "control/25.json": "31ca83f543bf6393e752d4b522cbe290ea0e4f8b1191f1fc2f9b24bd1f3e9696",
+    "control/26.json": "f613f439ec6d2b9f0f7a260db6e471afebf66787c843e66b927f987fd7b7b4a0",
+    "control/27.json": "2dce913c247f0563f11b6c59952233efe95de376da0e3a6e716146f9cd8f4b46",
+    "control/28.json": "7dcf360a3d67f1c0957d43c62f57f0db35a17c6d16d7e519d1edd9ec442ece72",
+    "control/29.json": "03ce8a18dd0d5bc9860c65b365b7eb82db5e19a918e7c356f21d332968fcb174",
+    "control/30.json": "a0a7b4774b1c627b88da7d1b84e92f6103ca56ce2f647dd0b3cf255450fc8ec4",
+    "control/31.json": "341ba774f885208f9e5ee58329e9fb0a77ec2f8b72093ce4c3cd0133c9cc4c9a",
+    "control/32.json": "2d67c3d5fa28c1903ed669a689488a2c9adaa7c23563c12c39d5a55b98209c0f",
+    "control/33.json": "3817a15774fac45267db234402c925175130c10ec1fdab78b23353a5ce32de50",
+    "control/34.json": "2671edcfb409e97dd03a6f390654f526fb771ac73e404e9877672d673e188aeb",
+    "control/35.json": "aa1881a8ebbf340e2c07298bbca669c484e658fa7cba9e003ec723676ee5a151",
+    "control/36.json": "349296af4f752bd9cbe450a004c5371e6f9a8775cd1ea882701b643232d7f1d1",
+    "control/37.json": "3ecf8aaf6fcbd6bf449cbf1d37ef503adfa23d45a8f0375ebc96b8ec7564243e",
+    "control/38.json": "3e49da0f35d299f00bb3bc50998d0f08b6a826196e315b2394ce60ac6de1aed0",
+    "control/39.json": "f9c5fa60c73f47e30562c3e28b28f68757df10d6cc1bc88fefbe096fe10864dc",
+    "control/40.json": "077de67b60cf14fa8c80af80b2375216d75f332ed15e9400fc4af3ad30eb179b",
+    "control/41.json": "8d1bc46d30d63449600543c8e47f7d2309daf7e960e41b04fc3f4432aa6c932b",
+    "control/42.json": "a73df3cf9b32efb098d6708a67452b46fae0a45825aa3d782ada8c0f69284d9b",
+    "control/43.json": "b7a0453e7340a94808e3de44dee6c2dd66659b251f62311666d21c8ec5fca3a8",
+    "control/44.json": "cf5bf9360093b4b7ee42fb04b39df8eeed8db3b883248d6a65a905b3a2e9d55a",
+    "control/45.json": "f0b71c8917911ac56ab1e8902273c6917eaf891b7181d9af37b39789a9b62572",
+    "control/46.json": "dfa8291a4f77516a2d930ab9682f6792eb9d5d5b1d32032730f32c54e54e524c",
+    "control/47.json": "292f82fafcc2437991b50b7a523ce41ec5bde557e8d58e0c34de38db9e383d14",
+    "control/48.json": "835b6f9ed0e25cef445ec28e18c57e456d0ba2f2154d1104d13ea14b3390ffb1",
+    "control/49.json": "7fa8433a5ef3ade434bdd0b1ff4c5f9bdd9917f7036c344c0b23a72aead78a06",
+    "control/50.json": "3a69dcc64802b8dfd67823a01d23c2b88d469e8adf1f4bb578cfeb8ac26e53ad",
+    "control/51.json": "8d136994cc617caf707444147f9e2ff78900d8bbd4114a79c723f171b90c0d0f",
+    "control/52.json": "694c864694a898cf4d92e142e9a4afdb98a345b0c161fc4a858fadf940b1b307",
+    "utc/01.json": "0414561d0345e3a84eabb3234c84187931c80ed6f7db918ce11d30598d512077",
+    "utc/02.json": "dbec71defe36e8277b02954e04bd97ff8f8f260898d7daf74930654c676b9d3a",
+    "utc/03.json": "7412eb2204728bd0b10a7de951775c840f5a616f9a90e56f52567fade5424246",
+    "utc/04.json": "8a9b1291457c8a8219815bde942398a418aba2dd4fc28e8ae273f30c06774d95",
+    "utc/05.json": "26b810bee51b795a00bdfbbf5b3f4086c31524108c23d43cb37beeff0e4a3103",
+    "utc/06.json": "6b7321d82476c82fdc7d063107e05b030e6c8ddaac1f9e3c6d2c78c2d8a61d20",
+    "utc/07.json": "9ba09e20b4f875bddec78c6b84e8cec54751d78acc84c6b477569fe479cb24f2",
+    "utc/08.json": "21badad9674187321a1f2441755a0499ece83b4131493dcbd9fb04e872746c19",
+    "utc/09.json": "a48989e131ff44b439a30f17ca54efe5a3158e60b745ff6aec8437b0e66e4433",
+    "utc/10.json": "9ef02a78c00f3b1c8cb155468f63139b6c2bfb0bd9523fb4f1075247fc249258",
+    "utc/11.json": "ceb0a84ad83c6e55105a50ff723a7d39caace7ffa6d7622bfb51a0142b2fa95f",
+    "utc/12.json": "5101d623f9f4bde2ca1febaa6403d31741f3b002ba3f971cc2091a9e30edd5d6",
+    "utc/13.json": "6f044adc54dabdb63eb6fc83b0af6eb2b04a1fd7de00d436b42f8e1b5dd925d2",
+    "utc/14.json": "0e274789832dd2386e196eb821d2bcd0f8165621995bb2fb740cf6274a8d1a3a",
+    "utc/15.json": "ef7c150027354c90c1c80f395bc1463d60e9257860d8e74ed218b9b55cd74383",
+    "utc/16.json": "ade09cbc8661daa8c6b00f328a50e4c0c457f05b1f843df54baf5b64bce3842c",
+    "utc/17.json": "a1f3c935133dfb800ff33c8b3ceab907720fa40be95781f01fc4b646617c2242",
+    "utc/18.json": "ceab542eca5739d9cd5a5d7211618bc2b2407a38f51d42de40f4c6b74265347e",
+    "utc/19.json": "04617cb8c09ee8f820c1f6426a5c9b1b791e627e806bdb7ae0d1c855f2c23df1",
+    "utc/20.json": "9238e72b56ed8902348db572376e5683cca08ef40b06ce767b1e50aa6cb2646e",
+    "utc/21.json": "6becc7c7441563b17b5f0b848ac7ea0bd7a5542db5d8ec2f07e94f0f7774c928",
+    "utc/22.json": "1b5b68e15f58dc42644659fa559da5a1923b370e54b2c1c265765640f81a7313",
+    "utc/23.json": "422352a973de937a112a26199b74f0fdbaa3dbae46b01fb310d8315db29b0b48",
+    "utc/24.json": "5c10a018a1cd4b28004bf0c00903974262903f8c8b75e3ac52bc81262f2755eb",
+    "utc/25.json": "8f7886d5d868df4569b61428c1e2d7f7a53e945b4e744e5223c33489fb2f4b3c",
+    "utc/26.json": "26392346aa3d3b9a7c88b6812524c62c586898b214883d457e0d010072658494",
+    "utc/27.json": "5c2d72afca43b804f3c7fee31ae88c6922b83a2e4d3218ad3dad5302e999e72f",
+    "utc/28.json": "44eeb2581f322de3dd01e6f147d77df3ff8496a9fc03ac6a1dbf61f9bcf850de",
+    "utc/29.json": "df08c69e77e0294cc275fd738d6900b644ccc628021f4319eb619c318af99754",
+    "utc/30.json": "a02d3f1499ab605b67e8be2a57001a4b4a1915a5fc74beb53bb1f11c5abaa733",
+    "utc/31.json": "6a3758f760ebfc93fb490e26428ba691f6cf58d68bce646704a39a42bd36a064",
+    "utc/32.json": "35969653ea12274800032f51d6e4675c2038b1ed019e5815a374272fafd7b4de",
+    "utc/33.json": "0589fce597044d64dbffdc3a1065094294d4ecc97f85e3458c943a0068b0aa39",
+    "utc/34.json": "411673d227e851ff04ba7444aac4adb35a4bcde6c41f6d5cf0a69c51f97e128c",
+    "utc/35.json": "ff9b255f6112dfbf590c110fc0096f74815eae1de96333443cae692b4423a2e3",
+    "utc/36.json": "02da7d137b64ea9f70993f436f718cf2eed95232e4926bd52c0ce13541da24b1",
+    "utc/37.json": "349b352bf28e26dc165fcba0b810e2a054ecb139ab840a7ee1125386dc2f0940",
+    "utc/38.json": "acf2a0fcf574c23176e2dbcbf61aad08d0951f4397c97e06be3200c23435b3a8",
+    "utc/39.json": "fd92934da4e8dd86e7f883f71cdead7461a205d86c79da275514c49463cabd39",
+    "utc/40.json": "1c358bc8213a7a134e43c2dab6a10ed7e2fd9303df8f6f1d7d9a42b07e780392",
+    "utc/41.json": "853c4df205bf6c75becbb3111cd46dd1ec6dcb1e038665f1a84425fde8ab9dc6",
+    "utc/42.json": "a8b8a9555e9eeca03db47cd43a0dbbe86e815b9fffa32ef3c31181772713d2d7",
+    "utc/43.json": "8ce3fccfe054d31eda51d99f0f4c5f6f67aed08bd3a5e2503455627bed9125cd",
+    "utc/44.json": "ba9a56f6c53c672647df9f7e2fb07d28cca09c04fcc79929dbe7d50a9ffd8908",
+    "utc/45.json": "69fff256e840303fec5c53bc65dbb3907df7f75ec3651c029baf39f00b21ed81",
+    "utc/46.json": "acf300801ba5712ef48f3fbc04c43d47d3024ee3ee95c3b7c77804a7b4ff3efb",
+    "utc/47.json": "bdee0aa4918c455fd97192a7755a6db6ba219d0beec655e7252b165de6d93627",
+    "utc/48.json": "ba4a493a785b2f46b39f65117a2e819ec7a430587851d5c06c5c6707333b0f58",
+    "utc/49.json": "9571310b15697ef2c6a7d94894076709f822da656c76c38198f68d7048ff27e4",
+    "utc/50.json": "30c5dd099389b6300f07f45505cf587927f71ba67dd8cfa4adfb87a1755af770",
+    "utc/51.json": "74a4e0c7125c35d4ffa93332bf038b23251c8bfae16e94779392e6c99dda90f6",
+    "utc/52.json": "f7b5365cc3bdf17a526f1df04074ff5b96bd5b999d93c56f429cf1ea4761fa57"
+  },
+  "runs": {
+    "coldsolo1": {
+      "code": "ae992ec5a7e740078dea632602cab82e4c7edfcd05d7355c998aa829fb55be55",
+      "n": 104,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 85.88072587500001,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 104,
+          "offline": false,
+          "lanes": 1
+        }
+      ],
+      "stages_s": {
+        "dispatch": 86.734847459,
+        "relay": 35.046791125,
+        "stage": 32.234499875,
+        "unpack": 5.1491612080000095,
+        "verify": 0.0006856249999884767
+      },
+      "elapsed_s": 159.165985292,
+      "bytes_per_copy": 151398400
+    },
+    "coldsolo4": {
+      "code": "24af32a6a83d4c230d8476013f37a24de10e5255fe421c98f1e2b45abd69dd17",
+      "n": 104,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 39.4265765,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 104,
+          "offline": false,
+          "lanes": 4
+        }
+      ],
+      "stages_s": {
+        "dispatch": 40.749799499999995,
+        "relay": 34.548218917,
+        "stage": 10.070957,
+        "unpack": 5.305005541,
+        "verify": 0.0010868749999985994
+      },
+      "elapsed_s": 90.675067833,
+      "bytes_per_copy": 151398400
+    },
+    "coldteam1": {
+      "code": "ae992ec5a7e740078dea632602cab82e4c7edfcd05d7355c998aa829fb55be55",
+      "n": 104,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 54.027466417,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 57,
+          "offline": false,
+          "lanes": 1
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 47,
+          "offline": false,
+          "lanes": 1
+        }
+      ],
+      "stages_s": {
+        "dispatch": 55.052625500000005,
+        "relay": 58.84115154199999,
+        "stage": 25.252738249999997,
+        "unpack": 8.030721041000007,
+        "verify": 0.0017686249999826487
+      },
+      "elapsed_s": 147.17900495799998,
+      "bytes_per_copy": 151398400
+    },
+    "coldteam4": {
+      "code": "24af32a6a83d4c230d8476013f37a24de10e5255fe421c98f1e2b45abd69dd17",
+      "n": 104,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 28.777877750000002,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 58,
+          "offline": false,
+          "lanes": 4
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 46,
+          "offline": false,
+          "lanes": 4
+        }
+      ],
+      "stages_s": {
+        "dispatch": 30.096843292000003,
+        "relay": 68.8073005,
+        "stage": 10.496983541999999,
+        "unpack": 7.168835250000001,
+        "verify": 0.001476916000001438
+      },
+      "elapsed_s": 116.57143950000001,
+      "bytes_per_copy": 151398400
+    },
+    "fault1": {
+      "code": "ae992ec5a7e740078dea632602cab82e4c7edfcd05d7355c998aa829fb55be55",
+      "n": 28,
+      "all_equal": true,
+      "requeued": 1,
+      "cached": 0,
+      "controller_s": 36.826070416,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 4,
+          "offline": true,
+          "lanes": 1
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 24,
+          "offline": false,
+          "lanes": 1
+        }
+      ]
+    },
+    "fault4": {
+      "code": "24af32a6a83d4c230d8476013f37a24de10e5255fe421c98f1e2b45abd69dd17",
+      "n": 40,
+      "all_equal": true,
+      "requeued": 4,
+      "cached": 0,
+      "controller_s": 28.43183025,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 9,
+          "offline": true,
+          "lanes": 4
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 31,
+          "offline": false,
+          "lanes": 3
+        }
+      ]
+    },
+    "solo1": {
+      "code": "ae992ec5a7e740078dea632602cab82e4c7edfcd05d7355c998aa829fb55be55",
+      "n": 104,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 86.793394833,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 104,
+          "offline": false,
+          "lanes": 1
+        }
+      ]
+    },
+    "team1": {
+      "code": "ae992ec5a7e740078dea632602cab82e4c7edfcd05d7355c998aa829fb55be55",
+      "n": 104,
+      "all_equal": true,
+      "requeued": 0,
+      "cached": 0,
+      "controller_s": 58.505320583,
+      "devices": [
+        {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "jobs": 64,
+          "offline": false,
+          "lanes": 1
+        },
+        {
+          "name": "NVIDIA L4",
+          "jobs": 40,
+          "offline": false,
+          "lanes": 1
+        }
+      ]
+    }
+  },
+  "samples": "52 forest pairs, same raw inputs and controls throughout. Disconnect replays are subsets.",
+  "warm": "Pre-staged compact indices. Includes remote startup, input validation, retrieval and merging.",
+  "cold": "Starts with provisioned runtimes, full daily indices, selected excerpts and cached terrain. Adds time selection, packet transfer, unpacking and verification. Excludes provisioning, original downloads, daily indexing and grading.",
+  "design": "Single runs, wall clock. Shared caches and variable network conditions, not controlled confidence intervals."
+}

@@ -1,0 +1,116 @@
+[project]
+name = "dopgeo"
+dynamic = ["version"]
+description = "Doparc checks aircraft sound against historical flight tracks using Doppler curves and held-out audio"
+authors = [{name = "Doparc contributors"}]
+keywords = ["acoustics", "doppler", "ads-b", "signal-processing", "reproducible-research"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "filelock>=3.16,<5",
+  "scipy>=1.10",
+  "pandas>=2.0",
+  "pyarrow>=12",
+  "matplotlib>=3.7",
+  "pillow>=9",
+  "tomli>=1.1; python_version < '3.11'",  # Python 3.10 没有标准库 tomllib，用同接口的 tomli
+]
+
+[project.urls]
+Repository = "https://github.com/Xbang0222/doparc"
+Documentation = "https://github.com/Xbang0222/doparc/tree/main/docs"
+
+[project.optional-dependencies]
+fast = ["orjson>=3.9"]
+# GPU 后端（[search] backend = "auto"/"gpu"）。cupy 的包名跟 CUDA 大版本走：
+# Colab L4（2026-12，驱动 580 / CUDA 13）预装 cupy-cuda13x；CUDA 12 的机器换成 cupy-cuda12x。
+gpu = ["cupy-cuda13x>=14"]
+cuda12 = ["cupy-cuda12x>=13.4"]
+monitor = ["psutil>=5.9"]
+research = ["pyproj>=3.5", "h5py>=3.10", "scikit-learn>=1.4", "soundfile>=0.12"]
+browser = ["playwright>=1.50"]
+web = ["flask>=3.1,<4", "waitress>=3.0.2,<4"]
+dev = [
+  "flask>=3.1,<4",
+  "waitress>=3.0.2,<4",
+  "pytest>=7",
+  "pytest-cov>=4",
+  "ruff>=0.14",
+  "psutil>=5.9",
+  "build>=1.2",
+  "jsonschema>=4.21",
+  "pyyaml>=6",
+]
+
+[project.scripts]
+dopgeo = "dopgeo.cli:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = { attr = "dopgeo.__version__" }
+
+[tool.uv]
+conflicts = [[{extra = "cuda12"}, {extra = "gpu"}]]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"dopgeo.web" = ["*.html", "*.css", "*.js", "doparc.png"]
+"dopgeo.reporting" = ["*.html", "*.css", "*.js", "*.schema.json"]
+
+# ---------------------------------------------------------------------------
+# 测试
+# ---------------------------------------------------------------------------
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+# 默认跳过需要联网的测试；要跑它们：pytest -m network
+# GPU 测试（@pytest.mark.gpu）在没有可用 GPU 的机器上自动跳过；只跑它们：pytest -m gpu
+addopts = ["-ra", "--strict-markers", "-m", "not network"]
+markers = [
+  "network: 需要联网的测试（默认跳过，用 pytest -m network 单独运行）",
+  "gpu: 需要 NVIDIA GPU + cupy 的测试（没有 GPU 时自动跳过）",
+]
+
+[tool.coverage.run]
+source = ["dopgeo"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+exclude_also = [
+  "if __name__ == .__main__.:",
+]
+
+# ---------------------------------------------------------------------------
+# 代码规范（ruff）
+# ---------------------------------------------------------------------------
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src", "tests", "experiments", "scripts"]
+extend-exclude = ["data", "runs"]
+
+[tool.ruff.lint]
+select = [
+  "E",    # pycodestyle 错误
+  "W",    # pycodestyle 警告
+  "F",    # pyflakes：未用变量/导入、未定义名字等
+  "I",    # import 排序
+  "B",    # flake8-bugbear：常见陷阱
+  "UP",   # pyupgrade：用目标 Python 版本的写法
+  "NPY",  # numpy 专用规则（弃用 API、旧式随机数等）
+]
+ignore = [
+  # zip() 不加 strict=：项目里被 zip 的基本都是等长数组。加 strict=True 会让边界情况从
+  # "静默截断"变成"抛异常"，属于行为变化；加 strict=False 又只是噪音。以后逐处审查后再开启。
+  "B905",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dopgeo","experiments","scripts"]

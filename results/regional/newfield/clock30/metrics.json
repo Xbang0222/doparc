@@ -1,0 +1,596 @@
+{
+  "clock": {
+    "fine": 1.0,
+    "high": 30,
+    "low": -30,
+    "peaks": 2,
+    "step": 5.0
+  },
+  "dataset": "newfield",
+  "exploratory": true,
+  "ground_truth_lag": false,
+  "profile": "clock30",
+  "results": {
+    "control": {
+      "rows": [
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 594994.8678741658,
+          "checks": 0,
+          "error_m": 594994.8678741658,
+          "lag_s": null,
+          "pair": 1,
+          "ranked_lag_s": 15.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1133486.9380262743,
+          "checks": 1,
+          "error_m": 1196515.964800286,
+          "lag_s": null,
+          "pair": 2,
+          "ranked_lag_s": 26.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 470862.6644796971,
+          "checks": 0,
+          "error_m": 470862.6644796971,
+          "lag_s": null,
+          "pair": 3,
+          "ranked_lag_s": -16.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 694731.1817112057,
+          "checks": 2,
+          "error_m": 694731.1817112057,
+          "lag_s": null,
+          "pair": 4,
+          "ranked_lag_s": -21.0,
+          "reasons": [
+            "spatially_ambiguous",
+            "grid_boundary",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 3198715.50433895,
+          "checks": 1,
+          "error_m": 3198715.50433895,
+          "lag_s": null,
+          "pair": 5,
+          "ranked_lag_s": -29.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1332444.634043703,
+          "checks": 0,
+          "error_m": 1333460.7630536994,
+          "lag_s": null,
+          "pair": 6,
+          "ranked_lag_s": -7.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 4091048.9874071744,
+          "checks": 1,
+          "error_m": 4091048.9874071744,
+          "lag_s": null,
+          "pair": 7,
+          "ranked_lag_s": 18.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 3149307.7997720796,
+          "checks": 0,
+          "error_m": 3149307.7997720796,
+          "lag_s": null,
+          "pair": 8,
+          "ranked_lag_s": -21.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": null,
+          "checks": 0,
+          "error_m": null,
+          "lag_s": null,
+          "pair": 9,
+          "ranked_lag_s": null,
+          "reasons": [
+            "no_coverage"
+          ],
+          "trials": 13,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 824452.1614275712,
+          "checks": 0,
+          "error_m": 824452.1614275712,
+          "lag_s": null,
+          "pair": 10,
+          "ranked_lag_s": 27.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 3339383.292883626,
+          "checks": 1,
+          "error_m": 3339383.292883626,
+          "lag_s": null,
+          "pair": 11,
+          "ranked_lag_s": -28.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1498962.9040596706,
+          "checks": 1,
+          "error_m": 1588646.3962393187,
+          "lag_s": null,
+          "pair": 12,
+          "ranked_lag_s": -28.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 242021.92296670677,
+          "checks": 0,
+          "error_m": 242021.92296670677,
+          "lag_s": null,
+          "pair": 13,
+          "ranked_lag_s": 23.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 259258.82868123596,
+          "checks": 0,
+          "error_m": 259258.82868123596,
+          "lag_s": null,
+          "pair": 14,
+          "ranked_lag_s": 2.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1799625.263520546,
+          "checks": 1,
+          "error_m": 1801592.5435001454,
+          "lag_s": null,
+          "pair": 15,
+          "ranked_lag_s": -23.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1283280.8559784973,
+          "checks": 1,
+          "error_m": 1283280.8559784973,
+          "lag_s": null,
+          "pair": 16,
+          "ranked_lag_s": 9.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        }
+      ],
+      "summary": {
+        "accepted": 0,
+        "ambiguous": 16,
+        "any20": 0,
+        "baseline": 0,
+        "gained": 0,
+        "lost": 0,
+        "n": 16,
+        "supported_both": 1,
+        "trials": 420,
+        "valid": 15,
+        "within_1km": 0,
+        "within_250m": 0,
+        "wrong_pass": 0
+      }
+    },
+    "utc": {
+      "rows": [
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 3323582.0749807176,
+          "checks": 0,
+          "error_m": 3323582.0749807176,
+          "lag_s": null,
+          "pair": 1,
+          "ranked_lag_s": 20.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 349759.70708291134,
+          "checks": 0,
+          "error_m": 619183.7977457982,
+          "lag_s": null,
+          "pair": 2,
+          "ranked_lag_s": -14.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1302162.5128173493,
+          "checks": 2,
+          "error_m": 1648201.5639925767,
+          "lag_s": null,
+          "pair": 3,
+          "ranked_lag_s": 1.0,
+          "reasons": [
+            "spatially_ambiguous",
+            "grid_boundary",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 614369.6481292954,
+          "checks": 0,
+          "error_m": 614369.6481292954,
+          "lag_s": null,
+          "pair": 4,
+          "ranked_lag_s": -4.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 94834.61443069967,
+          "checks": 1,
+          "error_m": 758946.7624176361,
+          "lag_s": null,
+          "pair": 5,
+          "ranked_lag_s": 20.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 622417.9091150045,
+          "checks": 0,
+          "error_m": 693613.5094466589,
+          "lag_s": null,
+          "pair": 6,
+          "ranked_lag_s": -17.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 228241.94882060745,
+          "checks": 1,
+          "error_m": 1353592.4454804992,
+          "lag_s": null,
+          "pair": 7,
+          "ranked_lag_s": 3.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 25,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 445502.5140501745,
+          "checks": 0,
+          "error_m": 3092052.3852182603,
+          "lag_s": null,
+          "pair": 8,
+          "ranked_lag_s": 2.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1813934.1070622285,
+          "checks": 0,
+          "error_m": 1814688.657365385,
+          "lag_s": null,
+          "pair": 9,
+          "ranked_lag_s": -15.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1456828.0011727568,
+          "checks": 0,
+          "error_m": 1560146.283884664,
+          "lag_s": null,
+          "pair": 10,
+          "ranked_lag_s": -10.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1987550.2576123434,
+          "checks": 0,
+          "error_m": 1989113.7009269518,
+          "lag_s": null,
+          "pair": 11,
+          "ranked_lag_s": 5.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": true,
+          "best20_m": 373757.27992759534,
+          "checks": 1,
+          "error_m": 1363820.963990662,
+          "lag_s": null,
+          "pair": 12,
+          "ranked_lag_s": 12.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 267034.2574235095,
+          "checks": 0,
+          "error_m": 267034.2574235095,
+          "lag_s": null,
+          "pair": 13,
+          "ranked_lag_s": 11.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 3084895.5654127956,
+          "checks": 2,
+          "error_m": 3084895.5654127956,
+          "lag_s": null,
+          "pair": 14,
+          "ranked_lag_s": -21.0,
+          "reasons": [
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1838645.4550696535,
+          "checks": 0,
+          "error_m": 1838681.9903520711,
+          "lag_s": null,
+          "pair": 15,
+          "ranked_lag_s": 20.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        },
+        {
+          "accepted": false,
+          "baseline": false,
+          "best20_m": 1816924.0899603171,
+          "checks": 1,
+          "error_m": 1816924.0899603171,
+          "lag_s": null,
+          "pair": 16,
+          "ranked_lag_s": -22.0,
+          "reasons": [
+            "insufficient_distinct_tracks",
+            "spatially_ambiguous",
+            "time_ambiguous"
+          ],
+          "trials": 29,
+          "within_1km": false
+        }
+      ],
+      "summary": {
+        "accepted": 0,
+        "ambiguous": 16,
+        "any20": 0,
+        "baseline": 1,
+        "gained": 0,
+        "lost": 1,
+        "n": 16,
+        "supported_both": 2,
+        "trials": 456,
+        "valid": 16,
+        "within_1km": 0,
+        "within_250m": 0,
+        "wrong_pass": 0
+      }
+    }
+  },
+  "schema": "dopgeo.regional-clock/1",
+  "seal": "3bdf11e6f32f20239e023fec7b86a842c168c2acc9bf0772191e5a53e2b6e332"
+}

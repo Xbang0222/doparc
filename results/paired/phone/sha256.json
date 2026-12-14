@@ -1,0 +1,67 @@
+{
+  "dopgeo": {
+    "files": {
+      "control-00.json": "ca6ff492f6629ed7c74729392e745b6f4a1d440c2620a498970b53be034181cf",
+      "control-01.json": "f519629ba6c253357dd3456534a8b4bf43db5d8e49ac82bbe0b9c0df1813518f",
+      "control-02.json": "c00c8fec856464349fe5b1c42a4ddd37a48ab2d0d6920ffa6cea08a35a6f31bf",
+      "control-03.json": "9b6aac7bf62ae33a4a9e1f3adb90ae031a8edc93e57994b6f1a448555df068d9",
+      "control-04.json": "2e729e5103e48a51a946390c89748c873d87def169e69a3b0e2ba93183baf412",
+      "control-05.json": "9bc13e0a054ef9a3ffee6f03506acba6e4f9b9e835721165d1c6cf485193120a",
+      "control-06.json": "e5d43133398a3ed6daff4ad17b0695c0ca6759c7e375479ca8200845c1dfffe0",
+      "control-07.json": "de72bc3ae95b6af000ca9ff84e68bcecd926d7b773a70ac063524314f592cb65",
+      "control-08.json": "5c2d73411d927321db725ae10efd0d417720aab204b146db7a65cd05d9a97347",
+      "control-09.json": "3ad984d10fc13dd346fff180c5c735d1e37c48d09389c428803ac65014a048c1",
+      "utc-00.json": "28875de0c6cc2984306966d49daf35479209dd5eac64752d1e4cb27bdf6a8e49",
+      "utc-01.json": "52337f722cf5a1d28b50e2aa36ac3763174c01faf8bfce71d19764244a1e66c8",
+      "utc-02.json": "5ad9c39e725fea2b72df6bccf40d7f95ed78a1bbe0125619ccadf312982743b6",
+      "utc-03.json": "37944d815b38923fcdf324a87fb0352bb064b27f629429f8854de5e4b2f61db6",
+      "utc-04.json": "dfcba794fa62f83db21f4737ee5bb0279e4ef28dd698c7956212fa0b820ecd4f",
+      "utc-05.json": "a0c18b09210c9f31061e721e92d2e20bbaa36002a07a13b69d4f131b3c4640d5",
+      "utc-06.json": "e7fa3c54b47fdaeec35d135ebfecfdd002db93b4bb8a312a923c28ac898ac56c",
+      "utc-07.json": "d8aa209c230653159f9e3c520132b94444e085877b4e4e251103b9da92708b68",
+      "utc-08.json": "256aef5314fe21d11b14a5e1321b387fb2e31cf89bbd34b4bb0e3b5495ba7233",
+      "utc-09.json": "76da216b93bb7d4b8142e7a158a0427cbe60fe795b50edc778a25f5c3ebd3bbf"
+    },
+    "version": {
+      "code": "0764507ee692b4c091acd33dbf5191dc5c724985ce5608b343e141330112dfd6",
+      "dataset": "phone",
+      "engine": "dopgeo",
+      "input": "c947fb84f5d7131cf737f0a6feee424d801686af8512f269d9197a0a0311b102",
+      "schema": "dopgeo.matched/1"
+    }
+  },
+  "dopplerprint": {
+    "files": {
+      "control-00.json": "d017834fcfd4bacd77b3297cde39db6c2b4151979a7870ca25cb22e5a99ad4cd",
+      "control-01.json": "37bd4afd542164b993813597c989e21bc5c6b10c1dd36955e7a686c519b8770f",
+      "control-02.json": "00949307d27923af476c29aa9be1a9b7979e5742187f3d9e903b78ab4e604a90",
+      "control-03.json": "536b8852f65a588dc91133c13d2c2287ee154217bc4bd9329a403816fc7ff7a2",
+      "control-04.json": "9362b03e118e5c9acf2c2d3fac110e5b5d1ea7f690c476038e0057863a290b23",
+      "control-05.json": "7cae4836afa1619200ae1da4a6f1d51a2ce8163cf96f633a0988de01a96084b2",
+      "control-06.json": "2c3bf9b8347120ffb8d831721abd8654972b0646548f7029de67741d19f081ab",
+      "control-07.json": "23abec8055d2d8d8e8ceed18cdb57d09b48bc579203d8c2df8400b2beff994e8",
+      "control-08.json": "d0609ec2ad62f45e6efdeb87d94dd278b8a8f0f1371a8968db9612e9cbdf7489",
+      "control-09.json": "a52c78a3ed5d08e6488b8647f7653591909ed8eefb92fa1d43521b9ff95ded85",
+      "utc-00.json": "2197b437fdbbe8a35c4483f4a909958ace7c8e3f267173fd0477929b2191b9a4",
+      "utc-01.json": "e335717c05912a5a1f7b21c1345ea41efe79295721d13eccede420fdf64aa2f5",
+      "utc-02.json": "35432288317bf10d09dcba586e88233b131c747054b5608baccfeeccc5bf472b",
+      "utc-03.json": "fbc7904b53d8656128bc9836d5f24e126c3b23ff114ddbeb1a97d6e9c9f5781f",
+      "utc-04.json": "ee16899c72d527e0a6b83f67b2a7e686b42f8c13c8fab76d36d90f778b7a7845",
+      "utc-05.json": "6a3882251fe688079e5be35213b11b7fdeb13ee4e9c2b8b97d1a6e1dbc9d50bd",
+      "utc-06.json": "e0394edd7154a26f18d3a8d28569f6d4df02984fe87a385c4d4481dd1203e6e0",
+      "utc-07.json": "9fa94b14bc331de74fc1258479ac0a1068c194f3de9904f2a1937c012b070273",
+      "utc-08.json": "2338e6f582e60af70ada30de937608eeb7022880fb15fe7b53f5aab72685c478",
+      "utc-09.json": "6b2e33455df52e1ab083084259474ff20eb7cf87aa326c0b2957f9277b5d73f9"
+    },
+    "version": {
+      "binary": "910d5d3d40db1277f6201161961b52056321ae9250585b84c89a7699d2c05a8a",
+      "code": "0764507ee692b4c091acd33dbf5191dc5c724985ce5608b343e141330112dfd6",
+      "config": "287cf297103fce1eda27273bf774fc2d651c03509552d133ea6d809c9fd7dea3",
+      "dataset": "phone",
+      "engine": "dopplerprint",
+      "input": "c947fb84f5d7131cf737f0a6feee424d801686af8512f269d9197a0a0311b102",
+      "revision": "c271b82c683ee1c86f7198a3c27ebafdad93a90a",
+      "schema": "dopgeo.matched/1"
+    }
+  }
+}

@@ -1,0 +1,2343 @@
+{
+  "dataset": "10.5281/zenodo.24075029",
+  "sites": 2,
+  "cross_day": [
+    2,
+    3,
+    6
+  ],
+  "seal_sha256": "9aa8fd3bfed8ec9043568506f3af528c3947d970b40466d9e0bc461e98fdbcb0",
+  "date": {
+    "rows": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 867872.0161828931,
+        "best_20_m": 23013.50620792379,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 13152.802000045776,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 296892,
+            "valid": 247833,
+            "points": 28945510,
+            "seconds": 194.53949023500002
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2497,
+            "points": 719447,
+            "seconds": 7.200642930000072
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.8742018670000107
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.8088104959999782
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16237,
+          "step_s": 5.0,
+          "knots": [
+            12775415,
+            11008058
+          ],
+          "matched": 3538556,
+          "groups": 298314,
+          "shortlist": 296892,
+          "seconds": 180.52120920600004
+        },
+        "cells": 247833,
+        "comparisons": 29771657,
+        "elapsed_s": 383.9443547340001,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3793780.297581979,
+        "best_20_m": 914094.1831981251,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 7417.341000080109,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 323675,
+            "valid": 231850,
+            "points": 26817678,
+            "seconds": 170.0286843140001
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2497,
+            "points": 716507,
+            "seconds": 7.1393921359999695
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.6894429230001151
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.5486423249999461
+          }
+        ],
+        "funnel": {
+          "start_ticks": 15269,
+          "step_s": 5.0,
+          "knots": [
+            12457746,
+            15321355
+          ],
+          "matched": 3713674,
+          "groups": 325529,
+          "shortlist": 323675,
+          "seconds": 219.13952403200005
+        },
+        "cells": 231850,
+        "comparisons": 27640885,
+        "elapsed_s": 397.5456857300002,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 4082642.5420873957,
+        "best_20_m": 469730.78041045525,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 2806.4609999656677,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 705506,
+            "valid": 510012,
+            "points": 59366754,
+            "seconds": 398.6095801659999
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2499,
+            "points": 719407,
+            "seconds": 7.807800746000112
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.9156313659998432
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.5709632719999718
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17095,
+          "step_s": 5.0,
+          "knots": [
+            19932077,
+            16502909
+          ],
+          "matched": 8056500,
+          "groups": 709361,
+          "shortlist": 705506,
+          "seconds": 274.16930592099993
+        },
+        "cells": 510012,
+        "comparisons": 60192861,
+        "elapsed_s": 682.0732814709997,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 527624.0709108693,
+        "best_20_m": 527623.3983107376,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 39008.11999988556,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 801169,
+            "valid": 612019,
+            "points": 71043389,
+            "seconds": 260.67597254299994
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2498,
+            "points": 719757,
+            "seconds": 3.4319597249998424
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86533,
+            "seconds": 0.34406549799996355
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.4382233129999804
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17174,
+          "step_s": 5.0,
+          "knots": [
+            16746714,
+            13938860
+          ],
+          "matched": 12595092,
+          "groups": 806117,
+          "shortlist": 801169,
+          "seconds": 285.686632551
+        },
+        "cells": 612019,
+        "comparisons": 71869679,
+        "elapsed_s": 550.5768536299997,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 2937881.995749469,
+        "best_20_m": 629279.5772290229,
+        "matched": 0,
+        "supported": 0,
+        "time_error_s": 11575.197999954224,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 355142,
+            "valid": 279403,
+            "points": 30025758,
+            "seconds": 91.35037997500012
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 718307,
+            "seconds": 2.6575184019998233
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.3088844919998337
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.38989710900023056
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16511,
+          "step_s": 5.0,
+          "knots": [
+            13409733,
+            11985068
+          ],
+          "matched": 1993021,
+          "groups": 356733,
+          "shortlist": 355142,
+          "seconds": 205.5456006710001
+        },
+        "cells": 279403,
+        "comparisons": 30850765,
+        "elapsed_s": 300.2522806490001,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3644969.364757965,
+        "best_20_m": 177903.53183095026,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 64875.12299990654,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 189463,
+            "valid": 163220,
+            "points": 19167425,
+            "seconds": 36.5928812850002
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2499,
+            "points": 721648,
+            "seconds": 1.7485083589999704
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.215691981999953
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.46943958300016675
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17060,
+          "step_s": 5.0,
+          "knots": [
+            10589689,
+            17281988
+          ],
+          "matched": 1579859,
+          "groups": 190284,
+          "shortlist": 189463,
+          "seconds": 128.76911811799982
+        },
+        "cells": 163220,
+        "comparisons": 19995773,
+        "elapsed_s": 167.79563932700012,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 1508699.6768623274,
+        "best_20_m": 20814.664192465945,
+        "matched": 0,
+        "supported": 0,
+        "time_error_s": 16929.803999900818,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 300487,
+            "valid": 211560,
+            "points": 24538699,
+            "seconds": 67.92770952899991
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2498,
+            "points": 720906,
+            "seconds": 2.8686467500001527
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.3142108020001615
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3871408669997436
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16819,
+          "step_s": 5.0,
+          "knots": [
+            12315101,
+            17253675
+          ],
+          "matched": 3594510,
+          "groups": 302085,
+          "shortlist": 300487,
+          "seconds": 122.75146358400025
+        },
+        "cells": 211560,
+        "comparisons": 25366305,
+        "elapsed_s": 194.24917153200022,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3628203.7735107904,
+        "best_20_m": 201.10604394948493,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 34798.93700003624,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 464250,
+            "valid": 342907,
+            "points": 39821780,
+            "seconds": 103.59669193200034
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 719763,
+            "seconds": 2.454931642000247
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.2672536840000248
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3183610360001694
+          }
+        ],
+        "funnel": {
+          "start_ticks": 15623,
+          "step_s": 5.0,
+          "knots": [
+            12247947,
+            14782528
+          ],
+          "matched": 4090961,
+          "groups": 466798,
+          "shortlist": 464250,
+          "seconds": 147.82009004599968
+        },
+        "cells": 342907,
+        "comparisons": 40648243,
+        "elapsed_s": 254.45732834000046,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 59.235695459833025,
+        "best_20_m": 59.235695459833025,
+        "matched": 2,
+        "supported": 1,
+        "time_error_s": 0.4179999828338623,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 779861,
+            "valid": 545543,
+            "points": 62693303,
+            "seconds": 231.37504824099983
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2499,
+            "points": 720540,
+            "seconds": 7.140035467999951
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.9344344539999838
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 1.1499666109998543
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17150,
+          "step_s": 5.0,
+          "knots": [
+            13986500,
+            13505621
+          ],
+          "matched": 5308953,
+          "groups": 783888,
+          "shortlist": 779861,
+          "seconds": 101.62485985499984
+        },
+        "cells": 545543,
+        "comparisons": 63520543,
+        "elapsed_s": 342.22434462899946,
+        "reused": true,
+        "joint_hit": true
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 2776228.5497852783,
+        "best_20_m": 44452.12315145246,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 9040.186000108719,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 168400,
+            "valid": 127202,
+            "points": 14734261,
+            "seconds": 46.994951693000075
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2496,
+            "points": 719912,
+            "seconds": 2.491647775999809
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.2529899360001764
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3575497409997297
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17153,
+          "step_s": 5.0,
+          "knots": [
+            13541113,
+            5192002
+          ],
+          "matched": 1226505,
+          "groups": 169091,
+          "shortlist": 168400,
+          "seconds": 124.20258981100005
+        },
+        "cells": 127202,
+        "comparisons": 15560873,
+        "elapsed_s": 174.29972895699984,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 14,
+        "accepted": true,
+        "reasons": [],
+        "same_site": true,
+        "error_m": 60.447846972206115,
+        "best_20_m": 60.447846972206115,
+        "matched": 2,
+        "supported": 2,
+        "time_error_s": 1.0739998817443848,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 459976,
+            "valid": 319085,
+            "points": 35830362,
+            "seconds": 84.6967010479998
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2496,
+            "points": 702817,
+            "seconds": 1.8001107120003326
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.19868148799969276
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.36570580899979177
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17236,
+          "step_s": 5.0,
+          "knots": [
+            14561564,
+            13535467
+          ],
+          "matched": 4319005,
+          "groups": 462330,
+          "shortlist": 459976,
+          "seconds": 139.41198302600014
+        },
+        "cells": 319085,
+        "comparisons": 36639879,
+        "elapsed_s": 226.47318208299976,
+        "reused": false,
+        "joint_hit": true
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3243847.132938449,
+        "best_20_m": 70787.02603155034,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 11024.861999988556,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 408374,
+            "valid": 309900,
+            "points": 35956865,
+            "seconds": 80.39452521000021
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2495,
+            "points": 718240,
+            "seconds": 1.6525490880003417
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86528,
+            "seconds": 0.19179866099966603
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.4333135020001464
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16837,
+          "step_s": 5.0,
+          "knots": [
+            13854846,
+            12290784
+          ],
+          "matched": 5426786,
+          "groups": 410611,
+          "shortlist": 408374,
+          "seconds": 124.0333409750001
+        },
+        "cells": 309900,
+        "comparisons": 36781633,
+        "elapsed_s": 206.70552743600047,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 992358.2709678684,
+        "best_20_m": 476583.17979781644,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 67107.86599993706,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 568892,
+            "valid": 465605,
+            "points": 54309329,
+            "seconds": 107.69796756599999
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2497,
+            "points": 719771,
+            "seconds": 1.7362436480002543
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.18763742999999522
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3862443709999752
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17144,
+          "step_s": 5.0,
+          "knots": [
+            14628143,
+            13705857
+          ],
+          "matched": 3987446,
+          "groups": 571679,
+          "shortlist": 568892,
+          "seconds": 143.68705550999994
+        },
+        "cells": 465605,
+        "comparisons": 55135800,
+        "elapsed_s": 253.69514852500015,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 1100325.4729574102,
+        "best_20_m": 489665.81269103894,
+        "matched": 0,
+        "supported": 0,
+        "time_error_s": 22360.976000070572,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 613812,
+            "valid": 543325,
+            "points": 59452627,
+            "seconds": 175.16075756300006
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 699720,
+            "seconds": 3.798234434999813
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86569,
+            "seconds": 0.5432505250000759
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.4844267020002917
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16762,
+          "step_s": 5.0,
+          "knots": [
+            11172958,
+            13302020
+          ],
+          "matched": 3260067,
+          "groups": 616418,
+          "shortlist": 613812,
+          "seconds": 132.75963746600019
+        },
+        "cells": 543325,
+        "comparisons": 60258916,
+        "elapsed_s": 312.7463066910004,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 2920605.015311095,
+        "best_20_m": 561454.2689952386,
+        "matched": 0,
+        "supported": 0,
+        "time_error_s": 58144.49300003052,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 558492,
+            "valid": 376295,
+            "points": 43576015,
+            "seconds": 145.3767835650001
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2495,
+            "points": 717417,
+            "seconds": 2.476112513999851
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.3016668740001478
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.30068319500014695
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17190,
+          "step_s": 5.0,
+          "knots": [
+            14355578,
+            13546537
+          ],
+          "matched": 5473479,
+          "groups": 561575,
+          "shortlist": 558492,
+          "seconds": 205.97656899899994
+        },
+        "cells": 376295,
+        "comparisons": 44400132,
+        "elapsed_s": 354.4318151470002,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3908897.508960301,
+        "best_20_m": 24.059456681755414,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 1000.4609999656677,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 598638,
+            "valid": 415339,
+            "points": 48521762,
+            "seconds": 137.72642077699993
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 718990,
+            "seconds": 2.078036925000106
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.21116908800013334
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.5070706609999434
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17075,
+          "step_s": 5.0,
+          "knots": [
+            14371371,
+            13829959
+          ],
+          "matched": 6388480,
+          "groups": 602157,
+          "shortlist": 598638,
+          "seconds": 188.83455943399986
+        },
+        "cells": 415339,
+        "comparisons": 49347452,
+        "elapsed_s": 329.35725688499997,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3134852.849801455,
+        "best_20_m": 43053.880751323864,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 10133.943000078201,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 436380,
+            "valid": 330757,
+            "points": 38507805,
+            "seconds": 106.1572009649999
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2499,
+            "points": 720231,
+            "seconds": 1.6227558400000817
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86697,
+            "seconds": 0.18038734499987186
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.4308125329998802
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17208,
+          "step_s": 5.0,
+          "knots": [
+            14340973,
+            10693941
+          ],
+          "matched": 5091418,
+          "groups": 438740,
+          "shortlist": 436380,
+          "seconds": 163.58757605600022
+        },
+        "cells": 330757,
+        "comparisons": 39334733,
+        "elapsed_s": 271.97873273899995,
+        "reused": false,
+        "joint_hit": false
+      }
+    ],
+    "summary": {
+      "all_same": {
+        "n": 17,
+        "valid": 17,
+        "missing": 0,
+        "median_m": 2920605.015311095,
+        "p90_m": 3839827.1821333077,
+        "within_250m": 2,
+        "within_1km": 2,
+        "within_10km": 2,
+        "within_100km": 2,
+        "correct_both_tracks": 2
+      },
+      "accepted_same": {
+        "n": 1,
+        "valid": 1,
+        "missing": 0,
+        "median_m": 60.447846972206115,
+        "p90_m": 60.447846972206115,
+        "within_250m": 1,
+        "within_1km": 1,
+        "within_10km": 1,
+        "within_100km": 1,
+        "correct_both_tracks": 1
+      },
+      "n": 17,
+      "accepted": 1,
+      "mixed": 0,
+      "accepted_mixed": 0,
+      "reasons": {
+        "insufficient_distinct_tracks": 11,
+        "ambiguous_time_or_location": 16
+      },
+      "cells": 6031855,
+      "comparisons": 707316129,
+      "elapsed_s": 5402.806638505001,
+      "joint_hits": 2,
+      "accepted_joint_hits": 1,
+      "within_30s": 2,
+      "median_time_error_s": 11575.197999954224,
+      "p90_time_error_s": 60836.74499998093,
+      "reused": 1
+    },
+    "new_only": {
+      "all_same": {
+        "n": 16,
+        "valid": 16,
+        "missing": 0,
+        "median_m": 2929243.505530282,
+        "p90_m": 3851338.90327114,
+        "within_250m": 1,
+        "within_1km": 1,
+        "within_10km": 1,
+        "within_100km": 1,
+        "correct_both_tracks": 1
+      },
+      "accepted_same": {
+        "n": 1,
+        "valid": 1,
+        "missing": 0,
+        "median_m": 60.447846972206115,
+        "p90_m": 60.447846972206115,
+        "within_250m": 1,
+        "within_1km": 1,
+        "within_10km": 1,
+        "within_100km": 1,
+        "correct_both_tracks": 1
+      },
+      "n": 16,
+      "accepted": 1,
+      "mixed": 0,
+      "accepted_mixed": 0,
+      "reasons": {
+        "insufficient_distinct_tracks": 10,
+        "ambiguous_time_or_location": 15
+      },
+      "cells": 5486312,
+      "comparisons": 643795586,
+      "elapsed_s": 5060.582293876001,
+      "joint_hits": 1,
+      "accepted_joint_hits": 1,
+      "within_30s": 1,
+      "median_time_error_s": 12364.0,
+      "p90_time_error_s": 61509.80799996853,
+      "reused": 0
+    }
+  },
+  "shift": {
+    "rows": [
+      {
+        "pair": 1,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 1466051.2843341895,
+        "best_20_m": 22927.421875541353,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 251063.57299995422,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 372801,
+            "valid": 311246,
+            "points": 36347208,
+            "seconds": 206.83886068900006
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2491,
+            "points": 716777,
+            "seconds": 7.347713617999943
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.748012501000062
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.8221287659999916
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16237,
+          "step_s": 5.0,
+          "knots": [
+            15788339,
+            14470385
+          ],
+          "matched": 4482139,
+          "groups": 374763,
+          "shortlist": 372801,
+          "seconds": 220.67500332600002
+        },
+        "cells": 311246,
+        "comparisons": 37170685,
+        "elapsed_s": 436.4317189000001,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 4,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 4102526.6675929707,
+        "best_20_m": 1004922.017566762,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 39058.28399991989,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 363201,
+            "valid": 259713,
+            "points": 30047883,
+            "seconds": 183.7651160790001
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2495,
+            "points": 717327,
+            "seconds": 5.349870906999968
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.6379809229999864
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3426532370001496
+          }
+        ],
+        "funnel": {
+          "start_ticks": 15269,
+          "step_s": 5.0,
+          "knots": [
+            13644820,
+            16908310
+          ],
+          "matched": 4070747,
+          "groups": 365252,
+          "shortlist": 363201,
+          "seconds": 221.09951192900007
+        },
+        "cells": 259713,
+        "comparisons": 30871910,
+        "elapsed_s": 411.1951330750003,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 5,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3010493.898198577,
+        "best_20_m": 439078.33553220896,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 111158.96099996567,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 579159,
+            "valid": 429281,
+            "points": 50108459,
+            "seconds": 342.04081730300004
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 721602,
+            "seconds": 6.85491834100003
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 1.0108423570000014
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.6368195160000596
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17095,
+          "step_s": 5.0,
+          "knots": [
+            17628905,
+            14018074
+          ],
+          "matched": 6961445,
+          "groups": 582347,
+          "shortlist": 579159,
+          "seconds": 224.8285067710001
+        },
+        "cells": 429281,
+        "comparisons": 50936761,
+        "elapsed_s": 575.3719042880002,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 7,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 1514320.5889556198,
+        "best_20_m": 37205.217931000734,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 86364.38000011444,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 553704,
+            "valid": 414858,
+            "points": 48101031,
+            "seconds": 188.3107195089999
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2498,
+            "points": 719845,
+            "seconds": 3.479722188000096
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.386094286999878
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.5128990529999555
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17174,
+          "step_s": 5.0,
+          "knots": [
+            13516110,
+            10716895
+          ],
+          "matched": 8615110,
+          "groups": 557090,
+          "shortlist": 553704,
+          "seconds": 226.17139059199985
+        },
+        "cells": 414858,
+        "comparisons": 48927576,
+        "elapsed_s": 418.8608256289997,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 8,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 2338893.8964105,
+        "best_20_m": 625056.315287095,
+        "matched": 0,
+        "supported": 0,
+        "time_error_s": 65376.57299995422,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 405300,
+            "valid": 318522,
+            "points": 34238534,
+            "seconds": 125.89382855999997
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 720084,
+            "seconds": 3.0175188289999824
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86691,
+            "seconds": 0.42696888299997227
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.4080900429999019
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16511,
+          "step_s": 5.0,
+          "knots": [
+            12696617,
+            13195865
+          ],
+          "matched": 2277381,
+          "groups": 407008,
+          "shortlist": 405300,
+          "seconds": 204.730418805
+        },
+        "cells": 318522,
+        "comparisons": 35065309,
+        "elapsed_s": 334.47682511999983,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 9,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 4243395.577385656,
+        "best_20_m": 469490.95144208195,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 93387.50200009346,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 198968,
+            "valid": 169797,
+            "points": 19905149,
+            "seconds": 48.87830208500009
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2499,
+            "points": 720496,
+            "seconds": 1.7995902079996995
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.18294409400004952
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3605328059998101
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17060,
+          "step_s": 5.0,
+          "knots": [
+            11475430,
+            14871774
+          ],
+          "matched": 1665418,
+          "groups": 199829,
+          "shortlist": 198968,
+          "seconds": 157.619687332
+        },
+        "cells": 169797,
+        "comparisons": 20732345,
+        "elapsed_s": 208.84105652499966,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 10,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3379201.0784544633,
+        "best_20_m": 26332.722058449344,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 72012.82100009918,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 297643,
+            "valid": 203113,
+            "points": 23464488,
+            "seconds": 55.298886463000144
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 720351,
+            "seconds": 1.847147626000151
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.23259713299967189
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3689007899997705
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16819,
+          "step_s": 5.0,
+          "knots": [
+            12992560,
+            14581246
+          ],
+          "matched": 3516442,
+          "groups": 299179,
+          "shortlist": 297643,
+          "seconds": 110.76829186700002
+        },
+        "cells": 203113,
+        "comparisons": 24291539,
+        "elapsed_s": 168.51582387899975,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 11,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 1106371.135934758,
+        "best_20_m": 55513.52143863873,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 65138.56299996376,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 458171,
+            "valid": 331433,
+            "points": 38378365,
+            "seconds": 93.57317412099974
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2496,
+            "points": 717703,
+            "seconds": 1.833853237999847
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.18985852400010117
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.2971083140000701
+          }
+        ],
+        "funnel": {
+          "start_ticks": 15623,
+          "step_s": 5.0,
+          "knots": [
+            11588457,
+            13448652
+          ],
+          "matched": 3970485,
+          "groups": 460776,
+          "shortlist": 458171,
+          "seconds": 106.74986780300014
+        },
+        "cells": 331433,
+        "comparisons": 39202768,
+        "elapsed_s": 202.6438619999999,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 12,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 481357.9586928953,
+        "best_20_m": 108764.55408277747,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 739631.3320000172,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 714055,
+            "valid": 495930,
+            "points": 56958453,
+            "seconds": 168.57987665099972
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2497,
+            "points": 720356,
+            "seconds": 2.00556716400024
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.24952608900002815
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.33501014700004816
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17150,
+          "step_s": 5.0,
+          "knots": [
+            13782033,
+            12099921
+          ],
+          "matched": 4948262,
+          "groups": 717893,
+          "shortlist": 714055,
+          "seconds": 153.72978445100034
+        },
+        "cells": 495930,
+        "comparisons": 57785509,
+        "elapsed_s": 324.8997645020004,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 13,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 1482579.5580974694,
+        "best_20_m": 33713.59650376971,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 704188.9389998913,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 180123,
+            "valid": 137902,
+            "points": 15977234,
+            "seconds": 35.76744305400007
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2498,
+            "points": 719446,
+            "seconds": 1.8571771160000026
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.2290508639998734
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.32390789099963513
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17153,
+          "step_s": 5.0,
+          "knots": [
+            12198967,
+            6394940
+          ],
+          "matched": 1337781,
+          "groups": 180928,
+          "shortlist": 180123,
+          "seconds": 122.01442035699984
+        },
+        "cells": 137902,
+        "comparisons": 16803380,
+        "elapsed_s": 160.19199928199941,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 14,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 626164.9540268637,
+        "best_20_m": 549995.7950163495,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 703638.1989998817,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 450207,
+            "valid": 313237,
+            "points": 35146853,
+            "seconds": 91.17005173200005
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2500,
+            "points": 692588,
+            "seconds": 2.7111195590000534
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.27131415499979994
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.35724177599968243
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17236,
+          "step_s": 5.0,
+          "knots": [
+            15930957,
+            12165555
+          ],
+          "matched": 4310450,
+          "groups": 452494,
+          "shortlist": 450207,
+          "seconds": 136.34180629000002
+        },
+        "cells": 313237,
+        "comparisons": 35946141,
+        "elapsed_s": 230.8515335119996,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 15,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 2286988.904382208,
+        "best_20_m": 51355.8883765325,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 704098.6380000114,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 490449,
+            "valid": 380498,
+            "points": 44252971,
+            "seconds": 97.36579882100023
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2498,
+            "points": 719246,
+            "seconds": 2.887506246999692
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.25431488599997465
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.31462457700035884
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16837,
+          "step_s": 5.0,
+          "knots": [
+            13864850,
+            14000366
+          ],
+          "matched": 6296354,
+          "groups": 493072,
+          "shortlist": 490449,
+          "seconds": 145.59984884799997
+        },
+        "cells": 380498,
+        "comparisons": 45078917,
+        "elapsed_s": 246.42209337900022,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 16,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 1293147.932070235,
+        "best_20_m": 111360.78916605526,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 707449.865999937,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 524409,
+            "valid": 430676,
+            "points": 50250204,
+            "seconds": 139.38826518399992
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2497,
+            "points": 719668,
+            "seconds": 3.189265378000073
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.3497286219999296
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3642500099999779
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17144,
+          "step_s": 5.0,
+          "knots": [
+            15037435,
+            12493267
+          ],
+          "matched": 3751028,
+          "groups": 527051,
+          "shortlist": 524409,
+          "seconds": 162.87535175599987
+        },
+        "cells": 430676,
+        "comparisons": 51076572,
+        "elapsed_s": 306.1668609499998,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 17,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3815086.8627568423,
+        "best_20_m": 208520.02464628112,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 728245.1010000706,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 523913,
+            "valid": 464345,
+            "points": 51038908,
+            "seconds": 152.64844789699964
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2499,
+            "points": 706002,
+            "seconds": 2.895892919999824
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86538,
+            "seconds": 0.2835567780002748
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.40576429500015365
+          }
+        ],
+        "funnel": {
+          "start_ticks": 16762,
+          "step_s": 5.0,
+          "knots": [
+            10461336,
+            11781786
+          ],
+          "matched": 2821795,
+          "groups": 526149,
+          "shortlist": 523913,
+          "seconds": 166.7105442799998
+        },
+        "cells": 464345,
+        "comparisons": 51851448,
+        "elapsed_s": 322.9442061699997,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 18,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 3628598.2805600557,
+        "best_20_m": 489736.03619364166,
+        "matched": 0,
+        "supported": 0,
+        "time_error_s": 721176.2430000305,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 523178,
+            "valid": 347608,
+            "points": 40266841,
+            "seconds": 132.6700251809998
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2493,
+            "points": 716923,
+            "seconds": 3.0112613790001888
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86628,
+            "seconds": 0.34391053800027294
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3507015059999503
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17190,
+          "step_s": 5.0,
+          "knots": [
+            14454162,
+            12241791
+          ],
+          "matched": 5130010,
+          "groups": 526020,
+          "shortlist": 523178,
+          "seconds": 200.72540302800007
+        },
+        "cells": 347608,
+        "comparisons": 41090392,
+        "elapsed_s": 337.1013016320003,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 19,
+        "accepted": false,
+        "reasons": [
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 4040280.1517015155,
+        "best_20_m": 8912.543071371996,
+        "matched": 0,
+        "supported": 2,
+        "time_error_s": 715210.8359999657,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 614818,
+            "valid": 432760,
+            "points": 50668871,
+            "seconds": 144.22658720899972
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2499,
+            "points": 719880,
+            "seconds": 2.4234164830004374
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86700,
+            "seconds": 0.21720271200001662
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.37349476200006393
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17075,
+          "step_s": 5.0,
+          "knots": [
+            14600518,
+            13442406
+          ],
+          "matched": 6500135,
+          "groups": 618368,
+          "shortlist": 614818,
+          "seconds": 188.9339850209999
+        },
+        "cells": 432760,
+        "comparisons": 51495451,
+        "elapsed_s": 336.17468618700013,
+        "reused": false,
+        "joint_hit": false
+      },
+      {
+        "pair": 20,
+        "accepted": false,
+        "reasons": [
+          "insufficient_distinct_tracks",
+          "ambiguous_time_or_location"
+        ],
+        "same_site": true,
+        "error_m": 39403.77415212223,
+        "best_20_m": 37798.364384254135,
+        "matched": 0,
+        "supported": 1,
+        "time_error_s": 707579.5680000782,
+        "stats": [
+          {
+            "spacing_m": 500,
+            "step_s": 2.0,
+            "groups": 558698,
+            "valid": 434747,
+            "points": 50762366,
+            "seconds": 85.62917330300024
+          },
+          {
+            "spacing_m": 150,
+            "step_s": 0.5,
+            "groups": 2500,
+            "valid": 2498,
+            "points": 720448,
+            "seconds": 1.6343823919996794
+          },
+          {
+            "spacing_m": 50,
+            "step_s": 0.25,
+            "groups": 300,
+            "valid": 300,
+            "points": 86533,
+            "seconds": 0.1706790819998787
+          },
+          {
+            "spacing_m": 10,
+            "step_s": 0.125,
+            "groups": 32,
+            "valid": 32,
+            "points": 20000,
+            "seconds": 0.3715039770004296
+          }
+        ],
+        "funnel": {
+          "start_ticks": 17208,
+          "step_s": 5.0,
+          "knots": [
+            14409910,
+            12670533
+          ],
+          "matched": 6617456,
+          "groups": 561659,
+          "shortlist": 558698,
+          "seconds": 170.5875007300001
+        },
+        "cells": 434747,
+        "comparisons": 51589347,
+        "elapsed_s": 258.39323948400033,
+        "reused": false,
+        "joint_hit": false
+      }
+    ],
+    "summary": {
+      "all_same": {
+        "n": 17,
+        "valid": 17,
+        "missing": 0,
+        "median_m": 2286988.904382208,
+        "p90_m": 4065178.7580580977,
+        "within_250m": 0,
+        "within_1km": 0,
+        "within_10km": 0,
+        "within_100km": 1,
+        "correct_both_tracks": 0
+      },
+      "accepted_same": {
+        "n": 0,
+        "valid": 0,
+        "missing": 0,
+        "median_m": null,
+        "p90_m": null,
+        "within_250m": 0,
+        "within_1km": 0,
+        "within_10km": 0,
+        "within_100km": 0,
+        "correct_both_tracks": 0
+      },
+      "n": 17,
+      "accepted": 0,
+      "mixed": 0,
+      "accepted_mixed": 0,
+      "reasons": {
+        "insufficient_distinct_tracks": 11,
+        "ambiguous_time_or_location": 17
+      },
+      "cells": 5875666,
+      "comparisons": 689916050,
+      "elapsed_s": 5279.4828345139995,
+      "joint_hits": 0,
+      "accepted_joint_hits": 0,
+      "within_30s": 0,
+      "median_time_error_s": 703638.1989998817,
+      "p90_time_error_s": 724003.7862000465,
+      "reused": 0
+    }
+  }
+}

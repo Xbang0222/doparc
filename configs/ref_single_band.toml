@@ -1,0 +1,60 @@
+# 单事件 + 已知时间，山谷模式（gate = "band"）。和 ref_single.toml 只差 [[event]] 里的门限：
+# 不用"速度矩形 × 斜距矩形"，而是按每架飞机自己的 ADS-B 地速查允许的斜距（docs/03 第 4、6 步）。
+# 原题（视频 22:52 起）："只有 1 分钟、根本听不见的录音，但知道是 UTC 20:37 左右录的"
+# 运行：dopgeo search-single configs/ref_single_band.toml
+#
+# 这条曲线在博主录音的第 17:50–19:50（1070–1190 秒），非常暗。描线时只保留两头清楚的部分，
+# 并且把"跳到别的线上"的点去掉（ref_single.toml 的老描线在 1152 s 附近有一段跳到了 135 Hz 的另一条线上，
+# 1185 s 之后又往上翘，这些点的误差有 3–10 Hz，会主导描线误差，让正确答案排不上去）：
+#   dopgeo trace data/audio/ref_8k.wav --t0 1073 --t1 1183 --fmin 116 --fmax 154 \
+#       --anchor 1074,149 --anchor 1083,147 --anchor 1097,144 --anchor 1160,124 --anchor 1182,121 \
+#       --drop 1099:1156 --out runs/ref_single_band/faint.csv --c 344
+#   dopgeo fit runs/ref_single_band/faint.csv --c 344
+# 拟合结果：f0≈133.2 Hz，v≈46 m/s，d≈2.1 km，描线误差 0.54 Hz（老描线 2.0 Hz）
+
+[audio]
+path = "data/audio/ref_8k.wav"
+sr = 8000
+win_s = 1.0
+hop_s = 0.125
+
+[adsb]
+parquet = "data/adsb/2026-09-08_conus.parquet"
+utc_start = "2026-09-08T00:00:00Z"
+utc_end = "2026-09-09T00:00:00Z"
+# 不写 bbox = 搜整个美国本土。已知时间时程序只读这个时间前后 ~20 分钟的航班，内存占用很小
+
+[dem]
+cache = "data/dem_cache"
+zoom = 10
+
+[time]
+# 博主在视频里给的时间："say I told you this was 8:37 p.m. UTC"
+# 只精确到分钟，所以容差给 ±90 秒
+cpa_utc = "2026-09-08T20:37:00Z"
+tol_s = 90
+# 如果知道录音开始的精确时间（比如电话录音），改用：
+# recording_start_utc = "2026-09-08T20:17:30Z"
+# tol_s = 5
+
+[search]
+c = 344.0
+grid_m = 200
+exclude_engines = "J"
+obs_height_m = 3
+single_dt_max = 15        # 时间只知道大概时，曲线允许滑动 ±15 秒（这条曲线的 CPA 时刻量得不准）
+
+[[event]]
+name = "faint"
+t_cpa = 1120.0
+f0 = 133.8
+v_range = [25, 80]        # 拟合区间 [32,64] 再放宽（和山谷取交集）
+gate = "band"
+fit = "runs/ref_single_band/faint_fit.json"   # dopgeo fit 写出的山谷（vd_band）；斜距范围由山谷按地速给出
+window = [1065, 1195]
+band = [110, 160]
+harmonics = [1]
+trace = "runs/ref_single_band/faint.csv"   # 曲线太暗，用描线误差打分（视频里博主也是这么做的）
+
+[output]
+dir = "runs/ref_single_band"

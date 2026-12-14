@@ -1,0 +1,14 @@
+{
+  "windows": 328,
+  "segments": 807631,
+  "samples": 103714666,
+  "full_bytes": 3107831177,
+  "window_bytes": 610655978,
+  "exact": true,
+  "queries_sha256": "9ec3c15d962389430db472f13ecb540f350f869d5601240b6544bbb5811c2ecb",
+  "workers": 4,
+  "worker_seconds": {
+    "scalar_s": 258.29556932200376,
+    "batched_s": 122.00020511199637
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "dataset": "10.5281/zenodo.8371595",
+  "version": "1.1.1",
+  "tracks": "ADSB.lol prod",
+  "license": "CC BY-NC 4.0 (audio), ODbL (tracks)",
+  "prediction_sha256": "2d660063a69543f727290915c3af31b42cf5a92d03ee56f5fa1a8776ad5e3aeb",
+  "coverage": [
+    {
+      "files": 42320,
+      "aircraft": 0,
+      "points": 0
+    },
+    {
+      "files": 41385,
+      "aircraft": 0,
+      "points": 0
+    },
+    {
+      "files": 43434,
+      "aircraft": 0,
+      "points": 0
+    },
+    {
+      "files": 39139,
+      "aircraft": 0,
+      "points": 0
+    },
+    {
+      "files": 42516,
+      "aircraft": 0,
+      "points": 0
+    },
+    {
+      "files": 43486,
+      "aircraft": 0,
+      "points": 0
+    }
+  ],
+  "local": {
+    "all": {
+      "n": 99,
+      "in_pool": 0,
+      "acoustic": 0,
+      "nearest": 0,
+      "random_expected_hits": 0,
+      "empty": 99,
+      "one": 0
+    },
+    "discriminative": {
+      "n": 0,
+      "in_pool": 0,
+      "acoustic": 0,
+      "nearest": 0,
+      "random_expected_hits": 0
+    }
+  },
+  "plus_hour": {
+    "all": {
+      "n": 99,
+      "in_pool": 0,
+      "acoustic": 0,
+      "nearest": 0,
+      "random_expected_hits": 0,
+      "empty": 99,
+      "one": 0
+    },
+    "discriminative": {
+      "n": 0,
+      "in_pool": 0,
+      "acoustic": 0,
+      "nearest": 0,
+      "random_expected_hits": 0
+    }
+  },
+  "utc": {
+    "all": {
+      "n": 99,
+      "in_pool": 0,
+      "acoustic": 0,
+      "nearest": 0,
+      "random_expected_hits": 0,
+      "empty": 99,
+      "one": 0
+    },
+    "discriminative": {
+      "n": 0,
+      "in_pool": 0,
+      "acoustic": 0,
+      "nearest": 0,
+      "random_expected_hits": 0
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "jobs": 512,
+  "cells": 262144,
+  "frames": 416,
+  "frequencies": 1171,
+  "runs": [
+    {
+      "repeat": 0,
+      "batch": 4096,
+      "seconds": 1.083272056999931,
+      "pool_bytes": 64765440
+    },
+    {
+      "repeat": 0,
+      "batch": 32768,
+      "seconds": 0.8488535970000157,
+      "pool_bytes": 487273984
+    },
+    {
+      "repeat": 0,
+      "batch": 131072,
+      "seconds": 0.8363348600000791,
+      "pool_bytes": 1935880704
+    },
+    {
+      "repeat": 0,
+      "batch": 262144,
+      "seconds": 0.8348692869999468,
+      "pool_bytes": 3431149056
+    },
+    {
+      "repeat": 1,
+      "batch": 262144,
+      "seconds": 0.8300988099999813,
+      "pool_bytes": 3431149056
+    },
+    {
+      "repeat": 1,
+      "batch": 4096,
+      "seconds": 0.8340946169998915,
+      "pool_bytes": 64765440
+    },
+    {
+      "repeat": 1,
+      "batch": 32768,
+      "seconds": 0.850194798000075,
+      "pool_bytes": 487273984
+    },
+    {
+      "repeat": 1,
+      "batch": 131072,
+      "seconds": 0.8337423410000611,
+      "pool_bytes": 1935880704
+    },
+    {
+      "repeat": 2,
+      "batch": 131072,
+      "seconds": 0.8356855120000546,
+      "pool_bytes": 1935880704
+    },
+    {
+      "repeat": 2,
+      "batch": 262144,
+      "seconds": 0.8299875729999258,
+      "pool_bytes": 3431149056
+    },
+    {
+      "repeat": 2,
+      "batch": 4096,
+      "seconds": 0.8367703379999512,
+      "pool_bytes": 64765440
+    },
+    {
+      "repeat": 2,
+      "batch": 32768,
+      "seconds": 0.8506155969998872,
+      "pool_bytes": 487273984
+    },
+    {
+      "repeat": 3,
+      "batch": 32768,
+      "seconds": 0.8548437330000525,
+      "pool_bytes": 487273984
+    },
+    {
+      "repeat": 3,
+      "batch": 131072,
+      "seconds": 0.8378325900000618,
+      "pool_bytes": 1935880704
+    },
+    {
+      "repeat": 3,
+      "batch": 262144,
+      "seconds": 0.8348685550001846,
+      "pool_bytes": 3431149056
+    },
+    {
+      "repeat": 3,
+      "batch": 4096,
+      "seconds": 0.8343735270000252,
+      "pool_bytes": 64765440
+    }
+  ]
+}

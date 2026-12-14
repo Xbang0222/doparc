@@ -1,0 +1,26 @@
+# 提交前自动检查。
+#   安装：pipx install pre-commit && pre-commit install   （或 make setup，会自动装钩子）
+#   手动全量检查：pre-commit run --all-files
+#   升级各工具版本：pre-commit autoupdate
+#
+# 研究汇总由生成器和 check-overview 核对，避免提交钩子改写基线。
+exclude: ^(data|runs|results|artifacts|logs_colab)/
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md] # Markdown 行尾两个空格表示换行，保留
+      - id: end-of-file-fixer
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+      - id: check-toml
+      - id: check-yaml
+      - id: check-merge-conflict
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.7 # 与 uv.lock 同步
+    hooks:
+      - id: ruff-check
+        args: [--fix]

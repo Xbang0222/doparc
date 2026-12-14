@@ -1,0 +1,36 @@
+{
+  "profile": "v1",
+  "pool_limit": "18%",
+  "results": [
+    {
+      "processes": 1,
+      "jobs": 64,
+      "device": "NVIDIA A100-SXM4-40GB",
+      "peak_pool_per_process_bytes": 2393390592,
+      "first_result_s": 6.093591418999495,
+      "elapsed_s": 61.5893510399992,
+      "including_teardown_s": 61.99874814299983,
+      "digest": "e6fd43b223053770b7380e6130b84f4fb67fe7db2bc7960ee5a5c8d5832f06ec"
+    },
+    {
+      "processes": 2,
+      "jobs": 64,
+      "device": "NVIDIA A100-SXM4-40GB",
+      "peak_pool_per_process_bytes": 3337999360,
+      "first_result_s": 6.513724489000197,
+      "elapsed_s": 34.17399480399945,
+      "including_teardown_s": 34.72624580199954,
+      "digest": "e6fd43b223053770b7380e6130b84f4fb67fe7db2bc7960ee5a5c8d5832f06ec"
+    },
+    {
+      "processes": 4,
+      "jobs": 64,
+      "device": "NVIDIA A100-SXM4-40GB",
+      "peak_pool_per_process_bytes": 2572281344,
+      "first_result_s": 7.793223460000263,
+      "elapsed_s": 22.39804299499974,
+      "including_teardown_s": 23.16231566999977,
+      "digest": "e6fd43b223053770b7380e6130b84f4fb67fe7db2bc7960ee5a5c8d5832f06ec"
+    }
+  ]
+}

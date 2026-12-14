@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Doparc · 录音检查</title>
+<style>/*css*/
+main{max-width:1040px}.lead{border-top:3px solid var(--sea);margin:20px 0 21px;padding:17px 0 0}
+h2#title{font-size:clamp(19px,3cqw,26px);line-height:1.4;letter-spacing:-.4px}
+#tips{margin:7px 0 0;padding-left:1.3em}#tips li{margin:3px 0;max-width:none}
+#passages{margin-top:12px}#passages figure:only-child{grid-column:1/-1}
+#passages canvas{height:244px}#passages figure{margin-bottom:8px}
+#passages figcaption{margin-bottom:7px}.tag{color:var(--sea);font-weight:550}
+#trials svg{height:155px}#list{max-height:320px}#list th{background:var(--sheet);position:sticky;top:0}
+#weak{margin-bottom:13px}.lead p{max-width:none}#guide{max-width:none;margin-top:12px}
+#meta{overflow-wrap:anywhere}@container(max-width:680px){#passages{grid-template-columns:1fr}#passages canvas{height:205px}}
+</style>
+</head>
+<body class="web">
+<main>
+<header class="row brand">
+ <div class="line"><h1>Doparc <span>录音检查</span></h1></div>
+ <div class="line"><button id="download">导出分析数据</button><button id="print">打印</button></div>
+</header>
+<section class="lead"><h2 id="title"></h2><p id="message"></p><ul id="tips"></ul></section>
+<section id="totals" class="summary" aria-label="分析概览"></section>
+<div id="weak" class="warm" hidden>诊断模式允许使用弱音片段，搜出的排名只能用于研究。</div>
+<section class="block" id="detail">
+ <div class="row"><h2>声音证据</h2><div class="line">
+ <select id="layer" aria-label="选择频谱图"><option value="tone">自动追踪的音调</option><option value="model">第一候选的预测曲线</option></select>
+ <label class="check"><input type="checkbox" id="model" checked>叠加曲线</label>
+ <label class="check"><input type="checkbox" id="split" checked>标出留出段</label>
+ </div></div>
+ <div id="passages" class="pictures"></div>
+ <p id="guide"></p>
+</section>
+<section class="block" id="timing" hidden>
+ <div class="row"><h2>共同时间偏移</h2><small id="lag"></small></div>
+ <div class="graph" id="trials"></div>
+ <p>横轴为播放时钟比采集时钟晚的秒数，纵轴为搜索得分。每个点都重新比较所有片段的共同位置。相近的峰值意味着不同延迟可能同样说得通。</p>
+</section>
+<details open><summary id="fileTitle">录音明细</summary><p id="meta"></p><div id="list" class="scroll"></div></details>
+<footer>所有时间均相对于各自文件的第一帧音频。报告省略原始文件名、绝对时间、坐标及飞机标识。频谱仍可能包含敏感线索，请妥善保管。</footer>
+</main>
+<script id="data" type="application/json">/*input*/</script>
+<script>"use strict";
+/*charts*/
+/*logic*/</script>
+</body></html>
