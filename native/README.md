@@ -2,6 +2,8 @@
 
 [独立命令行](cli/src/main.rs)和 [Python 扩展](python/src/lib.rs)共用[信号处理库](core/src/lib.rs)。在服务器上批量筛选过飞声，只需 Rust 程序与 FFmpeg。合成演示连 FFmpeg 也不需要。核对历史航迹、估计时钟误差和重跑研究实验请使用 [Python 研究工具](../README.md)。
 
+[在 Colab 试用](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/screen.ipynb)　·　点「全部运行」查看示例，在第 2 步选择「从设备上传」检查自己的录音。Colab 用 Python 管理文件和显示结果。录音分析、拟合和制图均调用下面这个独立程序。
+
 ## 不用 Python 跑一次
 
 [Linux x86-64 下载](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/doparc-0.5.0-linux-x86_64) · [校验清单](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/SHA256SUMS) · [性能与误差](../docs/13-性能复测.md#独立录音初筛)

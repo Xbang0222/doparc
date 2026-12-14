@@ -7,6 +7,8 @@
 
 ## 未发布
 
+- 新增 [Rust 云端初筛](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/screen.ipynb)，在 Colab 选音视频即可查看和下载报告。支持多选、取消和已有文件。通过固定 SHA-256 核对独立程序。
+
 ## 0.5.0 · 2026-12-14
 
 - 新增 [Rust 独立命令](native/README.md)。`doparc demo` 可在没有 Python 或 FFmpeg 时运行。真实录音和视频使用 FFmpeg。支持批量并行、JSON 和可切换拟合线的离线 HTML。

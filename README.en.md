@@ -22,7 +22,8 @@ Doparc finds possible flyovers in untrimmed recordings, predicts the Doppler shi
 
 ## Start with a control
 
-- [Open in Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb) and run all cells on a standard CPU runtime. The first run uses synthetic audio. Private media is optional.
+- [Screen your own audio in Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/screen.ipynb). Run all cells to see a synthetic control. Select “从设备上传” in step 2 to upload authorized media. The Rust executable handles screening and plots. Colab handles file selection and display.
+- [Open the research notebook in Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb) and run all cells on a standard CPU runtime. The first run uses synthetic audio. Private media is optional.
 - [Download the offline kit](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/doparc-0.5.0-handoff.zip), extract the whole folder and open `index.html`. Interactive charts, CSV and JSON work without a server. The kit includes a notebook and its matching wheel.
 - [Get the source archive](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/dopgeo-0.5.0-source.zip). On a Linux server, run `make setup-locked` and `make check-tree` from its root to verify the source against the included manifest.
 

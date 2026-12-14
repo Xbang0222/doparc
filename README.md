@@ -25,9 +25,10 @@ Doparc（声弧）从手机录音、视频或直播回放中找出疑似过飞�
 
 | 你想做什么 | 从哪里开始 |
 |---|---|
+| 想用自己的录音快速试一次 | [打开 Rust 云端初筛](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/screen.ipynb)，点「全部运行」。第 2 步切换到「从设备上传」即可选音视频、看曲线和下载报告 |
 | 想看结果，不想装软件 | [下载离线包](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/doparc-0.5.0-handoff.zip)，解压打开 `index.html`，里面有合成对照和 27 项实录对照 |
 | 在 Linux 快速筛录音 | [下载独立 Rust 程序](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/doparc-0.5.0-linux-x86_64)，分析媒体需要 FFmpeg。支持音视频、批量文件和交互式 HTML 报告 |
-| 在云端试试 | [打开 Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb)，连接标准 CPU 运行时，点「全部运行」。兼容的运行时会启用 Rust。首次只处理合成音频 |
+| 在云端看声音和航迹怎么对照 | [打开研究版 Colab](https://colab.research.google.com/github/Xbang0222/doparc/blob/main/notebooks/quickstart.ipynb)，连接标准 CPU 运行时，点「全部运行」。兼容的运行时会启用 Rust。首次只处理合成音频 |
 | 检查一段录音或视频 | [录音指南](docs/02-录音指南.md)介绍只检查声音、已知区域核对和多次过飞联合分析 |
 | 复现或改代码 | [源码包](https://github.com/Xbang0222/doparc/releases/download/v0.5.0/dopgeo-0.5.0-source.zip) · [接手步骤](docs/12-维护与交接.md) · [架构](docs/06-架构.md) · [贡献指南](CONTRIBUTING.md) |
 
